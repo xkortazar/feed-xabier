@@ -5,8 +5,72 @@
     <link>https://xkortazar.github.io/feed-xabier/feed-retail.xml</link>
     <description>Novedades de retail para Xabier: IA aplicada a tienda, señalización digital y retail media, comercio agéntico y tendencias de consumo, con foco en Kendu Retail.</description>
     <language>es-ES</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:55:40 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:13:09 +0100</lastBuildDate>
     <generator>Muse — feed RSS retail generado a partir de fuentes web</generator>
+    <item>
+      <title>Actualización CMS señalización: ya son seis plataformas comprometidas y Yodeck pide revocar tokens y claves API</title>
+      <link>https://www.avinteractive.com/news/cybersecurity/cyberattacker-breaches-six-digital-signage-cms-platforms-22-12-2026/</link>
+      <guid isPermaLink="false">bb3765d6-5a74-531d-b916-04ac89761a33</guid>
+      <pubDate>Tue, 22 Dec 2026 16:15:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>AV Magazine eleva a al menos seis las plataformas CMS afectadas entre el 16 y el 21 de diciembre (Yodeck, Novisign, Algomill, Ez Ad TV, Grafana y Rockbot), con código adicional enviado a reproductores Yodeck que podía dejar pantallas en blanco. Yodeck restauró su panel desde una copia del sábado y aconseja cambiar o revocar contraseñas, tokens, claves API y URLs de servicios de terceros conectados: para cualquier red tipo Kendu, ese inventario de integraciones es ahora tarea inmediata.</description>
+    </item>
+    <item>
+      <title>Visa: el gasto navideño en EE. UU. sube un 5,0 %, con la tienda física aún en el 71,1 % del total</title>
+      <link>https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.23231.html</link>
+      <guid isPermaLink="false">acc68253-e901-5a55-a168-8438bd5ef75e</guid>
+      <pubDate>Tue, 22 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Tendencias de consumo</category>
+      <description>El Retail Spend Monitor de Visa (siete semanas desde el 1 de noviembre, sin ajustar por inflación) mide un crecimiento del 5,0 % en EE. UU., con el comercio electrónico subiendo un 9,8 % frente al 3,2 % en tienda, aunque el canal físico concentra el 71,1 % del gasto. Además, el 65 % de los estadounidenses se declara abierto a usar IA para comparar precios, comprobar disponibilidad o buscar descuentos: descubrimiento asistido, compra mayoritariamente presencial.</description>
+    </item>
+    <item>
+      <title>Adweek 2026: las pantallas en tienda salen del piloto, Walgreens en 1.200 tiendas y CVS hacia 11.000 pantallas</title>
+      <link>https://www.adweek.com/commerce/the-6-retail-media-trends-that-shaped-2026/</link>
+      <guid isPermaLink="false">dd259de0-93c0-5f8b-812d-13c583fd740c</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Retail media</category>
+      <description>El balance de retail media de Adweek sitúa las pantallas publicitarias en tienda entre las seis tendencias de 2026: Albertsons las extendió a más de un tercio de sus tiendas, Walgreens lanzó su red en 1.200 tiendas con Looma y CVS espera unas 11.000 pantallas. La lectura para Kendu es de escala y prueba: el mercado ya no compra pilotos, compra redes con medición de ventas y visibilidad demostrable.</description>
+    </item>
+    <item>
+      <title>Datalogic lleva a NRF 2027 visión IA en caja, tablet de visión y su primera gama RFID</title>
+      <link>https://www.datalogic.com/eng/media-center/press-releases/welcome-to-the-intelligent-store-era-datalogic-at-nrf-2027-nd-8898.html</link>
+      <guid isPermaLink="false">f5d415a4-bb83-5569-9ace-a5b9e325b0bc</guid>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Datalogic presentará en NRF 2027 (10-12 de enero) su Smart Vision Suite ya disponible en escáneres Magellan 9600i/9900i para detectar en caja cambios de producto y artículos apilados, una tablet Vision Tab con plataforma Qualcomm Dragonwing y su primer portfolio RFID con la nube Nebula. Es el mismo patrón que interesa para un despliegue en el borde: visión embebida en el dispositivo, gestión remota centralizada y datos de tienda en tiempo real.</description>
+    </item>
+    <item>
+      <title>Rezolve Ai propone sustituir la plataforma de comercio por una agéntica: 200 sitios de demostración y un 20 % menos de coste, según la compañía</title>
+      <link>https://www.morningstar.com/news/globe-newswire/9900568/rezolve-ai-targets-multibillion-dollar-ecommerce-platform-market-with-20-lower-operating-costs-and-200-demonstration-sites-across-more-than-20-markets</link>
+      <guid isPermaLink="false">d3ac136d-9fa5-5312-af12-5d367fee6eee</guid>
+      <pubDate>Tue, 22 Dec 2026 09:30:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Rezolve Ai anunció el 22 de diciembre una ofensiva comercial para reemplazar plataformas como Shopify Plus o Adobe Commerce por su infraestructura agéntica, con más de 200 sitios de demostración en más de 20 mercados, despliegue en semanas y una promesa de reducir un 20 % los costes operativos comparables sin tarifas iniciales de desarrollo. Son cifras de la propia compañía, sin verificar: lo relevante es el argumento de venta, que los agentes legítimos y los enjambres maliciosos obligan a rehacer la capa de comercio.</description>
+    </item>
+    <item>
+      <title>Shopify lanza Shell: agentes de IA que construyen software a medida sobre los datos reales de la tienda</title>
+      <link>https://www.shopify.com/news/introducing-shell</link>
+      <guid isPermaLink="false">cb131acc-b08c-51c2-be4f-e7fc6745b431</guid>
+      <pubDate>Mon, 21 Dec 2026 15:50:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Shopify presentó el 21 de diciembre Shell, primera entrega de Shopify Labs, incluido en todos sus planes para Mac y web: un equipo de agentes crea aplicaciones, páginas y automatizaciones sobre productos, pedidos y clientes reales, con los cambios en borrador hasta su revisión. Para retailers pequeños, el software a medida deja de ser un proyecto y pasa a ser una conversación, aunque sin soporte estándar de Shopify por ser producto experimental.</description>
+    </item>
+    <item>
+      <title>Razorpay ACE conecta más de 5.000 marcas indias a ChatGPT, Claude y Grok con una sola integración</title>
+      <link>https://cxotoday.com/media-coverage/mokobara-borosil-wonderchef-and-5000-brands-can-now-sell-on-chatgpt-claude-and-more-via-razorpays-agentic-commerce-platform/</link>
+      <guid isPermaLink="false">1dc6b8ab-0923-50f7-ad3d-d77a57d472f4</guid>
+      <pubDate>Mon, 21 Dec 2026 10:15:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Razorpay anunció el 21 de diciembre ACE (Agentic Commerce Engine), que expone catálogo, precios, inventario, checkout y pagos de más de 5.000 marcas a ChatGPT, Claude, Grok y más de 10 agentes personales indios mediante un servidor MCP, con cesta multimarca y pago único por UPI confirmado por el comprador. Es el modelo agregador del comercio agéntico: la marca se integra una vez y aparece en todos los asistentes, el mismo papel que un operador de pantallas podría jugar en tienda física.</description>
+    </item>
+    <item>
+      <title>MediaTek, balance smart retail 2026: la visión IA pasa de piloto a infraestructura y la IA generativa baja al mostrador</title>
+      <link>https://www.mediatek.com/tek-talk-blogs/a-year-in-smart-retail-2026-which-applications-point-toward-the-future-of-connected-commerce?hs_amp=true</link>
+      <guid isPermaLink="false">bc31addf-2d13-595e-a5fc-407e21e77396</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>En su repaso del 21 de diciembre, MediaTek describe 2026 como el año en que las cadenas dejaron los pilotos aislados: cámaras que detectan lineales vacíos y colas, agentes que ejecutan modelos de lenguaje en local en el propio terminal y señalización que se adapta a la hora, el stock y la audiencia. Es la visión de un fabricante de SoC, pero confirma la dirección para Kendu/DGX Spark: IA en el borde, despliegue repetible en cientos de tiendas y coste por ubicación bajo control.</description>
+    </item>
     <item>
       <title>Ataques coordinados a CMS de señalización: Yodeck, Screenly y Novisign afectados</title>
       <link>https://www.digitalsignagemagazine.com/index.html</link>
