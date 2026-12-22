@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Feed Retail de Xabier — Muse</title>
+    <link>https://xkortazar.github.io/feed-xabier/feed-retail.xml</link>
+    <description>Novedades de retail para Xabier: IA aplicada a tienda, señalización digital y retail media, comercio agéntico y tendencias de consumo, con foco en Kendu Retail.</description>
+    <language>es-ES</language>
+    <lastBuildDate>Tue, 22 Dec 2026 18:55:40 +0100</lastBuildDate>
+    <generator>Muse — feed RSS retail generado a partir de fuentes web</generator>
+    <item>
+      <title>Ataques coordinados a CMS de señalización: Yodeck, Screenly y Novisign afectados</title>
+      <link>https://www.digitalsignagemagazine.com/index.html</link>
+      <guid isPermaLink="false">4330bfac-4199-568b-9d60-0bc4048b74ca</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>Publicado el 22 de diciembre, invidis recoge ataques desde el domingo contra los CMS Yodeck, Screenly y Novisign, con ingeniería social dirigida a datos de clientes. Para redes de pantallas en tienda como las de Kendu, el mensaje es claro: el CMS y las credenciales de acceso son superficie de ataque, y conviene revisar 2FA, permisos por cliente y registro de cambios de contenido.</description>
+    </item>
+    <item>
+      <title>BrightSign llevará gestión de flota e IA en el borde a ISE 2027</title>
+      <link>https://www.digitalsignagemagazine.com/index.html</link>
+      <guid isPermaLink="false">750c7276-254c-542e-b46b-60c31316f3a1</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>BrightSign mostrará en ISE 2027 (stand 4S300) su gestión de dispositivos Control Plus, herramientas de contenido con IA en el borde y reproductores con SoC integrado. La tendencia para Smartframe/Flowbox: menos hardware externo, más operación remota e IA local en el propio reproductor.</description>
+    </item>
+    <item>
+      <title>Comercio agéntico en diciembre: quien llega desde un enlace de IA convierte un 72 % más en Cyber Monday</title>
+      <link>https://www.agentic-commerce.sh/en/research/state-of-agentic-commerce/2026-12/</link>
+      <guid isPermaLink="false">a1c0fbff-d17c-5eeb-918c-a6038693fe01</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>El informe State of Agentic Commerce de diciembre de 2026 mide que las visitas a retailers de EE. UU. que siguen enlaces de IA convirtieron un 72 % más que el resto en Cyber Monday, con ingresos por visita un 103 % superiores. Aun así, solo unas 1 de cada 500 sesiones de agente en 979 tiendas incluyó una compra detectada: la IA influye en la elección mucho antes de cerrar la compra.</description>
+    </item>
+    <item>
+      <title>Amazon abre su catálogo al agente de Instinct, pero se queda el checkout</title>
+      <link>https://agenticcommerceatlas.com/news/</link>
+      <guid isPermaLink="false">1c25bd13-ab9e-5b9a-ade8-0f48a0970ff0</guid>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>El 21 de diciembre Amazon e Instinct lanzaron para usuarios de EE. UU. recomendaciones de productos de Amazon a través de su Shopping MCP, derivando la compra a Alexa for Shopping o a la app de Amazon. Patrón que se repite: el retailer cede el descubrimiento al agente externo, pero retiene pago, datos y relación con el cliente.</description>
+    </item>
+    <item>
+      <title>RBC 2027: el consumidor a dos velocidades sigue, y buscar valor ya es hábito estructural</title>
+      <link>https://www.rbccm.com/en/insights/2026/12/2027-global-consumer-outlook-nuanced-bifurcation-remains-intact</link>
+      <guid isPermaLink="false">71ea59f0-7d3e-5b9f-83d3-4d94efef8b42</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0100</pubDate>
+      <category>Tendencias de consumo</category>
+      <description>El Global Consumer Outlook 2027 de RBC Capital Markets mantiene la bifurcación por renta: en EE. UU. el 10 % que más gana concentra más de la mitad del gasto, mientras rentas medias y bajas siguen presionadas. La búsqueda de valor se vuelve estructural, con marca blanca creciendo en algunos mercados al doble de ritmo que las marcas nacionales; para retail físico, precio claro y propuesta de valor pesan más que el espectáculo.</description>
+    </item>
+    <item>
+      <title>Asda despliega pantallas digitales en 90 tiendas: entrada, pasillo estacional y pasillo de ofertas</title>
+      <link>https://retailnet.work/teardowns/asda-media-90-digital-screens-uk-stores-2026</link>
+      <guid isPermaLink="false">e1ef1348-f273-528c-9717-a9af575b3442</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Retail media</category>
+      <description>Asda Media anunció el 18 de diciembre pantallas digitales nuevas en 90 tiendas del Reino Unido, en entradas, pasillos estacionales y el «action alley» de ofertas, con más tiendas en el primer trimestre de 2027. Es el mapa de ubicaciones que vende: recepción, momento estacional y zona de precio, justo donde una red tipo Smartframe puede medir atención y ventas.</description>
+    </item>
+    <item>
+      <title>Westfield usa IA sin reconocimiento facial para medir recorridos y negociar alquileres</title>
+      <link>https://sintecta.com/inteligencia-artificial/westfield-group-implementa-inteligencia-artificial-para-reidentificar-a-visitantes-por-su-vestimenta-y-aumentar-rentas-hnews-8345</link>
+      <guid isPermaLink="false">09e01342-6bcf-50a4-bbcb-1fabee59c89a</guid>
+      <pubDate>Fri, 18 Dec 2026 10:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Westfield Group analiza la ropa de los visitantes con tecnología de Digeiz, sin reconocimiento facial, para reconstruir recorridos: cuántos pasan frente a un local, cuántos entran y cuánto permanecen. Según su CEO, la subida media de los nuevos contratos pasó del 10 % habitual al 14 %; los datos se conservan máximo 24 horas y ofrecerá la plataforma Rise+ a inquilinos por unos 2.000 euros por tienda y año.</description>
+    </item>
+    <item>
+      <title>Salsify 2027: el 30 % ya compró por recomendación de un asistente de IA y el 44 % descubre en tienda física</title>
+      <link>https://www.salsify.com/blog/-consumer-trends-to-watch-for</link>
+      <guid isPermaLink="false">de7d28a9-38ba-5386-969c-5a9b303bc0c7</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Tendencias de consumo</category>
+      <description>La investigación de consumo 2027 de Salsify (informe completo el 20 de enero) dice que el 30 % compró un producto porque se lo recomendó un asistente de IA y el 14 % dejó que un agente comprara automáticamente. A la vez, el 44 % descubre productos y marcas en tiendas físicas, por delante de buscadores (43 %) y redes sociales (40 %): la tienda sigue siendo canal de descubrimiento, no solo de recogida.</description>
+    </item>
+    <item>
+      <title>Lumana y NVIDIA llevan agentes de visión a Carrefour: más de 80 tiendas con cámaras existentes</title>
+      <link>https://www.morningstar.com/news/pr-newswire/20261216ln21910/lumana-brings-real-time-ai-video-intelligence-to-physical-retail-with-nvidia-technologies</link>
+      <guid isPermaLink="false">959bec9e-fef4-532b-a672-2c58bf36e431</guid>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Lumana anunció el 16 de diciembre agentes de visión en tiempo real sobre tecnología NVIDIA, analizando vídeo en local y en nube; el franquiciado de Carrefour en Israel ya lo opera en más de 80 tiendas reutilizando sus cámaras. Para un despliegue con DGX Spark, es la referencia de arquitectura: inferencia en el borde, alertas operativas para el encargado y nada de enviar todo el vídeo fuera.</description>
+    </item>
+    <item>
+      <title>Sam's Club vende la demo de pasillo: cinco formatos de pantalla junto al producto</title>
+      <link>https://www.adweek.com/commerce/sams-club-debuts-in-store-ad-units-meta-retargeting/</link>
+      <guid isPermaLink="false">ba11b462-6347-5f2a-948c-00c81e180a70</guid>
+      <pubDate>Wed, 16 Dec 2026 14:00:00 +0100</pubDate>
+      <category>Retail media</category>
+      <description>Sam's Club Connect lanzó el 16 de diciembre In-Club Showcase Media: cinco formatos con pantallas junto al producto, carros de demostración y neveras con pantalla frontal y lateral, en piloto en 30 clubes y con despliegue en Texas en el primer trimestre de 2027. Suma retargeting en Meta según actividad web; la pantalla en tienda se vende ya como medio medible, no como decoración.</description>
+    </item>
+    <item>
+      <title>Adobe presenta un agente comercial para que agentes personales transaccionen con marcas</title>
+      <link>https://agenticcommerceatlas.com/news/</link>
+      <guid isPermaLink="false">4115858a-5a1a-56b1-bf6d-15687e955bf3</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>El 16 de diciembre Adobe presentó Adobe Commerce Business Agent, para que las marcas reconozcan agentes personales de IA y estos completen transacciones dentro de controles fijados por la marca. Es la capa «lado vendedor» del comercio agéntico: identidad del agente, permisos y límites antes de tocar catálogo y checkout.</description>
+    </item>
+    <item>
+      <title>FORM compra EasyPicky: reconocimiento de lineal con vídeo e IA sin conexión</title>
+      <link>https://aibizpost.com/en/news/357</link>
+      <guid isPermaLink="false">9c9c66f2-7fdd-5bda-a718-e3f9fd7682ab</guid>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>FORM anunció el 16 de diciembre la compra de la francesa EasyPicky, cuya IA en el borde funciona sin conexión: el equipo filma el lineal una vez con el móvil y el sistema identifica productos, precios y expositores, calcula roturas y cuota de lineal y recomienda correcciones. Para Kendu es el caso de uso espejo de la señalización: verificar que el expositor y el precio en tienda coinciden con lo planificado.</description>
+    </item>
+    <item>
+      <title>Doce retailers despliegan el agente de compra Gemini de Google Cloud en plena campaña navideña</title>
+      <link>https://www.wcia.com/business/press-releases/cision/20261215SF20509/12-days-of-agentic-shopping-how-global-retailers-use-google-clouds-gemini-for-customer-experience-to-reinvent-the-holiday-customer-journey/</link>
+      <guid isPermaLink="false">dc34a6a1-9f78-554a-9ae0-2e57227e2f1e</guid>
+      <pubDate>Tue, 15 Dec 2026 16:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Google Cloud mostró el 15 de diciembre doce escaparates con su agente de compra Gemini integrado en buscador y fichas de producto, entre ellos Gap, Macy's, Ulta Beauty, Wayfair y Unieuro, que además lleva un asistente multimodal y multilingüe a tienda física. En THG Ingenuity, el asistente atendió 1,9 millones de mensajes en 30 idiomas en Black Friday y Cyber Week, con compradores 3,3 veces más propensos a comprar según la compañía.</description>
+    </item>
+    <item>
+      <title>Dollar General extiende su retail media a DOOH 3D cerca de más de 21.000 tiendas</title>
+      <link>https://www.digitalsignagemagazine.com/retail-media/</link>
+      <guid isPermaLink="false">c3d23c63-5d24-55f0-b4e7-726b76273d99</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Retail media</category>
+      <description>Dollar General Media Network y Big Happy anunciaron campañas 3D en pantallas exteriores cercanas a sus más de 21.000 tiendas, medidas contra visitas y ventas. La señal para redes de pantallas: el inventario físico se compra y se mide como medio digital, con atribución a tienda, y eso sube el listón de medición para cualquier red en punto de venta.</description>
+    </item>
+    <item>
+      <title>ShopperAI capta 9 millones de dólares reutilizando las cámaras de tienda para detectar lineales vacíos</title>
+      <link>https://aibizpost.com/en/news/357</link>
+      <guid isPermaLink="false">1375c7c0-ff3e-52b4-9f25-4ac808541909</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>La israelí ShopperAI anunció el 14 de diciembre una ronda de 9 millones de dólares (18 millones acumulados) para detectar con las cámaras existentes lineales vacíos, productos mal colocados y pasillos bloqueados, asignar tareas al personal y verificar su cumplimiento. Mismo patrón que Lumana: la cámara ya instalada se convierte en sensor operativo sin obra nueva.</description>
+    </item>
+  </channel>
+</rss>
