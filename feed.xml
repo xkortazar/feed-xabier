@@ -1,0 +1,1870 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Feed de Xabier — Muse</title>
+    <link>https://muse.ai/</link>
+    <description>Posts del feed personal de Xabier en Muse: ASR, diarización, detección de turnos, modelos ligeros y DGX Spark.</description>
+    <language>es-ES</language>
+    <lastBuildDate>Tue, 22 Dec 2026 07:07:10 +0100</lastBuildDate>
+    <generator>Muse — feed RSS generado a partir de los posts publicados</generator>
+    <item>
+      <title>Resemble Enhance llega en ONNX con un denoiser de 43 MB</title>
+      <link>https://huggingface.co/baker76/resemble-enhance-models</link>
+      <guid isPermaLink="false">cab5c57d-c592-4c2c-97ec-f90fc64e33dd</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Mejora de voz</category>
+      <description>Publicado ayer, resemble-enhance-models lleva Resemble Enhance a ONNX Runtime para limpiar y restaurar voz a 44,1 kHz en CPU, CUDA o WebGPU. Para solo quitar ruido basta denoiser.onnx con model.json, y se prueba con hf download baker76/resemble-enhance-models --local-dir models, bajo licencia MIT.</description>
+    </item>
+    <item>
+      <title>phoonnx 14.0.1a1 reúne 33 motores TTS en ONNX</title>
+      <link>https://pypi.org/project/phoonnx/14.0.1a1/</link>
+      <guid isPermaLink="false">45eb08d1-a56c-4421-8285-92e77a3e7c9e</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicada el 20 de diciembre, la alfa de phoonnx carga voces de Piper, Mimic 3, Coqui, MMS y Transformers con una sola interfaz ONNX Runtime. Se prueba con pip install --pre phoonnx, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Speechlib une diarización, transcripción y reconocimiento de hablantes</title>
+      <link>https://github.com/NavodPeiris/speechlib</link>
+      <guid isPermaLink="false">ad32597e-4d02-43ec-a849-d2d71f02e50e</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Su modo stream de Speechlib entrega el primer segmento en 2,2 segundos en CPU mientras sigue diarizando el resto del fichero. Se prueba con pip install speechlib, con Nemotron 3 y ECAPA en ONNX Runtime sin token de Hugging Face, bajo licencia MIT.</description>
+    </item>
+    <item>
+      <title>El reconocimiento de voz en euskera llega al navegador</title>
+      <link>https://huggingface.co/spaces/piyazon/Basque-ASR-Speech-to-Text</link>
+      <guid isPermaLink="false">63749daf-7c4e-4b39-887e-9efc4c060d74</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado ayer, Basque-ASR-Speech-to-Text transcribe euskera en el navegador con sherpa-onnx en WebAssembly, sin que el audio salga del dispositivo. Se prueba hablando o abriendo un fichero de audio tras una primera descarga de unos 85 MB, bajo licencia CC BY-SA 4.0.</description>
+    </item>
+    <item>
+      <title>Omnilingual ASR CTC 1B v2 llega en ONNX int8 de 0,99 GB</title>
+      <link>https://huggingface.co/Soothsayer-CK/omnilingual-ctc-1b-v2</link>
+      <guid isPermaLink="false">4e093387-552b-47db-a5bf-3d0529ed6eb3</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado ayer, Omnilingual ASR CTC 1B v2 reconoce voz en unos 1.600 idiomas y es más preciso y más lento que el 300M, sin que la ficha nombre español ni euskera. Se prueba con su ONNX int8 en CPU sin AVX2 y audio de 16 kHz, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Nemotron-3.5-Bolt-E4B Edge cabe en 3,72 GiB de VRAM</title>
+      <link>https://huggingface.co/gzmo/Nemotron-3.5-Bolt-E4B-Edge-GGUF</link>
+      <guid isPermaLink="false">e7b1d83d-7f78-4d98-841d-696bb338fb5b</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado ayer, Nemotron-3.5-Bolt-E4B-Edge-GGUF corre en llama.cpp dejando los embeddings por capa en la RAM del sistema, sin español ni euskera en su ficha. Se prueba con su GGUF principal de 4,8 GB y -ot "per_layer_token_embd=CPU", bajo licencia OpenMDW-1.1.</description>
+    </item>
+    <item>
+      <title>TitaNet-S llega en GGUF de 27,3 MB para huellas de voz</title>
+      <link>https://huggingface.co/Soothsayer-CK/titanet-small</link>
+      <guid isPermaLink="false">b27eed79-0dd7-43d0-acc7-4e1cfae63bbe</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Identificación de hablantes</category>
+      <description>Publicado hoy, TitaNet-S en GGUF genera huellas de voz más ligeras que ReDimNet2+, según su ficha. Se prueba descargando titanet-small-F32.gguf, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2.0 Nano llega en ONNX para onnx-asr</title>
+      <link>https://huggingface.co/istupakov/cohere-transcribe-2.0-nano-onnx</link>
+      <guid isPermaLink="false">40a86c73-0970-498d-9673-8c63139e3f81</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, Cohere Transcribe 2.0 Nano en ONNX transcribe español entre sus 14 idiomas, sin euskera, con marcas de tiempo por palabra. Se prueba instalando onnx-asr[cpu,hub] en su versión 0.14.0 o posterior y cargando el modelo con quantization="int8" para CPU.</description>
+    </item>
+    <item>
+      <title>Voice Isolator v1 llega en GGUF para voz en directo</title>
+      <link>https://huggingface.co/Soothsayer-CK/voice-isolator-v1</link>
+      <guid isPermaLink="false">f31ffa92-5f2d-4a60-8b14-8422e633c55c</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Separación de voz</category>
+      <description>Publicado hoy, Voice Isolator v1 en GGUF quita el fondo de la voz con un modelo para grabaciones y otro para audio en directo. Se prueba con su fichero F16 en tiempo real de 0,13 GB, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>CAM++ llega en ONNX de 28,3 MB para diarizar en local</title>
+      <link>https://huggingface.co/En3a/meeting-copilot-diar-campplus</link>
+      <guid isPermaLink="false">8dfc50ad-4457-49da-8184-7fd686fb762a</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Publicado hoy, meeting-copilot-diar-campplus lleva el CAM++ de 3D-Speaker a ONNX para diarización local sin conexión, con etiquetas en chino, inglés y japonés, sin español ni euskera. Se prueba descargando su fichero ONNX para audio mono a 16 kHz, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Granite Speech 5.0 470M llega en GGUF de 0,28 GB con español</title>
+      <link>https://huggingface.co/Soothsayer-CK/granite-speech-5.0-470m-turboctc</link>
+      <guid isPermaLink="false">017e3552-fc28-458d-8570-9fdf54bed3b6</guid>
+      <pubDate>Mon, 21 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, Granite Speech 5.0 470M TurboCTC transcribe español entre sus siete idiomas, sin euskera. Se prueba con su GGUF Q4_K_M de 0,28 GB o con el ONNX int8 de 0,55 GB para CPU sin AVX2, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>feishengmt-v2-1.2B traduce al español en 614,61 MB</title>
+      <link>https://huggingface.co/hsilvosa/feishengmt-v2-1.2B-ONNX</link>
+      <guid isPermaLink="false">769ecb22-c3d3-4ccd-b510-b2e627443891</guid>
+      <pubDate>Mon, 21 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado hoy, feishengmt-v2-1.2B en ONNX incluye el español entre sus 12 idiomas de destino, sin euskera. Se prueba en el navegador con transformers.js y WebGPU, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>kindling-spark-os da unos 4 GB más a los modelos en DGX Spark</title>
+      <link>https://github.com/kindlingai/kindling-spark-os</link>
+      <guid isPermaLink="false">60339942-31cc-467a-8023-0e1ddb9bb046</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>La ganancia de kindling-spark-os viene de un kernel con páginas de 64 KiB y de prestar a CUDA los 2 GiB reservados a pantalla. Se comprueba sin instalar nada con kindling-spark-os/setup.sh --check.</description>
+    </item>
+    <item>
+      <title>Omnilingual ASR CTC 300M v2 baja a 0,37 GB en ONNX int8</title>
+      <link>https://huggingface.co/Soothsayer-CK/omnilingual-ctc-300m-v2</link>
+      <guid isPermaLink="false">d80a034c-e38d-4844-9761-e580a5717228</guid>
+      <pubDate>Mon, 21 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, Omnilingual ASR CTC 300M v2 reconoce voz en unos 1.600 idiomas, sin que la ficha nombre español ni euskera. Se prueba con su ONNX int8 de 0,37 GB en CPU sin AVX2 y audio de 16 kHz, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Chopstick v1 Large conversa voz a voz en 1,4 GB</title>
+      <link>https://huggingface.co/giddynaya/Chopstick-v1-Large</link>
+      <guid isPermaLink="false">84f212ed-582d-4232-b33f-643d4a17379e</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Voz en tiempo real</category>
+      <description>Publicado hoy, Chopstick v1 Large conversa voz a voz en tiempo real con español entre sus 19 idiomas y sin euskera. Se prueba con pip install "chopstick-large[web] @ git+https://github.com/GiddyNaya/chopstick-large" y chopstick-large-web, usando voice="lfm3" para conversar en español.</description>
+    </item>
+    <item>
+      <title>Text Language ID identifica 89 idiomas en ONNX int8</title>
+      <link>https://huggingface.co/empiriolabsai/text-language-id</link>
+      <guid isPermaLink="false">d8016138-53b6-4f0f-b71f-4b7a87547937</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Identificación de idioma</category>
+      <description>Publicado ayer, Text Language ID identifica el idioma de un texto entre 89 opciones, con español, catalán y gallego pero sin euskera. Se prueba con su ONNX int8 de 369,6 MB, bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>onnx-wakeword detecta palabras clave sin conexión</title>
+      <link>https://github.com/voicute/onnx-wakeword</link>
+      <guid isPermaLink="false">ba7e6571-7fef-42c7-84be-98065ec87b2c</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Palabra de activación</category>
+      <description>En su demo en español, onnx-wakeword baja los falsos disparos de «Hola Orion» un 98,2 % tras reentrenar con los negativos que más lo confundían. Se prueba con pip install onnx-wakeword, con el motor bajo licencia MIT y la del modelo entrenado aparte en voicute.com.</description>
+    </item>
+    <item>
+      <title>SanoTTS-GGUF deja la voz española en 62 KiB</title>
+      <link>https://huggingface.co/remixerdec/SanoTTS-GGUF</link>
+      <guid isPermaLink="false">e002f4a8-2a26-4a3c-8264-db81cd32a58a</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, SanoTTS-GGUF reúne once voces cuantizadas en GGUF, entre ellas la española es-davefx-nano. Se ejecuta con NanoVoice.cpp en dispositivos edge de memoria limitada, bajo licencia GPL-3.0.</description>
+    </item>
+    <item>
+      <title>voiceprint-resnet34 verifica hablantes en local con ONNX</title>
+      <link>https://huggingface.co/projord/voiceprint-resnet34</link>
+      <guid isPermaLink="false">b0d239f8-b7d1-4e5d-89a3-9b0157d3df2c</guid>
+      <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Identificación de hablantes</category>
+      <description>Publicado hoy, voiceprint-resnet34 parte del ResNet34-LM de WeSpeaker entrenado con VoxCeleb para responder solo a una voz. Su ONNX fija la entrada en un segundo y se publica bajo licencia CC BY 4.0.</description>
+    </item>
+    <item>
+      <title>@heyanurai/voice añade conversación por voz local a TypeScript</title>
+      <link>https://github.com/HeyAnurAI/voice</link>
+      <guid isPermaLink="false">27ab0cdd-483d-425a-a107-3c070b7ce118</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Herramientas de voz</category>
+      <description>Creado el 20 de diciembre, @heyanurai/voice reúne ASR, detección de turnos, interrupciones y TTS locales para una app TypeScript, bajo licencia Apache 2.0. Se prueba con npx @heyanurai/voice, aunque en Linux todavía escucha sin poder hablar.</description>
+    </item>
+    <item>
+      <title>Live-2 lleva la diarización en directo al self-hosted de pyannote</title>
+      <link>https://docs.pyannote.ai/self-hosted/changelog</link>
+      <guid isPermaLink="false">93d0c54f-cf9a-4b53-835b-c8615865a8f8</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Actualizado el 17 de diciembre, el changelog self-hosted de pyannoteAI añade Live-2 como StreamingPipeline para diarizar y transcribir audio en directo en varios flujos a la vez. La misma actualización mejora Precision-3 un 38 % en diarización a nivel de palabra, según pyannote.</description>
+    </item>
+    <item>
+      <title>LFM2.5-8B-A1B llega en GGUF Q4_K_M de 5,46 GB</title>
+      <link>https://huggingface.co/Xylolabs/LFM2.5-8B-A1B-GGUF</link>
+      <guid isPermaLink="false">1328e987-7e06-4332-ba14-454e4e78b8be</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado hoy, LFM2.5-8B-A1B en GGUF incluye español entre sus idiomas, sin euskera en la lista. Se prueba con llama-cli -hf Xylolabs/LFM2.5-8B-A1B-GGUF:Q4_K_M, bajo la LFM Open License v1.0.</description>
+    </item>
+    <item>
+      <title>GLM-5.3-Flash llega en GGUF de 94,1 GB para una DGX Spark</title>
+      <link>https://huggingface.co/taurusduan/GLM-5.3-Flash-DGX-Spark-GGUF</link>
+      <guid isPermaLink="false">6b66ecbf-1231-4f92-bc50-027022f62816</guid>
+      <pubDate>Mon, 21 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicado ayer, GLM-5.3-Flash en GGUF conserva todos los expertos y deja sitio para contexto en los 128 GB de una Spark. Se prueba en Abyss con hf download zephel01/GLM-5.3-Flash-DGX-Spark-GGUF --include "S1/*", todavía en beta.</description>
+    </item>
+    <item>
+      <title>Streaming Sortformer 4spk-v2 llega en ONNX</title>
+      <link>https://huggingface.co/OpenVoiceOS-Model-Exports/sortformer-onnx</link>
+      <guid isPermaLink="false">098e1569-28a5-4304-a7ba-23b9fd30ea03</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Publicado hoy, Streaming Sortformer 4spk-v2 en ONNX diariza en streaming hasta cuatro voces con un fichero de 492 MB. Se prueba con load_diarizer("sortformer-4spk-v2") de speakeronnx, sin PyTorch y bajo licencia CC BY 4.0.</description>
+    </item>
+    <item>
+      <title>SIDIAR Xtractor ResNet152 extrae embeddings de hablante con 79,7 MB</title>
+      <link>https://huggingface.co/LIUM/sidiar-xtractor-resnet152</link>
+      <guid isPermaLink="false">7922d12c-b542-4830-a070-466d84286f43</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Identificación de hablantes</category>
+      <description>Publicado hoy, SIDIAR Xtractor ResNet152 convierte voz a 16 kHz en embeddings de hablante de 256 dimensiones. Se prueba sin SIDIAR cargando torchscript.pt con TorchScript, bajo licencia CC BY-NC-SA 4.0.</description>
+    </item>
+    <item>
+      <title>VoxCPM2 llega en un GGUF Q8_0 de 2,64 GB para Kator</title>
+      <link>https://huggingface.co/kator-app/VoxCPM2-GGUF</link>
+      <guid isPermaLink="false">3c1fa030-8b8a-414a-8dd4-fe1ad831f82d</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, VoxCPM2 en GGUF Q8_0 reúne el TTS de OpenBMB en un solo fichero para síntesis local con VoxCPM.cpp. Se prueba descargando voxcpm2-Q8_0.gguf y eligiendo su carpeta en Kator, bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>Hy-MT3-30B-A3B llega en Basalt Q8_0 con euskera</title>
+      <link>https://huggingface.co/nuspy/Hy-MT3-30B-A3B-Q8_0-Basalt</link>
+      <guid isPermaLink="false">c9edb8d5-5e79-4e02-b459-9234a4819305</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado hoy, Hy-MT3-30B-A3B en Basalt empaqueta el traductor de 30B, con 3B activos, en 30,0 GiB en Q8_0, con español y euskera entre sus 102 idiomas. Aún no es descargar y servir: necesita una build Basalt-Plus con hyv3, porque esa arquitectura no está en una release de Basalt, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Meet2Notes 0.10.0 transcribe y diariza reuniones en local</title>
+      <link>https://github.com/estebanstifli/Meet2Notes</link>
+      <guid isPermaLink="false">1e464ea4-e671-4185-9f1d-5e1688d55db7</guid>
+      <pubDate>Sun, 20 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Publicada hoy, la 0.10.0 de Meet2Notes endurece la entrega de medios y las credenciales de IA en su asistente local de reuniones. Antes de actualizar hay que volver a guardar las claves existentes y reinstalar los runtimes gestionados, bajo licencia MIT.</description>
+    </item>
+    <item>
+      <title>llama-voice.cpp v0.7.2 elimina los cortes del TTS en streaming</title>
+      <link>https://github.com/ArifiLabs/llama-voice.cpp</link>
+      <guid isPermaLink="false">85486fd4-6ad2-45d4-91f5-46c917d6a545</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Herramientas de voz</category>
+      <description>Publicada hoy, la v0.7.2 de llama-voice.cpp elimina los silencios de 0,8 a 3,2 s que dejaba entre la primera frase de una respuesta y la segunda al sintetizar en streaming. Se prueba con llama-voice-cli --download tier2-allrounder --models-dir models, bajo licencia MITNC-1.0.</description>
+    </item>
+    <item>
+      <title>Kokoro-82M llega en GGUF para llama-voice.cpp</title>
+      <link>https://huggingface.co/Serkan007/Kokoro-82M-GGUF</link>
+      <guid isPermaLink="false">72622fc3-683b-48db-8ce0-0fa6d686a5c0</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, Kokoro-82M en GGUF reúne sus 54 voces, con ef_dora en español, en un fichero Q8_0 de 162,2 MiB. Se prueba con llama-voice-cli --download kokoro-82m --models-dir models, sin Python ni espeak-ng y bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>DoppioTurn v1 mini detecta el fin de turno con 112,78 MB</title>
+      <link>https://huggingface.co/bigai-nlco/doppio-turn-detector-v1-mini</link>
+      <guid isPermaLink="false">d121a742-7588-4cbe-8689-30f4aaf35e1f</guid>
+      <pubDate>Sun, 20 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Publicado hoy, DoppioTurn v1 mini decide solo desde el audio si un turno terminó, con el español entre sus 14 idiomas evaluados y sin euskera en esa lista. En español marca un AUC de 0,927 con 732 ms de espera, y su checkpoint corre en CPU bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>NemoChonk-Nano NVFP4 llega a DGX Spark en Infernix</title>
+      <link>https://huggingface.co/agostino-code/NemoChonk-Nano-95B-A7B-Preview-NVFP4-Infernix</link>
+      <guid isPermaLink="false">ef9cc9bf-3aaa-4bbd-a9e8-1ac038368ad6</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicado hoy, el artefacto Infernix de NemoChonk-Nano-95B-A7B-Preview deja Mistral 5 Nano en unos 54 GiB para una sola DGX Spark. En la medición de su ficha decodifica a 58,96 tok/s, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>BlueV3 v3.0.1 clona voces en español castellano con ONNX</title>
+      <link>https://huggingface.co/notmax123/BlueV3-onnx</link>
+      <guid isPermaLink="false">1aad596b-6356-4e5f-8f0c-42289096bb0d</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Actualizado hoy, BlueV3 v3.0.1 en ONNX cubre siete idiomas con el español castellano por defecto y sin euskera. Se prueba en el navegador o con hf download notmax123/BlueV3-onnx, bajo licencia MIT salvo el decodificador de audio, derivado de OpenRAIL-M.</description>
+    </item>
+    <item>
+      <title>Punctuation Restoration puntúa español en ONNX int8</title>
+      <link>https://huggingface.co/empiriolabsai/punctuation-restoration</link>
+      <guid isPermaLink="false">e2dd006e-80a9-4fb1-a4c3-1cb72e58123e</guid>
+      <pubDate>Sun, 20 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Posprocesado de ASR</category>
+      <description>Publicado hoy, Punctuation Restoration restaura puntuación y mayúsculas en 24 idiomas, con español y catalán pero sin euskera. Se prueba con su ONNX int8 de 369 MB, bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>Spoken Language ID reconoce 24 idiomas en 3 segundos, sin euskera</title>
+      <link>https://huggingface.co/empiriolabsai/spoken-language-id</link>
+      <guid isPermaLink="false">97116c1e-6da1-49d3-a4a3-cc53113cf04a</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Identificación de idioma</category>
+      <description>Medido hoy, Spoken Language ID distingue 24 idiomas en clips de 1 a 3 segundos, con español, catalán y gallego pero sin euskera. Se prueba en el navegador sin instalar nada, bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>Fairforth Align alinea palabras en 60 idiomas con 27 MB</title>
+      <link>https://huggingface.co/Fairforth/align-20m</link>
+      <guid isPermaLink="false">3d3e7a98-d639-4eb1-a207-89288af5e9b0</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Alineación forzada</category>
+      <description>Publicado hoy, Fairforth Align marca cada palabra de una transcripción ya conocida con un error mediano de 24,5 ms en 25 idiomas no vistos en entrenamiento. Se prueba en CPU con pip install fairforth-align, en su versión cuantizada de 27 MB y bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Audio8 TTS 0.1B estrena demo con seis voces</title>
+      <link>https://huggingface.co/spaces/zissss/audio8-tts-preview-0-1b</link>
+      <guid isPermaLink="false">a942c979-c408-4d13-92ac-b4f92e208ca7</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicada hoy, la demo estática de Audio8 TTS Preview 0.1B deja escuchar su clonador zero-shot, con el español en fase experimental. Los pesos se rigen por la Audio8 Community License v1.0, con uso comercial gratuito por debajo de 2 millones de dólares de ingresos anuales.</description>
+    </item>
+    <item>
+      <title>DeepTalk-ASD 0.3.4 detecta quién habla en vídeo con 46 MB</title>
+      <link>https://github.com/huyyxy/DeepTalk-ASD</link>
+      <guid isPermaLink="false">1f9e1297-a413-441b-b8b3-facdfd05ae1a</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Hablante activo</category>
+      <description>Actualizado hoy, DeepTalk-ASD cruza el audio con el movimiento de la boca para señalar a la persona visible que habla. Se prueba con pip install deeptalk-asd, que descarga unos 46 MB de modelos, pero los pesos de InspireFace suelen limitarse a investigación no comercial.</description>
+    </item>
+    <item>
+      <title>Prime Intellect lanza INTELLECT-4, agente recursivo de 284B</title>
+      <link>https://gpujournal.ai/story/prime-intellect-intellect-4-open-weights-dec-19</link>
+      <guid isPermaLink="false">f2b16cd4-42da-4b40-8cea-fa1fc9dcafd3</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Modelos de lenguaje</category>
+      <description>Lanzado el 18 de diciembre, INTELLECT-4 activa 13B de sus 284B parámetros por token. Se prueba gratis en Prime Agent, pero ese nivel recoge trazas para entrenar INTELLECT-4.1.</description>
+    </item>
+    <item>
+      <title>SonoroNova-ES reúne 961 horas de traducción de voz inglés-español</title>
+      <link>https://huggingface.co/datasets/SonoroNova-ES/SonoroNova-ES</link>
+      <guid isPermaLink="false">3db61086-b987-494d-91e4-b5c32edd3b81</guid>
+      <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción de voz</category>
+      <description>Publicado esta madrugada, SonoroNova-ES empareja audio inglés con su traducción española en texto y voz sintética. Ojo con la licencia: los metadatos son CC BY 4.0, pero cada fila en español hereda los términos del modelo que la generó.</description>
+    </item>
+    <item>
+      <title>VeloEngine optimiza la inferencia en el GB10 de DGX Spark</title>
+      <link>https://github.com/sf-stav/VeloEngine</link>
+      <guid isPermaLink="false">ed09b174-ac12-450a-8b90-eef7e22048a5</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Actualizado el 19 de diciembre, VeloEngine decodifica Qwen4-35B-A3B a 107–149 tok/s en una sola DGX Spark con su pack VeloQ1. Se prueba con su instalador de una línea, sin compilar ni usar root, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>TranscribePsy2-0.6B llega en ONNX para ASR en el navegador</title>
+      <link>https://huggingface.co/konstbet/transcribepsy2-0.6b-onnx</link>
+      <guid isPermaLink="false">c12cfd5a-036d-48e9-b7e4-93929231148f</guid>
+      <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicada esta madrugada, la exportación ONNX de TranscribePsy2-0.6B transcribe español entre sus 25 idiomas europeos, sin euskera. Se prueba en la extensión Brevier para Chrome o en apps con ONNX Runtime Web, sin streaming ni marcas de tiempo.</description>
+    </item>
+    <item>
+      <title>Euphon VAD-R llega en GGUF con runtime en C++</title>
+      <link>https://huggingface.co/tetiai/euphon-vad-r-GGUF</link>
+      <guid isPermaLink="false">bd2d72cf-e748-4b9b-8f7a-3949bf44dd1f</guid>
+      <pubDate>Sat, 19 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Publicado hoy, Euphon VAD-R en GGUF decide cada 20 ms si hablas, si terminaste tu turno o si interrumpes de verdad al agente. Se prueba compilando su runtime en C++ con el fichero Q8 de 6,8 MB, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>NowCaption 1.2.21 subtitula en directo en Linux sin nube</title>
+      <link>https://nowcaption.co.uk/</link>
+      <guid isPermaLink="false">e6aa7503-9ec2-4f6c-a24d-e745a3f0760b</guid>
+      <pubDate>Sat, 19 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Subtítulos en directo</category>
+      <description>Publicada hoy, la versión 1.2.21 de NowCaption corrige las copias de más que mostraba cuando una palabra se repetía varias veces seguidas. Se instala como Flatpak o AppImage para x86_64 y aarch64, con el español ya disponible.</description>
+    </item>
+    <item>
+      <title>Pocket TTS suma cinco idiomas en ONNX int8, español incluido</title>
+      <link>https://huggingface.co/sunpebble/voices</link>
+      <guid isPermaLink="false">973b27a5-1175-4b00-9c84-f47cf242c45f</guid>
+      <pubDate>Sat, 19 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, sunpebble/voices lleva Pocket TTS en español a ONNX int8 en el formato que carga sherpa-onnx 2.0.4. La carpeta es/ ocupa 165 MB con las voces de Andrea y Enrique, bajo licencia CC BY 4.0.</description>
+    </item>
+    <item>
+      <title>Nibbler lleva Qwen4-35B-A3B NVFP4 a DGX Spark en 8 MB</title>
+      <link>https://github.com/HelgeMagnusKeck/Nibbler</link>
+      <guid isPermaLink="false">ef283f26-550c-441a-bf10-03e172d17bfe</guid>
+      <pubDate>Sat, 19 Dec 2026 13:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>La versión 0.4.4 de Nibbler suma un instalador Linux para DGX Spark que se lanza con ./install.sh, sin sudo ni Docker. El proyecto pide a quien tenga una DGX Spark que lo pruebe, porque aún no se ha ejecutado en una.</description>
+    </item>
+    <item>
+      <title>Muse Glimmer 1.5 pone un agente de código en una GPU</title>
+      <link>https://www.i-scoop.eu/muse-glimmer-1-5/</link>
+      <guid isPermaLink="false">780763de-ccc5-47ad-a11b-d6ebfc495df6</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Modelos de lenguaje</category>
+      <description>Publicado el 18 de diciembre, Muse Glimmer 1.5 es un modelo denso de 29,6B que acepta texto, imagen y vídeo. Su build NVFP4 para Blackwell ocupa unos 21,8 GiB con la caché de 1M de tokens, bajo licencia Apache-2.0 y sin puerta de acceso.</description>
+    </item>
+    <item>
+      <title>Meta lanza Muse Realtime Voice a 0,02 $ por minuto</title>
+      <link>https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/</link>
+      <guid isPermaLink="false">f30e0161-efbc-4902-987c-a0f24eb3170a</guid>
+      <pubDate>Sat, 19 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Voz en tiempo real</category>
+      <description>Publicado hoy, Muse Realtime Voice se prueba por la Meta Model API como modelo voz a voz que delega el trabajo pesado a un agente de texto sin dejar de hablar. Entre sus 11 idiomas verificados está el español, pero no el euskera.</description>
+    </item>
+    <item>
+      <title>VERO-Mini-V4-Expanded llega en español con 3,09B</title>
+      <link>https://huggingface.co/Magma-Studios/VERO-Mini-V4-Expanded</link>
+      <guid isPermaLink="false">825567c0-edfe-45cb-9caa-ae6fde753fea</guid>
+      <pubDate>Sat, 19 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado hoy, VERO-Mini-V4-Expanded llega como modelo completo fusionado, no como un adaptador LoRA suelto. Es una versión experimental que se carga con Transformers desde cuatro fragmentos SafeTensors, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Una skill actualiza dos DGX Spark paso a paso con vuelta atrás</title>
+      <link>https://github.com/bluesybob/dgx-spark-update</link>
+      <guid isPermaLink="false">475a0732-2b19-4eed-8579-69480a079774</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicado hoy, dgx-spark-update se prueba copiando la carpeta spark-update a .claude/skills/ y lanzando /spark-update preflight, que solo lee. Ojo: solo se ha probado en dos ASUS Ascent GX10 enlazadas y una sola Spark queda sin probar, bajo licencia MIT.</description>
+    </item>
+    <item>
+      <title>SonoJot Compact Global transcribe español en local con 196 MB</title>
+      <link>https://huggingface.co/SonoJot/sonojot-global-mobile-v1</link>
+      <guid isPermaLink="false">e26578d7-59b6-4e1b-8509-2e345eee053c</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, SonoJot Compact Global v1 usa una sola instalación para sus 15 idiomas y pide elegir el idioma antes de transcribir. Necesita su runtime propio, porque una pipeline general de Transformers no puede cargar los ficheros directamente.</description>
+    </item>
+    <item>
+      <title>YellowMIST convierte 333 pares OPUS-MT a ONNX int8</title>
+      <link>https://huggingface.co/olaverse/YellowMIST-Translate-OPUS-MT</link>
+      <guid isPermaLink="false">cf20ec8d-25fc-4b51-af31-8672f0285d47</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado hoy, YellowMIST Translate lleva a ONNX int8 los pares euskera-español y español-euskera de OPUS-MT. Se prueba con pip install yellowmist, bajo licencia Apache-2.0 o CC-BY-4.0 según la carpeta de cada modelo.</description>
+    </item>
+    <item>
+      <title>Nemotron 3 Diarization llega a OpenASR en un pack de 199 MB</title>
+      <link>https://huggingface.co/chameleon-ai/nemotron-3-diarization</link>
+      <guid isPermaLink="false">c0817cd8-b470-4d19-9316-9098b9c4839c</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Publicado hoy, el pack fp16 de Nemotron 3 Diarization para OpenASR sigue hasta ocho hablantes, también cuando se solapan. Se prueba con openasr pull nemotron-3-diarization:fp16 en OpenASR 0.2.5 o posterior, bajo licencia OpenMDW-1.1.</description>
+    </item>
+    <item>
+      <title>FuseAlign v2 llega en GGUF de 0,51 GB con español medido</title>
+      <link>https://huggingface.co/Zyphra/zyphra-fusealign-v2</link>
+      <guid isPermaLink="false">01debb49-7f23-4eec-b265-0b3fe84fad48</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Alineación forzada</category>
+      <description>Publicado el 18 de diciembre, FuseAlign multilingual v2 sitúa el inicio y el fin de cada palabra en una rejilla de 1 ms desde la grabación y su transcripción. Se prueba con fusealign_hub 0.2.0, que ya carga este checkpoint por defecto, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>REXL3 v0.1.4 llega a DGX Spark sin Python ni PyTorch</title>
+      <link>https://www.instagram.com/reel/DhEwv9lS49B/</link>
+      <guid isPermaLink="false">997f01d0-a5a7-4a11-a4d0-3dec38daa79a</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Anunciado el 17 de diciembre, REXL3 v0.1.4 es un motor de inferencia en Rust y CUDA para el GB10 de la DGX Spark. Trae 13 recetas validadas en hardware para más de 33 modelos.</description>
+    </item>
+    <item>
+      <title>Qwen3-TTS 0.6B clona voces en CPU con ONNX Q8</title>
+      <link>https://huggingface.co/iNdioNicarao/Qwen3-TTS-12Hz-0.6B-Base-ONNX</link>
+      <guid isPermaLink="false">216c643b-3aeb-4778-a7f2-e99f0ebeb607</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado el 17 de diciembre, Qwen3-TTS-12Hz-0.6B-Base en ONNX Q8 clona voces en español con un pico de 1,73 GiB de RAM. Se prueba con run_clone_onnx.py en modo x-vector y --language es, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>AirCaps Live-1 transcribe español con detección de turnos</title>
+      <link>https://huggingface.co/AirCaps/live-1</link>
+      <guid isPermaLink="false">3a391a13-62ce-4cd7-925b-173c5868c9a7</guid>
+      <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado el 17 de diciembre, AirCaps Live-1 ofrece transcripción en tiempo real en español con detección de turnos integrada. No publica pesos: se prueba por API con 5 horas gratis por cuenta y luego cuesta 0,20 $ por hora de audio.</description>
+    </item>
+    <item>
+      <title>ZONOS3-Small incluye euskera en ASR y TTS</title>
+      <link>https://huggingface.co/Zyphra/ZONOS3-Small</link>
+      <guid isPermaLink="false">c465b2d1-772e-4933-aa94-02ccd58ffdf0</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción de voz</category>
+      <description>Publicado hoy, ZONOS3-Small incluye español y euskera entre sus idiomas principales de voz. Su GGUF Q4 para audio.cpp ocupa 33 GiB, aunque el motor oficial pide una H100 de 80 GB.</description>
+    </item>
+    <item>
+      <title>Community-1 de pyannote llega en un espejo público sin token</title>
+      <link>https://huggingface.co/apanoush/speaker-diarization-community-1</link>
+      <guid isPermaLink="false">0c8eb026-ceb7-4ea0-95bd-b1c3de93d16a</guid>
+      <pubDate>Fri, 18 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Publicado hoy, el espejo público de speaker-diarization-community-1 permite descargar el pipeline de diarización sin cuenta ni token de Hugging Face. Los ficheros de inferencia son idénticos byte a byte a los del repositorio original, bajo licencia CC-BY-4.0.</description>
+    </item>
+    <item>
+      <title>TinyASR llega en ONNX con español en el checkpoint</title>
+      <link>https://huggingface.co/geobasinas/tinyasr-en-onnx</link>
+      <guid isPermaLink="false">5d14a3f1-b493-4d9b-a2a3-dc8020a63576</guid>
+      <pubDate>Fri, 18 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado el 17 de diciembre, tinyasr-en-onnx convierte a ONNX el checkpoint oficial de TinyASR que incluye español. Llega bajo GPL-3.0, no bajo una licencia permisiva.</description>
+    </item>
+    <item>
+      <title>Panini-LID identifica 99 idiomas en el dispositivo</title>
+      <link>https://huggingface.co/harvadeeplabs/Panini-LID</link>
+      <guid isPermaLink="false">512d4fac-d667-4099-861a-00b4b77e27f8</guid>
+      <pubDate>Fri, 18 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Identificación de idioma</category>
+      <description>Publicado hoy, Panini-LID decide el idioma hablado antes del ASR con un ONNX autónomo de 25,6 MB. Se prueba con panini-lid --backend onnx --json recording.wav, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Google lanza Gemini Live 1 y Gemini Live Duplex 1</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</link>
+      <guid isPermaLink="false">89b3517a-dfca-4f1b-be73-3170d0a84071</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Voz en tiempo real</category>
+      <description>Anunciados el 16 de diciembre, ambos modelos se prueban en Google AI Studio y se integran mediante la Live Interactions API. Duplex 1 escucha, mira y habla a la vez, aunque está optimizado sobre todo para inglés.</description>
+    </item>
+    <item>
+      <title>Silero VAD v6.3 solo detecta voz en su ONNX sequence</title>
+      <link>https://huggingface.co/geobasinas/silero-vad-trusted-onnx</link>
+      <guid isPermaLink="false">715f9d12-817a-4950-b445-337a14c3ae70</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Detección de actividad de voz</category>
+      <description>Publicado el 17 de diciembre, silero-vad-trusted-onnx copia sin cambios los pesos oficiales de Silero VAD v6.3 bajo licencia MIT. La ficha avisa de que solo silero_vad_16k_sequence.onnx detecta voz real si se alimenta bien, con un 83 % de tramas sobre 0,5 en su prueba en griego.</description>
+    </item>
+    <item>
+      <title>Pravega transcribe español en streaming en bloques de 320 ms</title>
+      <link>https://huggingface.co/dheeyantra/pravega-streaming-asr-v1</link>
+      <guid isPermaLink="false">8f7f5ebc-36ef-4571-bed9-5c7d6f97f847</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado el 17 de diciembre, Pravega Streaming ASR v1 usa los mismos pesos para el streaming y para decodificar la grabación completa con más contexto. Se prueba con su demo local de PyTorch, bajo CC BY 4.0 en los pesos y sin euskera.</description>
+    </item>
+    <item>
+      <title>Kokoro-82M fp16 llega parcheado para WebGPU</title>
+      <link>https://huggingface.co/the-cybersapien/kokoro-82m-webgpu-fp16</link>
+      <guid isPermaLink="false">925ba428-fb21-49be-97a0-270d0c0dcc68</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, Kokoro-82M fp16 parcheado para WebGPU corrige el silencio que el grafo ONNX original dejaba tras 2,7 s de audio. Se prueba en kokoro-js con dtype: "fp16" y device: "webgpu", bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>dots.scribe ya se prueba en el navegador sin descargar el FP8</title>
+      <link>https://huggingface.co/spaces/hugging-apps/dots-scribe</link>
+      <guid isPermaLink="false">4e40afdf-ae2c-4e4e-94b5-69f8b6fdc3e1</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Publicada hoy, la demo de dots.scribe acepta audio subido o grabado de hasta 3 minutos. Puedes elegir salida en JSON, SRT, VTT o RTTM antes de transcribir.</description>
+    </item>
+    <item>
+      <title>Phonon 40m en español llega en un espejo sin cambios</title>
+      <link>https://huggingface.co/sachinbaria/phonon-40m-es</link>
+      <guid isPermaLink="false">bd5ff4c3-727c-464d-b1bf-43d64a771b75</guid>
+      <pubDate>Fri, 18 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, el espejo de Phonon 40m en español permite descargar el checkpoint sin token de Hugging Face. Ojo con la licencia CC BY-NC 4.0: los pesos y sus salidas quedan limitados a uso no comercial.</description>
+    </item>
+    <item>
+      <title>Mistral 5 Nano corre en una DGX Spark con contexto de 1M</title>
+      <link>https://github.com/tonyd2wild/Mistral5-NemoChonk-Nano-DGX-Spark</link>
+      <guid isPermaLink="false">feeddf40-d0ea-4fbf-978e-f6d7e51a848c</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Actualizada el 17 de diciembre, la receta vLLM para GB10 sirve Mistral 5 Nano en una sola DGX Spark a 71,5 tokens por segundo con un usuario. Tras clonar e instalar el repositorio, se arranca con ./scripts/start.sh.</description>
+    </item>
+    <item>
+      <title>DSpine2 acelera Qwen4-35B-A3B con un borrador de 0,6B</title>
+      <link>https://huggingface.co/tencent/Qwen4-35B-A3B-DSpine2-b8</link>
+      <guid isPermaLink="false">2750da09-790c-416a-83c2-382130d65d5f</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado hoy, DSpine2 promedia 4,02 tokens por paso de verificación en decodificación especulativa. Se prueba con SGLang 1.0.0 junto a Qwen4-35B-A3B-FP8 mediante --speculative-draft-model-path tencent/Qwen4-35B-A3B-DSpine2-b8, bajo Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Haas-ja-v1.5 sigue a un hablante enrolado en GGUF de 344 MB</title>
+      <link>https://huggingface.co/third-intelligence/Haas-ja-v1.5</link>
+      <guid isPermaLink="false">ce4bb5c8-4c3e-4fbd-b223-d31c4eaecae5</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, Haas-ja-v1.5 transcribe japonés en streaming con una latencia algorítmica por defecto de 0,8 s. Se prueba en GGUF Q4_K sin PyTorch, con un modo foco que sigue a un hablante enrolado entre voces solapadas.</description>
+    </item>
+    <item>
+      <title>ZONOS3-Mini baja a 1,42 GB en ONNX para CPU</title>
+      <link>https://huggingface.co/RheinMetal/ZONOS3-Mini-ONNX-int4</link>
+      <guid isPermaLink="false">a7377bb4-a707-4d65-89b4-2cc08228b01e</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado el 17 de diciembre, ZONOS3-Mini en ONNX int4 marcó un RTF de 0,50 en un i5-13500HX con cuatro hilos. Llega bajo Apache-2.0, pero sin driver completo: aún no es descargar y sintetizar.</description>
+    </item>
+    <item>
+      <title>Qwen-Image-2.1-Turbo llega en Flare para una DGX Spark</title>
+      <link>https://huggingface.co/kyonjova/Qwen-Image-2.1-Turbo-FLARE</link>
+      <guid isPermaLink="false">e5a57e8f-12aa-4866-ad61-835db19054fe</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicado el 17 de diciembre, Qwen-Image-2.1-Turbo en Flare genera en ocho pasos fijos en una sola DGX Spark. Se prueba con flare download kyonjova/Qwen-Image-2.1-Turbo-FLARE --revision gb10, solo para uso no comercial bajo la licencia Qwen Research.</description>
+    </item>
+    <item>
+      <title>OpenRamble Voice v5 llega en GGUF de 489 MB</title>
+      <link>https://huggingface.co/mikwiseman/openramble-voice-v5-gguf</link>
+      <guid isPermaLink="false">3b73bd71-b682-49bd-9fdb-f3ef906e9806</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, OpenRamble Voice v5 sigue tu voz enrolada entre habla solapada sin conexión. Se prueba compilando ore-cli, con tu audio de enrolamiento en --owner-wav y los pesos WeSpeaker en --speaker-weights.</description>
+    </item>
+    <item>
+      <title>Mistral 5 Nano llega en GGUF de 58,0 GB para llama.cpp</title>
+      <link>https://huggingface.co/ox-ox/NemoChonk-Nano-95B-A7B-Preview-GGUF</link>
+      <guid isPermaLink="false">a109b11d-8ce1-44e5-a6bf-ca8381a70f12</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos de lenguaje</category>
+      <description>Publicado el 17 de diciembre, Mistral 5 Nano en GGUF deja el modelo en 58,0 GB para llama.cpp master. Se prueba compilando llama.cpp master y descargando el GGUF con hf download ox-ox/NemoChonk-Nano-95B-A7B-Preview-GGUF --include "NemoChonk-Nano-95B-A7B-Preview-BF16-MXFP4-0000*" --local-dir ..</description>
+    </item>
+    <item>
+      <title>Qwen3-TTS 1.7B llega en GGUF de 1,42 GiB</title>
+      <link>https://huggingface.co/ArifiLabs/Qwen3-TTS-12Hz-GGUF</link>
+      <guid isPermaLink="false">bb7e4add-4246-4848-8fd2-0cb89ba4fc6d</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado el 17 de diciembre, Qwen3-TTS-12Hz 1.7B en GGUF reúne nueve voces y diez idiomas con control de estilo por instrucción en lenguaje natural. Se descarga para llama-voice.cpp con llama-voice-cli --download qwen3-tts-pack --models-dir models.</description>
+    </item>
+    <item>
+      <title>SAVA llega en GGUF de 26,4 MiB para llama-voice.cpp</title>
+      <link>https://huggingface.co/ArifiLabs/SAVA-GGUF</link>
+      <guid isPermaLink="false">4a267df6-8c0b-46c7-8cbe-cbc0122fbc90</guid>
+      <pubDate>Fri, 18 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Publicado el 17 de diciembre, SAVA en GGUF predice actividad de voz y fin de turno a 0, 200, 400 y 800 ms. Se prueba con llama-voice-cli --download sava --models-dir models, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Raccoon 1.0 limpia transcripciones en español en 378 MiB</title>
+      <link>https://huggingface.co/DictionLabs/Raccoon-0.6B</link>
+      <guid isPermaLink="false">15d03dbe-c600-435e-ad4b-fb8cfc040fed</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Postproceso de voz</category>
+      <description>Raccoon 1.0 quita muletillas, repeticiones y autocorrecciones de la salida de un reconocedor en español. Se prueba en llama.cpp con su GGUF Q4_K_M, aunque su licencia CC BY-NC 4.0 excluye el uso comercial.</description>
+    </item>
+    <item>
+      <title>alkove-spot-1 detecta palabras en español sin entrenar</title>
+      <link>https://huggingface.co/alkove-ai/alkove-spot-1</link>
+      <guid isPermaLink="false">3c076d94-f46e-4b31-9383-30ea45569101</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Palabra clave</category>
+      <description>Publicado hoy, alkove-spot-1 detecta en tiempo real cualquier palabra escrita en español sin entrenar un modelo para ella. Puedes probarlo en el navegador escribiendo una palabra y usando una muestra o tu micrófono.</description>
+    </item>
+    <item>
+      <title>FireRedVAD llega en GGUF de 2,25 MiB sin dependencias</title>
+      <link>https://huggingface.co/acuens/FireRedVAD-GGUF</link>
+      <guid isPermaLink="false">21b37d56-4a6e-4a83-be2a-f726546f317a</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Detección de actividad de voz</category>
+      <description>Publicado hoy, FireRedVAD en GGUF empaqueta la familia de 0,6 M de parámetros para correr sin conexión en acuens/infer. Se prueba con acuens-infer vad firered-vad-f32.gguf audio.wav --json, en un motor C99 de hasta 240 KB.</description>
+    </item>
+    <item>
+      <title>AASIST4 baja el error ante voces falsas al 4,05 %</title>
+      <link>https://arxiv.org/abs/2612.23279v1</link>
+      <guid isPermaLink="false">bf74c53b-d705-4e8f-a323-6fef03ffed7c</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Detección de voz sintética</category>
+      <description>Presentado el 14 de diciembre, AASIST4 marca un error igualado conjunto del 4,05 % en 15 pruebas públicas, frente al 16,3 % del mejor detector publicado evaluado en todas. Los autores publican el modelo, el código y los datos, además de una clasificación abierta con 76 sistemas en 34 conjuntos.</description>
+    </item>
+    <item>
+      <title>GigaAM-v4 RNNT baja a 254 MB en ONNX INT8</title>
+      <link>https://huggingface.co/KovaML/GigaAM-v4-RNNT-ONNX-INT8</link>
+      <guid isPermaLink="false">75a5c894-1021-4b8a-8c3f-59883c44bee3</guid>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, GigaAM-v4 RNNT en ONNX INT8 transcribe en CPU sin PyTorch ni Transformers. Se prueba con hf download KovaML/GigaAM-v4-RNNT-ONNX-INT8 --local-dir GigaAM-v4-RNNT-ONNX-INT8, aunque solo cubre ruso e inglés.</description>
+    </item>
+    <item>
+      <title>Sabi-Noema-1.5 llega como 27B abierto para agentes</title>
+      <link>https://huggingface.co/sabicap/sabi-noema-1.5</link>
+      <guid isPermaLink="false">0383448e-0f2b-4a75-acab-3766e6718075</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Modelos de lenguaje</category>
+      <description>Publicado el 16 de diciembre, Sabi-Noema-1.5 tiene un GGUF Q4_K_M de 16 GB bajo Apache 2.0. Ojo al probarlo en llama.cpp: sin el parche incluido, se salta en silencio la segunda pasada LoopRes.</description>
+    </item>
+    <item>
+      <title>dots.scribe FP8 captura el 91,9 % del habla solapada</title>
+      <link>https://huggingface.co/dots-studio/dots.scribe-fp8</link>
+      <guid isPermaLink="false">6a5420a2-b31e-4798-9957-cbfe54b39916</guid>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Publicado hoy, dots.scribe en FP8 devuelve quién habla, cuándo y qué dice en un solo JSON sin diarizador externo. Se prueba con hf download dots-studio/dots.scribe-fp8 --local-dir ./dots.scribe-fp8, aunque cubre chino, inglés y cantonés, sin español.</description>
+    </item>
+    <item>
+      <title>Parakeet TDT 0.6B v3 llega en ONNX de 8 bits</title>
+      <link>https://huggingface.co/FarhadShabani/parakeet-tdt-0.6b-v3-onnx-w8</link>
+      <guid isPermaLink="false">413e957e-628d-4333-a6eb-a718ca597822</guid>
+      <pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, Parakeet TDT 0.6B v3 en ONNX de 8 bits recorta el tamaño total frente a la exportación FP32. En la prueba en inglés de LibriSpeech test-clean, su WER quedó a unas 0,01 puntos porcentuales del FP32.</description>
+    </item>
+    <item>
+      <title>LIVoice-Simul suma un modelo de 0,6B chino-inglés</title>
+      <link>https://arxiv.org/abs/2612.26159v1</link>
+      <guid isPermaLink="false">84bb7d74-64d7-47be-9cb9-f9c6003eb451</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Interpretación simultánea</category>
+      <description>Presentado el 16 de diciembre, el informe técnico de LIVoice-Simul mide la continuidad con GAP, el silencio excesivo por cada 100 caracteres. El 4B queda primero o segundo en 12 de los 13 subconjuntos evaluados.</description>
+    </item>
+    <item>
+      <title>ZerZabar fonemiza español y euskera entre 91 idiomas</title>
+      <link>https://huggingface.co/Tabahi/ZerZabar</link>
+      <guid isPermaLink="false">26bdcd38-a592-426f-9a00-7159724aa130</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Fonemización</category>
+      <description>Publicado hoy, ZerZabar consulta el léxico de pronunciación de cada grupo de idiomas antes que su red neuronal. Se prueba con pip install ZerZabar.</description>
+    </item>
+    <item>
+      <title>NemotronLabs-VoiceChat-11B baja a 8,6 GB en GGUF</title>
+      <link>https://huggingface.co/azerothian/NemotronLabs-VoiceChat-11B-IQ3_S-GGUF</link>
+      <guid isPermaLink="false">0ff37dcc-e520-4dd2-bbba-7965e476bb4d</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Voz en tiempo real</category>
+      <description>Publicado hoy, el paquete GGUF IQ3_S de NemotronLabs-VoiceChat-11B reúne en 8,6 GB un modelo voz a voz full-duplex con llamada a herramientas para NeMo-Speech.cpp. Se prueba con hf download azerothian/NemotronLabs-VoiceChat-11B-IQ3_S-GGUF --local-dir models/voicechat-iq3s, con la salvedad de que solo habla inglés.</description>
+    </item>
+    <item>
+      <title>HILCodec corrige hoy su decodificador ONNX en streaming</title>
+      <link>https://github.com/aask1357/hilcodec</link>
+      <guid isPermaLink="false">a22a43cc-888f-4012-8881-88834a7c3df6</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Códec de audio</category>
+      <description>En HILCodec, el decodificador en streaming no pasaba el índice de bloque a sus bloques residuales y la escala de entrada quedaba siempre en 1. Actualiza los ficheros *_dec.onnx o reexporta tu decodificador, sin reentrenar.</description>
+    </item>
+    <item>
+      <title>es-en-translate-small v67 traduce inglés a español en CPU</title>
+      <link>https://huggingface.co/melser/es-en-translate-small-en-es-v67</link>
+      <guid isPermaLink="false">694bec26-2dc7-4291-851b-47fe31d04ad3</guid>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado hoy, es-en-translate-small-en-es-v67 incluye en el repositorio la exportación CTranslate2 int8 usada en sus medidas. Con esa exportación alcanza 14,16 frases por segundo en una CPU Xeon.</description>
+    </item>
+    <item>
+      <title>Chatterbox V3 tiene ajuste para español de España</title>
+      <link>https://huggingface.co/ResembleAI/Chatterbox-Multilingual-es-es</link>
+      <guid isPermaLink="false">7f4ae824-c3f3-4123-b66a-3d56bb4f9208</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>El ajuste es-ES de Chatterbox Multilingual V3 está optimizado para el español de España en síntesis expresiva y clonación de voz. Su demo oficial permite escucharlo antes de descargar nada.</description>
+    </item>
+    <item>
+      <title>Turbogüela 0.8B llega en GGUF Q4_K_M con español</title>
+      <link>https://huggingface.co/offgrid-ai/turboguela-0.8b</link>
+      <guid isPermaLink="false">fa92ede9-ec69-40c1-91ef-b72ac78096ae</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado hoy, Turbogüela 0.8B mejora un 25 % a su base Qwen3.5-0.8B en las tareas de agente reservadas de sus autores. Incluye español y se prueba con llama-cli -m turboguela-0.8b-Q4_K_M.gguf.</description>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2.0 Q4 llega para llama-server</title>
+      <link>https://huggingface.co/strangelab/Cohere-Transcribe-2.0-llama.cpp-GGUF-Q4</link>
+      <guid isPermaLink="false">6706adce-1c6c-4a4d-8435-ea5a35045b05</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, el par Q4 de Cohere Transcribe 2.0 deja la descarga en 1,21 GB. Se prueba con llama.cpp v1.2.0 mediante llama-server -hf strangelab/Cohere-Transcribe-2.0-llama.cpp-GGUF-Q4 -np 1 -c 2048.</description>
+    </item>
+    <item>
+      <title>Who etiqueta quién habla con una descarga de 32 MB</title>
+      <link>https://huggingface.co/desert-ant-labs/who</link>
+      <guid isPermaLink="false">6a2a22a1-7217-4e68-a6c6-1e7a8f426eef</guid>
+      <pubDate>Thu, 17 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Publicado el 16 de diciembre, Who diariza grabaciones de cualquier duración en el dispositivo con una descarga int8 de 32 MB. Se prueba en navegador o Node con npm i @desert-ant-labs/who, aunque sus puntuaciones publicadas son solo sobre grabaciones en inglés.</description>
+    </item>
+    <item>
+      <title>AEON vLLM 0.35.0 llega a DGX Spark con DFlash2 para Qwen4</title>
+      <link>https://github.com/AEON-7/vllm-ultimate-dgx-spark</link>
+      <guid isPermaLink="false">3ded27ce-5f9b-4210-b2f7-3c56424be683</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Medida hoy en una DGX Spark con AEON4-35B-A3B-LIBERATED-NVFP4, la imagen AEON vLLM Ultimate decodificó 2,49× más rápido en un solo flujo que el vLLM de serie. Se prueba con docker pull ghcr.io/aeon-7/aeon-vllm-ultimate:latest, siguiendo después la receta Qwen4 del repositorio.</description>
+    </item>
+    <item>
+      <title>Align afina marcas por palabra en español con 970 KB</title>
+      <link>https://huggingface.co/desert-ant-labs/align</link>
+      <guid isPermaLink="false">6f83ebaa-df25-455c-8155-bd40a37604e5</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Alineación forzada</category>
+      <description>Publicado hoy, Align corrige las marcas de inicio y fin de cada palabra contra el audio en nueve idiomas, español incluido. Se prueba con npm i @desert-ant-labs/align tras cualquier reconocedor que ya entregue palabras con tiempos.</description>
+    </item>
+    <item>
+      <title>llama.cpp v1.2.0 añade Cohere Transcribe 2.0 y tres TTS</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0</link>
+      <guid isPermaLink="false">cea11cf3-5fd8-46b5-92b1-319c4d16dc78</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Inferencia local</category>
+      <description>Publicado hoy, llama.cpp v1.2.0 incorpora Cohere Transcribe 2.0 como modelo ASR encoder-decoder. Actualizar a esta versión también habilita Reverb, Phonon y Fish Audio Realtime como modelos de audio y TTS.</description>
+    </item>
+    <item>
+      <title>Realtime1-Mini-ATD detecta turnos cada 320 ms</title>
+      <link>https://huggingface.co/fishaudio/realtime1-mini-atd</link>
+      <guid isPermaLink="false">d1706dec-cdb0-43a0-8ca7-c72ce60f0d14</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Publicado el 14 de diciembre, Realtime1-Mini-ATD emite un token de turno cada 320 ms y separa un «mm-hm» de una interrupción real. El precio es alto para un detector: sus 4,86 B de parámetros piden unos 9,3 GiB de VRAM en BF16.</description>
+    </item>
+    <item>
+      <title>Confucius4-R2T2-1.7B corrige CUDA en GGUF de 1.318,2 MB</title>
+      <link>https://huggingface.co/Nairod785/Confucius4-R2T2-1.7B-GGUF</link>
+      <guid isPermaLink="false">46630ab0-5013-4f60-b891-63547fcfc1be</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>La corrección de hoy de Confucius4-R2T2-1.7B en GGUF guarda el embedding en Q5_1 para que audio.cpp no aborte en CUDA. Si bajaste el fichero el 15 o el 16 de diciembre antes de esta revisión, vuelve a descargarlo.</description>
+    </item>
+    <item>
+      <title>Un TTS multilingüe en streaming de 4,6 M corre en un núcleo</title>
+      <link>https://arxiv.org/abs/2612.24460v1</link>
+      <guid isPermaLink="false">893e1c59-dbb4-4b9f-b622-f4bd71376dfe</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado el 15 de diciembre, el modelo ocupa 18,5 MB para ocho idiomas, español incluido. El código y el modelo están publicados para probarlo en local.</description>
+    </item>
+    <item>
+      <title>Overtone llega en GGUF para restaurar audio a 48 kHz</title>
+      <link>https://huggingface.co/ArifiLabs/Overtone-GGUF</link>
+      <guid isPermaLink="false">243b2e31-c681-4d6c-a1bd-2dd26147544b</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Restauración de voz</category>
+      <description>Publicado hoy, Overtone en GGUF restaura voz y música a 48 kHz en llama-voice.cpp v0.7.0 o posterior. Se prueba con llama-voice-cli --download overtone-base --models-dir models, con el fichero q8_0 recomendado en 35,2 MiB.</description>
+    </item>
+    <item>
+      <title>opus-mt-en-es llega a Transformers.js en ONNX int8</title>
+      <link>https://huggingface.co/client-onnx-hub/opus-mt-en-es</link>
+      <guid isPermaLink="false">fb034baa-f722-4b57-a1f1-794b1014bc67</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado hoy, opus-mt-en-es en ONNX empaqueta el modelo inglés→español de Helsinki-NLP para Transformers.js. Se prueba con la variante q8 INT8 en WASM/CPU o con fp16 en WebGPU.</description>
+    </item>
+    <item>
+      <title>Pokka Mini clona voces en español con 162 MB</title>
+      <link>https://huggingface.co/bgub/pokka</link>
+      <guid isPermaLink="false">f0a5719f-eae8-4d5e-b0af-69e4b0f8c4a0</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, Pokka 1.0 corre su variante Mini en CPU a 39,7× tiempo real con un runtime Rust. Se prueba con pip install git+https://github.com/bgub/pokka.git, con pesos y código bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>VoxLock aísla a un hablante enrolado en GGUF de 27,0 MiB</title>
+      <link>https://huggingface.co/ArifiLabs/VoxLock-GGUF</link>
+      <guid isPermaLink="false">ce07cf61-a746-4464-94e3-88a0cba7052d</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Separación de voces</category>
+      <description>Publicado hoy, VoxLock en GGUF se fija en la huella de voz de un hablante enrolado y lo aísla en bloques causales de 24 ms sin usar VRAM. Se prueba en CPU con llama-voice-cli --download voxlock --models-dir models.</description>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B en GGUF de 13,89 GB sin tabla PLE</title>
+      <link>https://huggingface.co/Jakevin/Qwen4-35B-A3B-PLEFree-GGUF</link>
+      <guid isPermaLink="false">96f735c3-7aed-4447-abcc-67fdb18d4668</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado hoy, Qwen4-35B-A3B-PLEFree-GGUF elimina por completo la tabla de n-gramas PLE y deja el modelo en un solo fichero. Se prueba con llama.cpp sin modificar mediante llama-server -m Qwen4-35B-A3B-PLEFree.gguf --spec-type draft-mtp --spec-draft-n-max 3.</description>
+    </item>
+    <item>
+      <title>llama-voice.cpp v0.7.0 reúne 22 motores de voz sin Python</title>
+      <link>https://github.com/ArifiLabs/llama-voice.cpp</link>
+      <guid isPermaLink="false">9e1b9ca0-64ba-4f8b-b3da-a4e95df2d0a6</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Herramientas de voz</category>
+      <description>La v0.7.0 de llama-voice.cpp suma cinco etapas DSP a sus 22 motores neuronales de audio en un binario nativo en C++20. Se prueba en CPU con ./build/llama-voice-cli --download tier1-cpu --models-dir models, una descarga de unos 510 MiB.</description>
+    </item>
+    <item>
+      <title>Nemotron LID v5.0 identifica 100 idiomas en streaming</title>
+      <link>https://huggingface.co/PyRin/nemotron-3.5-asr-streaming-0.6b-lid-v5</link>
+      <guid isPermaLink="false">8b921826-25d4-4d41-875c-cc7beef97adc</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Identificación de idioma</category>
+      <description>Publicado el 15 de diciembre, Nemotron LID v5.0 ya tiene exportación ONNX independiente para ONNX Runtime. Su punto débil para ti está en español: en la prueba CV22 se queda en el 67 %.</description>
+    </item>
+    <item>
+      <title>Nemotron-3-Diarization llega en GGUF para llama-voice.cpp</title>
+      <link>https://huggingface.co/ArifiLabs/Nemotron-3-Diarization-GGUF</link>
+      <guid isPermaLink="false">0c723234-0ff9-4ce1-abd7-62681fd8ff05</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Publicada hoy, la conversión GGUF de Nemotron-3-Diarization sigue hasta ocho hablantes que se solapan en un fichero q8_0 de 102,1 MiB. Se prueba con llama-voice-cli --download nemotron-diarizer --models-dir models, sin Python ni NeMo en tiempo de ejecución.</description>
+    </item>
+    <item>
+      <title>TML-d24 en GGUF NVFP4: 1M de contexto en DGX Spark</title>
+      <link>https://huggingface.co/Xylolabs/TML-d24-varloop-research-GGUF</link>
+      <guid isPermaLink="false">8a9d487e-f141-413a-a645-345746527f3d</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicado hoy, TML-d24-varloop-research en GGUF ocupa 22,92 GB en su fichero NVFP4 completo. Se prueba con llama.cpp b12611 o posterior, porque las compilaciones anteriores dan una salida incorrecta con estos ficheros.</description>
+    </item>
+    <item>
+      <title>MiniTranslator-2B llega a LiteRT-LM en int8</title>
+      <link>https://huggingface.co/litert-community/MiniTranslator-2B</link>
+      <guid isPermaLink="false">ec5eeefc-1a24-4841-a01d-f7152f02ae1f</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado hoy, MiniTranslator-2B para LiteRT-LM traduce entre 22 idiomas con el español entre ellos. Se prueba con litert-lm==0.20.1 y el fichero int8 de 2,55 GB.</description>
+    </item>
+    <item>
+      <title>Pocket TTS llega en ONNX int8 para el navegador, con español</title>
+      <link>https://huggingface.co/CaiThuocLa25/pocket-tts-onnx-web</link>
+      <guid isPermaLink="false">dcfc262b-54ce-489f-b0ab-d488f48a926d</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>La conversión no oficial de Pocket TTS corre en el navegador con ONNX int8 e incluye un paquete en español. En una prueba en navegador real, el audio int8 transcrito con Whisper mantuvo el mismo WER que el paquete oficial.</description>
+    </item>
+    <item>
+      <title>Ergo acierta el 98,8 % en una prueba en español</title>
+      <link>https://www.instagram.com/p/Dg9VHkYjXYO/</link>
+      <guid isPermaLink="false">e4b0df3e-d2c9-4072-b065-9f4ac2fffe77</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos de lenguaje</category>
+      <description>La prueba personal de @carli.code comparó Ergo con seis modelos abiertos en Amazon Bedrock mediante 80 preguntas en español. El dato que cambia la elección es la robustez: Ergo resolvió sin fallos la prueba de instrucciones ocultas en documentos.</description>
+    </item>
+    <item>
+      <title>LightOn-rerank-PW-0.8B llega en ONNX para Crible</title>
+      <link>https://huggingface.co/mattboll/lighton-rerank-pw-0.8b-onnx</link>
+      <guid isPermaLink="false">0faa0dfb-e5a9-4b58-9429-484cbecffbb2</guid>
+      <pubDate>Tue, 15 Dec 2026 19:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicada hoy, la exportación ONNX de LightOn-rerank-PW-0.8B está probada en una NVIDIA GB10 de DGX Spark con ONNX Runtime 1.31.0. Se prueba con hf download mattboll/lighton-rerank-pw-0.8b-onnx --local-dir models/lighton-rerank-pw-0.8b en Crible 1.2.0 o posterior, solo con CUDA.</description>
+    </item>
+    <item>
+      <title>OpenRamble Voice v4 llega en GGUF de 486 MB</title>
+      <link>https://huggingface.co/mikwiseman/openramble-voice-v4-gguf</link>
+      <guid isPermaLink="false">83b6f64c-9b72-461a-b30a-ba640ba29fe2</guid>
+      <pubDate>Tue, 15 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, OpenRamble Voice v4 mete detección automática de idioma y VAD en un único GGUF Q4_K_M para 25 idiomas europeos, español incluido. Se prueba con hf download mikwiseman/openramble-voice-v4-gguf openramble-voice-v4-Q4_K_M.gguf y transcribe-cli de transcribe.cpp.</description>
+    </item>
+    <item>
+      <title>es-en-translate-small-en-es-v3 traduce inglés a español con 77,9 M</title>
+      <link>https://huggingface.co/melser/es-en-translate-small-en-es-v3</link>
+      <guid isPermaLink="false">1afdc4bb-3e9b-4135-9085-d9108e147942</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado hoy, es-en-translate-small-en-es-v3 ajusta el Marian/OPUS de Helsinki-NLP para traducir del inglés al español. Se prueba en CPU con la exportación CTranslate2 int8 de la subcarpeta ctranslate2/small-en-es-int8, con licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Duende 1.7B, voz expresiva desde Jerez</title>
+      <link>https://valendra.tech/en/blog/duende-expressive-1-7b</link>
+      <guid isPermaLink="false">abfe0f58-8230-4a6b-982e-ada015af2bd4</guid>
+      <pubDate>Tue, 15 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Duende Expressive 1.7B delimita seis estilos con etiquetas como [whisper] dentro del propio texto. Para español suma las voces Dave y Chujus a las nueve originales de Qwen3-TTS.</description>
+    </item>
+    <item>
+      <title>CAM++ y TitaNet-small se combinan en un solo ONNX</title>
+      <link>https://huggingface.co/DimQ1/speaker-embedding-hybrid-onnx</link>
+      <guid isPermaLink="false">4726413b-979e-48ee-a544-210e16ff2791</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Identificación de hablantes</category>
+      <description>Con speaker-embedding-hybrid-onnx, una sola sesión ONNX convierte audio mono a 16 kHz en un vector de hablante de 384 valores. Se prueba descargando model.onnx para ejecutarlo con ONNX Runtime en CPU, con licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>DeepSeek-V4.1-Flash del 14 de diciembre corre en una DGX Spark</title>
+      <link>https://huggingface.co/GreenBitAI/DeepSeek-V4.1-Flash-1214-4bit-paged</link>
+      <guid isPermaLink="false">82708846-f6e2-44dd-ae83-a2f09b7e1b26</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>La versión en 4 bits carga desde el SSD solo los expertos que necesita, en lugar de exigir que quepan todos en memoria. Se prueba con gbx_lm --model GreenBitAI/DeepSeek-V4.1-Flash-1214-4bit-paged, con gbx_lm v0.8.11 o posterior.</description>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2 Nano baja a 479,9 MB en sherpa-onnx</title>
+      <link>https://huggingface.co/douinc/cohere-transcribe-2.0-nano-sherpa-onnx-compact</link>
+      <guid isPermaLink="false">d7523fc7-093a-4179-b8e1-d31d42f92df8</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>El paquete compacto para sherpa-onnx recorta un 30,2 % la descarga de sus cinco ficheros. Se prueba en local con sherpa-onnx==2.0.4, con audio mono a 16 kHz.</description>
+    </item>
+    <item>
+      <title>vibr v1.0 restaura voz a 48 kHz en local</title>
+      <link>https://huggingface.co/ferdy252/vibr</link>
+      <guid isPermaLink="false">2ee39af1-986a-4bd1-afe3-017378830205</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Restauración de voz</category>
+      <description>vibr v1.0 está pensado para grabaciones con eco y ruido de fondo, que devuelve como voz seca. Se prueba con pip install git+https://github.com/ferdy252/vibr.git y después vibr clean sobre el fichero que quieras limpiar.</description>
+    </item>
+    <item>
+      <title>Tencent publica LIVoice-Simul-4B para interpretación simultánea</title>
+      <link>https://aiholics.com/tencent-livoice-simul-4b-speech-translation/</link>
+      <guid isPermaLink="false">08137b10-f7c4-4e76-a0fa-2ab0d274f393</guid>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Interpretación simultánea</category>
+      <description>LIVoice-Simul-4B cubre diez direcciones entre chino, inglés, japonés y coreano, sin español ni euskera. La ficha bloquea las descargas desde la Unión Europea pese a la licencia Apache-2.0 anunciada.</description>
+    </item>
+    <item>
+      <title>speaker-separation-1 separa voces en español a 48 kHz</title>
+      <link>https://huggingface.co/Trelis/speaker-separation-1</link>
+      <guid isPermaLink="false">1d77ed40-fd9b-424e-b874-11ff5daec5c7</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Separación de voces</category>
+      <description>speaker-separation-1 no necesita clips de enrolamiento ni marcas manuales de quién habla para repartir la mezcla por hablante. Sus pesos safetensors, con licencia Apache-2.0, están pensados para servirse sin conexión.</description>
+    </item>
+    <item>
+      <title>Euphon VAD-R distingue interrupciones de «mm-hm» en 9,4 MB</title>
+      <link>https://huggingface.co/tetiai/euphon-vad-r</link>
+      <guid isPermaLink="false">d9638c7a-65c1-49bd-8d73-bf591b32fccc</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Publicado el 14 de diciembre, Euphon VAD-R decide cada 20 ms si una voz sobre el agente es una interrupción real o solo un «mm-hm». Se prueba con pip install "git+https://huggingface.co/tetiai/euphon-vad-r", que descarga el modelo int8 una sola vez.</description>
+    </item>
+    <item>
+      <title>Phi-4-mini-instruct en GGUF acelera sus respuestas en tensrun</title>
+      <link>https://huggingface.co/goldnode/Phi-4-mini-instruct-DraftTable-GGUF</link>
+      <guid isPermaLink="false">35958122-7e5c-425e-a4f0-533c03ac244b</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Su tabla de borrador de 58 MB propone los siguientes tokens para que el modelo los compruebe en una sola pasada. Se prueba con tensrun pull -m goldnode/Phi-4-mini-instruct-DraftTable-GGUF:IQ4_XS.</description>
+    </item>
+    <item>
+      <title>yunque pasa texto en español e inglés a fonemas</title>
+      <link>https://huggingface.co/dacert/yunque-g2p</link>
+      <guid isPermaLink="false">5227b01d-908b-468a-aa5b-7ec216caae37</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>yunque deja el WER en español en el 0,1 % con palabras que no vio al entrenar. Se instala con pip install git+https://github.com/dacert/yunque-g2p para correr en CPU con ONNX Runtime.</description>
+    </item>
+    <item>
+      <title>Trelis transcribe español en streaming con bloques de 480 ms</title>
+      <link>https://huggingface.co/Trelis/streaming-transcription-1</link>
+      <guid isPermaLink="false">bce8a857-56c6-4574-8b7b-99e0256ee6a6</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Trelis/streaming-transcription-1 llegó el 14 de diciembre con GGUF oficiales para probarlo en local. El mismo checkpoint alterna entre conservar las muletillas o entregar el texto limpio, según el modo que le pases.</description>
+    </item>
+    <item>
+      <title>Gemma 3 1B en español baja a 0,75 GB en GGUF</title>
+      <link>https://huggingface.co/Animateus/gemma-3-1b-pt-es-GGUF</link>
+      <guid isPermaLink="false">92836e72-f65e-45cc-aba7-2b7dcd60631d</guid>
+      <pubDate>Mon, 14 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Animateus publicó el 12 de diciembre un GGUF Q6_K de Gemma 3 1B con el vocabulario recortado a los tokens que usa el español. Se prueba con llama-cli -hf Animateus/gemma-3-1b-pt-es-GGUF:Q6_K, aunque es un modelo base y pide texto en bruto en lugar de instrucciones de chat.</description>
+    </item>
+    <item>
+      <title>Fish Audio libera Realtime1-Mini, agente de voz full-duplex</title>
+      <link>https://fish.audio/blog/fish-audio-realtime1-mini/</link>
+      <guid isPermaLink="false">662c3659-85e0-4f40-a887-4c8efe0d1842</guid>
+      <pubDate>Mon, 14 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Voz en tiempo real</category>
+      <description>Su modelo Thinker, de 35B con 3B activos por token, escucha el audio bruto y razona sin convertirlo antes en texto. En local hay que emparejarlo con un TTS en streaming para cerrar la salida de voz.</description>
+    </item>
+    <item>
+      <title>Precision-3 será pronto el modelo por defecto en pyannote</title>
+      <link>https://docs.pyannote.ai/models</link>
+      <guid isPermaLink="false">eb97ccd2-0434-43b7-bbc7-11e975a920fa</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Diarización</category>
+      <description>Si no especificas modelo, la API de pyannote sigue usando Precision-2 hasta que Precision-3 tome el relevo. Para que ese cambio no te mueva una integración, fija el modelo explícitamente con "model": "precision-3" o "model": "precision-2".</description>
+    </item>
+    <item>
+      <title>DuplexTurn-Nano detecta turnos en español con 21 MB en CPU</title>
+      <link>https://pypi.org/project/duplexturn/1.0.0/</link>
+      <guid isPermaLink="false">fc3d7ea8-36d2-4090-83e5-daebb9b97985</guid>
+      <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>duplexturn 1.0.0 llegó hoy a PyPI con un modelo ONNX Apache-2.0 para detectar el fin de turno en 14 idiomas, incluido el español. Con pip install "duplexturn[hub]" se prueba en Pipecat cambiando una línea del analizador de turnos.</description>
+    </item>
+    <item>
+      <title>Reverb-TTS llega en GGUF para clonar voces en español</title>
+      <link>https://huggingface.co/ggml-org/Reverb-TTS-GGUF</link>
+      <guid isPermaLink="false">054599f7-fd34-409f-95af-cb25437adeef</guid>
+      <pubDate>Mon, 14 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>La conversión GGUF de Reverb-TTS se prueba desde terminal con llama-tts, también para clonar una voz desde un WAV de referencia y su transcripción exacta. Eso sí, los pesos son CC BY-NC 4.0, así que quedan fuera de un uso comercial.</description>
+    </item>
+    <item>
+      <title>whisper-server hasta 1.9.6 permite una lectura remota fuera de límites</title>
+      <link>https://www.tenable.com/cve/CVE-2026-150756</link>
+      <guid isPermaLink="false">6d429d98-f1c8-40dd-ad74-733bd6566b8a</guid>
+      <pubDate>Mon, 14 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Herramientas de voz</category>
+      <description>El fallo está en whisper_encode_internal, donde manipular offset_t provoca una lectura fuera del búfer en whisper-server. Si lo tienes expuesto, mantenlo fuera de redes no fiables.</description>
+    </item>
+    <item>
+      <title>SLM4ALL-v1, modelo de pesos abiertos de 135M para uso local</title>
+      <link>https://huggingface.co/blog/TMK-AI/introducing-slm4all-v1-a-135m-parameter-open-weigh</link>
+      <guid isPermaLink="false">9c8cafa1-8c39-4b23-a382-42e33aea2bd6</guid>
+      <pubDate>Mon, 14 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>SLM4ALL-v1 ocupa unos 257 MB en safetensors. Funciona mejor como capa de triaje local que resuelve lo rutinario y escala lo complejo a un modelo mayor.</description>
+    </item>
+    <item>
+      <title>Odesa-1 Pro lidera el audio privado con un 6,90 % de WER</title>
+      <link>https://huggingface.co/SperoAI/odesa-1-pro</link>
+      <guid isPermaLink="false">41d9971a-66b0-4757-87bf-960356bca0d2</guid>
+      <pubDate>Mon, 14 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>En español, Odesa-1 Pro queda tercero con un 1,83 % de WER en la parte multilingüe. Para uso comercial, Spero deja mini y fast en Apache-2.0 y reserva Pro a CC BY-NC 4.0.</description>
+    </item>
+    <item>
+      <title>HyperSync-420M v4 alinea voz en español sin separar la vocal</title>
+      <link>https://huggingface.co/HyperAGI/HyperSync-420M-v4</link>
+      <guid isPermaLink="false">a94d703c-a237-4234-a54e-5701a4eed054</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Alineación de voz</category>
+      <description>HyperSync-420M v4 dejó el error medio en español en 0,1179 s por palabra en JamendoLyrics, sin separar la voz. Eso sí, sus pesos de 1,05 GB son CC BY-NC-SA 4.0, así que quedan fuera de un uso comercial.</description>
+    </item>
+    <item>
+      <title>linguonnx 1.7.0a6 traduce en CPU con ONNX, también al euskera</title>
+      <link>https://pypi.org/project/linguonnx/1.7.0a6/</link>
+      <guid isPermaLink="false">d2ee9c56-ba56-4396-8583-c1f2f4f69542</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>linguonnx 1.7.0a6 llegó hoy a PyPI en alfa, con identificación de idioma además de traducción. Si ningún modelo cubre el par, encadena dos: del portugués al euskera pasa por el inglés hasta mt-hitz-en-eu-int8.</description>
+    </item>
+    <item>
+      <title>Tiny-TTS habla español en CPU con 67 MB</title>
+      <link>https://huggingface.co/Scicom-intl/Tiny-TTS</link>
+      <guid isPermaLink="false">ad30e765-c5d4-41f2-820c-aaaa5f52a717</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>La variante xl-without-malaysian de Tiny-TTS genera español a 49 veces tiempo real en un solo núcleo de CPU con pesos de 8 bits. Eso sí, su ficha avisa de que los modelos y sus puntuaciones se reemplazarán a medida que se entrenen versiones mejores.</description>
+    </item>
+    <item>
+      <title>alloy-asr transcribe español en streaming con 727 MB en ONNX</title>
+      <link>https://huggingface.co/DimQ1/alloy-asr-multilingual-onnx</link>
+      <guid isPermaLink="false">21136e0b-93f7-4d94-90f9-d98380d881b7</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>alloy-asr-multilingual-onnx une Parakeet Ultra y GigaAM-v4 en un solo grafo ONNX construido sin entrenamiento. La subcarpeta int4-int8 se descarga y se usa tal cual con el reconocedor ParakeetTdtRecognizer de VoiceType / SpeechLib en CPU.</description>
+    </item>
+    <item>
+      <title>Basil-1B llega a Apple Silicon con MLX</title>
+      <link>https://huggingface.co/platon2001/basil-mlx</link>
+      <guid isPermaLink="false">e67fba94-50ff-44dd-805c-df64606da3d0</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Basil-MLX es un port independiente que ejecuta en local el modelo de difusión de Rhine AI Lab con MLX y Metal. En un M3 Ultra de 80 núcleos, su sampler Swift en BF16 alcanzó 201,55 tokens por segundo en preguntas cortas.</description>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B en NVFP4 llega a 259 tokens/s en una DGX Spark</title>
+      <link>https://github.com/sojufx/Qwen4-35B-A3B-NVFP4-DGX-Spark-Recipe</link>
+      <guid isPermaLink="false">896cfdc4-ccb0-4571-9164-141c140f7780</guid>
+      <pubDate>Sun, 13 Dec 2026 19:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>El perfil lean v2 de la receta de sojufx entró en producción hoy, 13 de diciembre, sobre una sola DGX Spark. Esa cifra es para código con una petición; en prosa se queda en 121,8 tokens por segundo.</description>
+    </item>
+    <item>
+      <title>CrispASR reúne ASR y TTS multilingües en un runtime C++ ggml</title>
+      <link>https://github.com/CrispStrobe/CrispASR</link>
+      <guid isPermaLink="false">6c1bc081-bb66-48e2-b0ec-afe04862c579</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Herramientas de voz</category>
+      <description>CrispASR reúne 150 backends de voz en un solo binario C++, 71 de ellos motores TTS. Descargas el binario de tu plataforma y con -m auto el modelo GGUF se baja en el primer uso, sin Python ni PyTorch.</description>
+    </item>
+    <item>
+      <title>ExLlamaV3 1.7.3 pasa cachés dispersas de Qwen4 y DeepSeek V4.1 a RAM</title>
+      <link>https://mindpattern.ai/s/2026-12-13-exllamav3-1-7-3-moves-qwen4-and-deepseek-v4-1-sparse-attention-caches-into-system-ram</link>
+      <guid isPermaLink="false">e08748d5-96e6-45bb-8d8f-8b2ec3aed352</guid>
+      <pubDate>Sun, 13 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Inferencia local</category>
+      <description>ExLlamaV3 1.7.3 llegó el 12 de diciembre con wheels CUDA 12.8 precompiladas. En tarjetas de 16 a 24 GB con cuantizaciones EXL3 de Qwen4-35B-A3B, sacar esa caché de la GPU deja más VRAM para un contexto más largo.</description>
+    </item>
+    <item>
+      <title>Nemotron 3 Diarization llega en CoreML para Apple Silicon</title>
+      <link>https://huggingface.co/pipit-ai/nemotron-3-diarization-coreml</link>
+      <guid isPermaLink="false">a55936d0-63d3-4929-ab65-ec19229fdd40</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Diarización</category>
+      <description>La conversión CoreML de Nemotron 3 Diarization separa hasta ocho hablantes en streaming sin salir del dispositivo. Su preset fast128 acierta el número de hablantes en las 16 reuniones AMI evaluadas.</description>
+    </item>
+    <item>
+      <title>sanoTTS 0.7.0 añade una voz española de 215 KB</title>
+      <link>https://github.com/Ampixa/sanoTTS</link>
+      <guid isPermaLink="false">f42fcb06-db43-4e44-90c5-282d3e2ae5d8</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>sanoTTS 0.7.0 añade hoy es-nano, una voz española en streaming de unos 110.000 parámetros y unos 215 KB. Para probarla basta pip install "sanotts[piper]", porque la inferencia en Python usa NumPy puro.</description>
+    </item>
+    <item>
+      <title>µSEM-1M-es cabe en 1,4 MB de flash</title>
+      <link>https://huggingface.co/veeso/usem-1m-es</link>
+      <guid isPermaLink="false">ae503137-7963-4130-8822-bda42e064fb6</guid>
+      <pubDate>Sun, 13 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>µSEM-1M-es convierte texto en español en vectores de 64 valores para buscar en manuales sin conexión. Su punto débil es claro: solo el 19,72 % de los comandos de prueba llega al intento correcto.</description>
+    </item>
+    <item>
+      <title>salamandraTA-7b-instruct baja a 7,4 GB en NVFP4</title>
+      <link>https://huggingface.co/Helmcode/salamandraTA-7b-instruct-NVFP4</link>
+      <guid isPermaLink="false">a4f4a135-ea56-43ae-8548-3a64d22b8e88</guid>
+      <pubDate>Sun, 13 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Helmcode ha publicado hoy la cuantización NVFP4 de salamandraTA-7b-instruct, el traductor del Barcelona Supercomputing Center, en un único fichero safetensors. Eso sí, todavía no hay una evaluación de calidad de esta cuantización frente al original en bf16.</description>
+    </item>
+    <item>
+      <title>Puedo prepararte preguntas para el Q&amp;A de Cohere</title>
+      <guid isPermaLink="false">14728361-5a1a-431c-9b11-2bc418b402d0</guid>
+      <pubDate>Sun, 13 Dec 2026 13:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo dejarte un pack breve y priorizado sobre español, diarización y despliegue local para la sesión de Cohere del 14 de diciembre, con un recordatorio antes de que empiece.</description>
+    </item>
+    <item>
+      <title>GigaAM Multilingual v2 llega en ONNX para onnx-asr</title>
+      <link>https://huggingface.co/istupakov/gigaam-multilingual-v2-onnx</link>
+      <guid isPermaLink="false">c561702d-ebdb-41c1-8c84-b83c38a0a222</guid>
+      <pubDate>Sun, 13 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>GigaAM Multilingual v2 en ONNX ya se carga en onnx-asr en INT8 para transcribir 21 idiomas. Al acoplarle un VAD, devuelve cada segmento con sus marcas de inicio y fin en segundos.</description>
+    </item>
+    <item>
+      <title>Voc_FT_4x_8k separa la voz para ASR en 10 MB ONNX</title>
+      <link>https://huggingface.co/KTibow/Voc_FT_4x_8k</link>
+      <guid isPermaLink="false">8ccdbbc6-6d06-4d32-9713-18a1d0ad4a95</guid>
+      <pubDate>Sun, 13 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Separación de voz</category>
+      <description>Voc_FT_4x_8k recorta Voc_FT a una banda de 8,8 kHz pensada para reconocimiento de voz y alineación de letras. En la prueba con WebGPU corrió 3,6 veces más rápido que HTDemucs.</description>
+    </item>
+    <item>
+      <title>Index-Echo-S2TT-9B pasa voz y vídeo a subtítulos bilingües</title>
+      <link>https://huggingface.co/spaces/hugging-apps/index-echo-s2tt-9b</link>
+      <guid isPermaLink="false">6f5dde0b-aa64-43cd-9cdb-31f8d87e4824</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>La demo de Index-Echo-S2TT-9B acepta voz o vídeo en chino y genera un SRT con marcas por frase, la transcripción original y su traducción al español. Eso sí, limita cada entrada a 3 minutos.</description>
+    </item>
+    <item>
+      <title>voiceclonnx reúne 10 motores de conversión de voz en ONNX</title>
+      <link>https://pypi.org/project/voiceclonnx/0.0.5a3/</link>
+      <guid isPermaLink="false">c91b6d12-ddd9-473d-87ab-354d9579dac2</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Conversión de voz</category>
+      <description>voiceclonnx 0.0.5a3 corre sus motores con ONNX Runtime, sin PyTorch en tiempo de ejecución. Eso sí, los pesos de bicodec son no comerciales, así que ese motor queda fuera de un uso comercial.</description>
+    </item>
+    <item>
+      <title>Ai2 publica Molmo 3, visión abierta con razonamiento 3D</title>
+      <link>https://www.insightex.si/news/ai2-releases-molmo-3-an-open-vision-model-built-for-3d-spatial-reasoning</link>
+      <guid isPermaLink="false">1abc2e69-fdbd-451d-a6b3-1ce20b05469f</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Ai2 ha publicado Molmo 3 en versiones de 4B y 8B, con pesos, código y datos de entrenamiento abiertos. En el informe técnico de Ai2, sus estimaciones de distancia quedan cerca del valor real en el 83 % de los casos.</description>
+    </item>
+    <item>
+      <title>IberianVITS pone la voz Dii en 13 variedades ibéricas</title>
+      <link>https://huggingface.co/TigreGotico/IberianVITS_dii_o2i</link>
+      <guid isPermaLink="false">843a8afa-f54a-4227-9d6e-42fee9e7e805</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>IberianVITS reúne en una sola voz el español de España y el euskera. En texto no visto queda por debajo de las voces monolingües en ambas lenguas, así que su valor está en cubrirlas con un solo modelo.</description>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B en NVFP4 llega a una sola DGX Spark</title>
+      <link>https://huggingface.co/cfkydev/Qwen4-35B-A3B-NVFP4-DGX-Spark</link>
+      <guid isPermaLink="false">57971de7-31c4-4555-88ce-c5970132d9c3</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>El paquete de cfkydev verifica un contexto completo de 1M de tokens en una sola DGX Spark. A ese contexto decodificó a 100,4 tokens por segundo tras el prefill.</description>
+    </item>
+    <item>
+      <title>NowCaption publica ASR español en streaming en ONNX int8</title>
+      <link>https://huggingface.co/Techlm77/nowcaption-models</link>
+      <guid isPermaLink="false">dc4c846a-0fc2-4d8e-8f57-f3aad7b326d4</guid>
+      <pubDate>Sun, 13 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>El pack spanish-v4 de NowCaption ya incluye la puntuación en la propia salida. Corre en CPU con un solo hilo mediante sherpa-onnx.</description>
+    </item>
+    <item>
+      <title>Las 54 voces de Kokoro para kokoro-onnx caben en 17,69 MB</title>
+      <link>https://huggingface.co/strangelab/kokoro-82m-voices-v1.0-lossless</link>
+      <guid isPermaLink="false">2dd393ea-2455-489b-8cae-a8f8182cddaf</guid>
+      <pubDate>Sat, 12 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Strange Lab publicó hoy un pack sin pérdida que sustituye el banco de voces de 28,21 MB de kokoro-onnx. Pipecat 1.16.0 lo acepta mediante voices_path, aunque buscar una voz por nombre tarda 47 ms en un Apple M4 frente a 0,19 ms con el banco original.</description>
+    </item>
+    <item>
+      <title>Qwen3.8-27B en una DGX Spark, observado con Elastic</title>
+      <link>https://discuss.elastic.co/t/dec-12th-2026-en-watching-a-local-llm-think-qwen-on-a-dgx-spark-observed-with-elastic/391666</link>
+      <guid isPermaLink="false">c652ce57-1090-40b3-8f98-db9ba2adaa68</guid>
+      <pubDate>Sat, 12 Dec 2026 19:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>La guía publicada hoy pone un canario a lanzar una generación real cada cinco minutos. Su telemetría destapó que la velocidad aparente de prefill a 100K tokens venía sobre todo de aciertos de la caché de prefijo.</description>
+    </item>
+    <item>
+      <title>ettin-reranker-68m baja a 43 MB en ONNX</title>
+      <link>https://huggingface.co/Younicorn/ettin-reranker-68m-v1-ONNX</link>
+      <guid isPermaLink="false">e8cda0d6-80b5-41f7-8db4-9956d99199d6</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>La variante yd-q4sf16 de ettin-reranker-68m-v1 corre en GPU, CPU y wasm con ONNX Runtime. En squad-en mantiene un nDCG@10 del 96,94 %.</description>
+    </item>
+    <item>
+      <title>Qwen3-TTS-12Hz-1.7B-Base llega en ONNX con CPU int8</title>
+      <link>https://huggingface.co/NeuralCodecs/Qwen3-TTS-12Hz-1.7B-Base-ONNX</link>
+      <guid isPermaLink="false">477fafee-930c-45f4-acae-532e6df4d06d</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>La exportación ONNX de NeuralCodecs deja el talker en int8 para correr en CPU con ONNX Runtime. Clona una voz desde una grabación de referencia con su transcripción, también en español.</description>
+    </item>
+    <item>
+      <title>OPUS-MT español-inglés llega en ONNX int8</title>
+      <link>https://huggingface.co/parseh/opus-mt-cat_oci_spa-en</link>
+      <guid isPermaLink="false">2b0be6f9-aec6-41dd-9986-1040027fe8d3</guid>
+      <pubDate>Sat, 12 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Parseh preparó la conversión para el traductor de su app Android con ONNX Runtime. Los pesos son los de Helsinki-NLP publicados en 2022, sin reentrenamiento ni ajuste fino.</description>
+    </item>
+    <item>
+      <title>NeuTTS Air clona voces en ONNX bf16 con 1,1 GB</title>
+      <link>https://huggingface.co/NeuralCodecs/neutts-air-bf16-ONNX</link>
+      <guid isPermaLink="false">e06e6c54-1e97-4237-81b6-369635da7773</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>La exportación de NeuralCodecs genera unos 160 tokens por segundo en una RTX 3090, cuando el tiempo real pide 50. Eso sí, solo se ha probado en inglés y necesita CUDA, porque ONNX Runtime no tiene núcleos bf16 para CPU.</description>
+    </item>
+    <item>
+      <title>open-cascade, con voz Cartesia, gana 17 a 9 a GPT-Live</title>
+      <link>https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF</link>
+      <guid isPermaLink="false">bb0cd1bc-6ff1-44b5-9e4f-a339285e5dbc</guid>
+      <pubDate>Sat, 12 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Voz en tiempo real</category>
+      <description>El GGUF Q4_K_M de Gemma-4-31B-Persona-Voice ocupa 18,7 GB y cabe en una GPU de 24 GB. Eso sí, el modelo está hecho solo para conversación hablada en inglés.</description>
+    </item>
+    <item>
+      <title>Bienenelfe-Mini llega como MoE ligero para investigar</title>
+      <link>https://aleph-alpha.com/en/blog/bienenelfe-mini/</link>
+      <guid isPermaLink="false">09474caa-3223-45f3-8e2c-817df4a924f4</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Bienenelfe-Mini suma 11,9B de parámetros y activa solo 0,65B por token. En FP8 necesita unos 12 GB, así que cabe en una sola GPU.</description>
+    </item>
+    <item>
+      <title>LavaSR v2 restaura voz a 48 kHz en GGUF</title>
+      <link>https://huggingface.co/ArifiLabs/LavaSR-v2-GGUF</link>
+      <guid isPermaLink="false">a3eb0d30-85d3-40f6-a863-570f3091cd3b</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Mejora de voz</category>
+      <description>LavaSR v2 en GGUF regenera el aire y los armónicos que una supresión de ruido agresiva borra por encima de 4 kHz. Su variante Q8_0 corrió en CPU a 153,8 veces el tiempo real.</description>
+    </item>
+    <item>
+      <title>openWakeWord baja a 1 MB en ONNX</title>
+      <link>https://huggingface.co/Younicorn/openWakeWord-ONNX</link>
+      <guid isPermaLink="false">5e8c25c0-052a-4d43-8ef8-1facddf23602</guid>
+      <pubDate>Sat, 12 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Palabra de activación</category>
+      <description>Younicorn reúne en un solo repositorio los grafos ONNX de openWakeWord, cargables directamente desde cualquier programa con ONNX Runtime. La licencia heredada es CC BY-NC-SA 4.0, así que no sirve tal cual para uso comercial.</description>
+    </item>
+    <item>
+      <title>Qwen3-ForcedAligner-0.6B llega en ONNX INT8 con español</title>
+      <link>https://huggingface.co/flache/Qwen3-ForcedAligner-0.6B-ONNX-INT8</link>
+      <guid isPermaLink="false">412a9e22-7498-4fa6-8659-de3a46cf27d7</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Alineación forzada</category>
+      <description>La conversión ONNX INT8 de Qwen3-ForcedAligner-0.6B alinea un audio con su transcripción conocida y marca cada palabra o carácter cada 80 ms. Corre con ONNX Runtime en CPU y GPU.</description>
+    </item>
+    <item>
+      <title>¿Quieres dos modelos nuevos en tu comparativa de voz?</title>
+      <guid isPermaLink="false">2b16abbf-b0e3-4957-86ce-903ff9dd1745</guid>
+      <pubDate>Sat, 12 Dec 2026 13:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo añadir Gvoice-Turn y MAI-Transcribe-2.5 a tu página de ASR, diarización y detección de turno, con enlaces a las fuentes y las cifras del proveedor marcadas como tales. Todo quedará como revisión documental, sin instalar ni probar nada en tu DGX Spark.</description>
+    </item>
+    <item>
+      <title>Inkling 2 Mini Base ya se descarga para una DGX Spark</title>
+      <link>https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base</link>
+      <guid isPermaLink="false">1818bbdf-e1c1-49cb-a7b0-94b5ece2c649</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado el 11 de diciembre, Inkling 2 Mini Base es el checkpoint previo al postentrenamiento, pensado para ajuste fino y no como asistente de chat. En unos 20 GB en NVFP4 y MXFP8, se ejecuta en una sola DGX Spark.</description>
+    </item>
+    <item>
+      <title>PsarAI-Transcribe-2B llega en GGUF con español</title>
+      <link>https://huggingface.co/nphearum/PsarAI-Transcribe-2B-GGUF</link>
+      <guid isPermaLink="false">c8be6d95-8fb3-44f3-9838-7d38f0c0da07</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>PsarAI-Transcribe-2B en GGUF se ejecuta con audio.cpp en CUDA sin Python. La variante q6_k recomendada ocupa 1,86 GB y conserva la precisión de la versión bf16.</description>
+    </item>
+    <item>
+      <title>DGX OS 8.1.1 deja fuera a la DGX Spark</title>
+      <link>https://docs.nvidia.com/baseos/dgx-os-8-user-guide/release-notes</link>
+      <guid isPermaLink="false">9585d6c4-c44a-4ae0-a301-6a3933ec90d5</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>La DGX OS 8.1.1, publicada el 3 de diciembre, actualiza a CUDA Toolkit 13.5.0 sobre Ubuntu 26.04. En su tabla de sistemas compatibles, la DGX Spark figura como no soportada.</description>
+    </item>
+    <item>
+      <title>Phonon gana a OmniVoice en noruego</title>
+      <link>https://huggingface.co/blog/phonon-15-languages</link>
+      <guid isPermaLink="false">643da9c2-8211-4ca6-9a23-fdb8a7e16373</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Se llevó el 61 % de los votos de oyentes nativos frente a un modelo unas 15 veces mayor. En inteligibilidad quedó primero, con voz fija y clonada, en nueve de los diez idiomas nuevos.</description>
+    </item>
+    <item>
+      <title>Puedo preparar tu banco de detección de turno</title>
+      <guid isPermaLink="false">af1fe3b6-231f-4123-9774-d85cf4113024</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo verificar la licencia, los pesos y los requisitos de Gvoice-Turn y Srota-Turn y dejar listos los diálogos, las métricas y los umbrales de la prueba, sin instalar nada hasta tu visto bueno.</description>
+    </item>
+    <item>
+      <title>Duplex-Text-2 gestiona turnos cada 80 ms</title>
+      <link>https://huggingface.co/Trelis/Duplex-text-2</link>
+      <guid isPermaLink="false">4ca65142-25a8-4280-afc4-a8cfde89253f</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Duplex-Text-2 adapta la torre de texto de Qwen3.5-4B a un reloj de 80 ms para decidir cuándo emitir, callar o ceder ante una interrupción. Aun así, trabaja solo con texto y necesita ASR en streaming a la entrada y TTS incremental a la salida.</description>
+    </item>
+    <item>
+      <title>Ling-3.0-tiny baja a 5,81 GB en NVFP4</title>
+      <link>https://huggingface.co/hletrd/Ling-3.0-tiny-Uncensored-NVFP4</link>
+      <guid isPermaLink="false">9ca3e728-c234-45d7-a9ce-df67f9c77568</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>La cuantización NVFP4 de Ling-3.0-tiny se descarga en dos fragmentos. Su variante W4A16 reduce un 28,52 % la divergencia KL media frente a una cuantización RTN del mismo tamaño.</description>
+    </item>
+    <item>
+      <title>FireRed VAD llega en ONNX para onnx-asr</title>
+      <link>https://huggingface.co/istupakov/firered-vad-onnx</link>
+      <guid isPermaLink="false">55c7f4e2-f362-4302-a413-b463de7f171a</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Detección de voz</category>
+      <description>FireRed VAD en ONNX devuelve probabilidades de voz cada 10 ms para audio de 16 kHz. Es la versión offline, pensada para trocear grabaciones largas antes de transcribir cada segmento con onnx-asr.</description>
+    </item>
+    <item>
+      <title>Community-1 en ONNX baja a 8 MB en CPU</title>
+      <link>https://huggingface.co/Younicorn/pyannote-speaker-diarization-community-1-ONNX</link>
+      <guid isPermaLink="false">6481704f-3c94-41d4-975e-ff5d54e78e01</guid>
+      <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Diarización</category>
+      <description>Younicorn reúne en un solo repositorio los grafos ONNX de pyannote/speaker-diarization-community-1, cargables directamente desde cualquier programa con ONNX Runtime. La variante q8 conserva una fidelidad de 0,977 frente a float32.</description>
+    </item>
+    <item>
+      <title>OmniVoice llega en GGUF para clonar voces en más de 600 idiomas</title>
+      <link>https://huggingface.co/ArifiLabs/OmniVoice-GGUF</link>
+      <guid isPermaLink="false">2ad6f52e-8679-44b5-b59e-b7e5ed619b31</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>La conversión Q5_0 de ArifiLabs ocupa 413,52 MiB. En la prueba con una Radeon 780M, sintetizó a 4,52 veces el tiempo real.</description>
+    </item>
+    <item>
+      <title>Cuatro motores prueban Qwen4-35B-A3B a 250K en una DGX Spark</title>
+      <link>https://bitwidth.ai/articles/four-engines-one-dgx-spark-qwen4-35b-a3b-at-250k-context</link>
+      <guid isPermaLink="false">7e4770c7-cc24-4cea-9ff8-97604578cd09</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Con un prompt de 250.000 tokens en una DGX Spark, SGLang y vLLM tardaron 68 segundos en llegar al primer token. Para generar código con contexto corto, llama.cpp dio la vuelta al orden con 79 tokens por segundo.</description>
+    </item>
+    <item>
+      <title>Supertonic-3 ya corre con Transformers.js en ONNX</title>
+      <link>https://huggingface.co/Rubyra1n/Supertonic-3-ONNX</link>
+      <guid isPermaLink="false">c9e7c892-d2e8-4a17-82e4-4527d24d814e</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Supertonic-3 en ONNX ocupa 200 MB en fp16 y cubre 31 idiomas, con el español entre ellos. En WASM, la ficha recomienda cuantizar solo el denoiser a q8, porque cuantizar también el vocoder vuelve la voz ininteligible.</description>
+    </item>
+    <item>
+      <title>Phonon Nano transcribe inglés en solo 8,4 MB</title>
+      <link>https://huggingface.co/FermionResearch/Phonon-Nano</link>
+      <guid isPermaLink="false">9f7c3c69-bb18-4078-9756-ba0b2e48bf7b</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Phonon Nano promedia un 14,59 % de WER en los siete conjuntos ingleses del Open ASR Leaderboard. Puedes probarlo en el navegador mediante WebAssembly, con el audio procesado en tu dispositivo.</description>
+    </item>
+    <item>
+      <title>Elephas v0.3.0 deja la memoria del agente en 4,2 GiB en DGX Spark</title>
+      <link>https://forums.developer.nvidia.com/t/elephas-v0-3-0-dedicated-4-2-gib-nemotron-nvfp4-bf16-anti-compaction-memory-plane-on-dgx-spark-gb10-paired-two-node-104k-benchmark/391896</link>
+      <guid isPermaLink="false">727fa891-535b-4a6e-9cb1-0c5ab346a7cf</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Elephas v0.3.0 mantiene residentes en una DGX Spark los Nemotron-3.5 Embed y Rerank de 1B en unos 4,22 GiB. En su prueba a dos nodos con contexto de 104k, esa memoria logró 20/20 usando 87 veces menos tokens de prompt que el contexto bruto.</description>
+    </item>
+    <item>
+      <title>DPDFNet Turbo mejora la voz en un fichero de 1,4 MB</title>
+      <link>https://huggingface.co/inspirebek/dpdfnet-turbo-model</link>
+      <guid isPermaLink="false">a29e6b22-14ea-4d00-aab6-e8c74d2a1c78</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Mejora de voz</category>
+      <description>DPDFNet Turbo elimina voces de fondo y ruido de calle con un motor nativo en C de un solo núcleo. En un Redmi Note 8T corre unas tres veces más rápido que el tiempo real.</description>
+    </item>
+    <item>
+      <title>p99turn detecta fin de turno e interrupciones para agentes</title>
+      <link>https://huggingface.co/strangelab/streaming-turn-detection-onnx</link>
+      <guid isPermaLink="false">100f1ffd-4d16-4e5b-bc35-4ee18dff34c8</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>La conversión ONNX de p99turn 2.0.0 deja el detector en dos grafos FP32 de 21,55 MB para CPU. La instalación nueva ocupó un 73 % menos de disco en el Mac con Apple silicon probado.</description>
+    </item>
+    <item>
+      <title>Hy-MT3 tropezó con una llave, no con la gramática</title>
+      <link>https://medium.com/@inferencekey/game-translation-seldom-fails-on-grammar-it-fails-on-a-curly-brace-21e164b003e7</link>
+      <guid isPermaLink="false">d7f61cb1-6ae5-4174-8f05-5389e02af86d</guid>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>En euskera, Hy-MT3 convirtió {item_name} en {Eitema_name} durante una prueba con textos de juego. Un comprobador que compare los marcadores con el original caza ese fallo antes de que la traducción llegue a producción.</description>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2.0 llega en ONNX int4 para RealTrans</title>
+      <link>https://huggingface.co/skywood/realtrans-cohere-transcribe-2.0-onnx</link>
+      <guid isPermaLink="false">e17fc651-57af-4f4f-b20e-c22305e3b0ff</guid>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Skywood publicó hoy la conversión ONNX int4 de Cohere Transcribe 2.0 para RealTrans. No sustituye directamente al modelo de Transformers, porque está hecha para el pipeline en C++ de RealTrans.</description>
+    </item>
+    <item>
+      <title>Dexter-1 0.8B mueve el ratón mirando la pantalla</title>
+      <link>https://huggingface.co/SteelmanLabs/Dexter-1-0.8B</link>
+      <guid isPermaLink="false">fa7739b7-cd4e-4127-ad33-2e051cf5cbcb</guid>
+      <pubDate>Fri, 11 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Steelman Labs publicó el 10 de diciembre Dexter-1 0.8B bajo licencia Apache 2.0. La gracia está en el reparto: con gpt-6.2-sol planificando, alcanza un 92,1 % de acierto en HardBench.</description>
+    </item>
+    <item>
+      <title>Kokoro-82M llega a MediaPipe y LiteRT-LM en un solo fichero</title>
+      <link>https://huggingface.co/sairaph-official/Kokoro-82M-bdb0c6b</link>
+      <guid isPermaLink="false">e20a3f30-995f-4c77-848a-b551a0022cf7</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Kokoro-82M para MediaPipe y LiteRT-LM se descarga como un único fichero .litertlm de 295 MB, con el español entre sus idiomas. En un Galaxy S26 con GPU sintetiza de 6 a 10 veces más rápido que el tiempo real.</description>
+    </item>
+    <item>
+      <title>Inkling 2 Mini es gratis y corre en local</title>
+      <link>https://nrmnrd.com/story/inkling-2-mini/</link>
+      <guid isPermaLink="false">4a25ef91-325a-44a2-b761-a5580adf0ccc</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Inkling 2 Mini es un modelo de pesos abiertos de Thinking Machines, publicado el 20 de noviembre de 2026. En la referencia de la compañía corre en NVFP4 sobre una DGX Spark.</description>
+    </item>
+    <item>
+      <title>Community-1 diariza en Apple Silicon con Core ML</title>
+      <link>https://huggingface.co/BuilderHelm/speaker-diarization-community-1-coreml</link>
+      <guid isPermaLink="false">179d8c97-9fed-451e-8d09-1e78872643c7</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Diarización</category>
+      <description>BuilderHelm publicó la conversión a Core ML de speaker-diarization-community-1 para Apple Silicon. En un Apple M5, corre a 334,6× el tiempo real en el Neural Engine con el mismo DER que la referencia.</description>
+    </item>
+    <item>
+      <title>ZAYA1.5-8B-Diffusion marca 61,1 % en SWE-bench</title>
+      <link>https://huggingface.co/Zyphra/ZAYA1.5-8B-Diffusion</link>
+      <guid isPermaLink="false">c1b8e036-0c78-461b-9885-ed97fc18fe8b</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>ZAYA1.5-8B-Diffusion redacta un bloque con difusión enmascarada y lo verifica en la misma pasada hacia adelante. En DGX Spark, vLLM lo sirve desde el primer día con la imagen zaya y menos de 32 peticiones en vuelo.</description>
+    </item>
+    <item>
+      <title>Bilge se abre hoy con cinco modelos descargables</title>
+      <link>https://ismailhakkieren.com/en/blog/tubitak-bilge-open-models-release-december-11</link>
+      <guid isPermaLink="false">6c81744e-1796-4693-9422-d790f1a960b4</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Bilge-gemma3-27B-translate traduce en ambos sentidos entre inglés y turco. El base más pequeño, Bilge-1B-base, suma unos 1.000 millones de parámetros para correr en hardware limitado.</description>
+    </item>
+    <item>
+      <title>Smart Turn v3.2 baja las respuestas prematuras en Color</title>
+      <link>https://huggingface.co/blog/color-speech</link>
+      <guid isPermaLink="false">aafb5e12-3750-4cb9-8ed8-510d6b9a7911</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Color cambió su detector de fin de turno por Smart Turn v3.2, que analiza el audio mientras Qwen3-ASR termina de transcribir. En las mismas grabaciones, las respuestas prematuras bajaron del 33 % al 25 %.</description>
+    </item>
+    <item>
+      <title>VoXtream3: TTS en streaming en 80 idiomas, probado</title>
+      <link>https://ttsnavi.com/blog/voxtream3-kth-full-stream-tts-80-languages-cpu-realtime/</link>
+      <guid isPermaLink="false">c9eff51e-d8f3-4195-b557-ba902cd95bb2</guid>
+      <pubDate>Fri, 11 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>El paper de VoXtream3 reporta un primer paquete de audio a los 20 ms. Al reproducirlo por la ruta PyTorch por defecto, TTS Navi tardó entre 6,4 y 9,4 segundos en emitir el primer frame.</description>
+    </item>
+    <item>
+      <title>Kakao lanza kanana-2-o-1.3b, modelo omnimodal de 1,53B</title>
+      <link>https://tpsreport.news/news/kakao-kanana-2-o-1-3b-omnimodal-model</link>
+      <guid isPermaLink="false">3b3c74fa-9a69-40e0-aec8-7a6d0a72b37a</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>El modelo de Kakao acepta texto, imagen y audio y responde solo en texto. Transcribe conversaciones de hasta 7 hablantes y 20 minutos con etiquetas de hablante y marcas de tiempo.</description>
+    </item>
+    <item>
+      <title>Alfa 1, modelo de 520M entrenado desde cero en español</title>
+      <link>https://arxiv.org/abs/2612.14880v1</link>
+      <guid isPermaLink="false">41c21be3-88bd-4bc0-8266-d7bd5f97009f</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Alfa 1 es un modelo de unos 520 millones de parámetros entrenado desde cero con el español como idioma principal del corpus. Entrenado en una sola GPU de consumo, cabe en placas como Raspberry Pi.</description>
+    </item>
+    <item>
+      <title>Google lanza Gemini Transcribe 1 y Live 1, más baratos y precisos</title>
+      <link>https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/</link>
+      <guid isPermaLink="false">064b2d0c-cf10-45bd-9381-6c83d0b0dfd6</guid>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Google lanzó hoy Gemini Transcribe 1 y Gemini Transcribe Live 1, ya disponibles en la Gemini API y en Google AI Studio. Transcribe 1 baja el error de palabras un 16 % hasta el 2,18 %, frente a su predecesor 3.5.</description>
+    </item>
+    <item>
+      <title>Spark-X2.6-4B Artemis baja un 42 % la divergencia KL en 2,62 GB</title>
+      <link>https://huggingface.co/turintech/Spark-X2.6-4B-Artemis-GGUF</link>
+      <guid isPermaLink="false">9d9568c1-792a-48d4-bb94-924c49465364</guid>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>El GGUF Q4_K_M de Spark-X2.6-4B con Artemis ocupa 2,62 GB, igual que el Q4_K_M de bartowski. En una DGX Spark con llama-server y contexto de 4.096 tokens pide 2,93 GiB de memoria GPU.</description>
+    </item>
+    <item>
+      <title>VoxNexus-MT-0.6B traduce en local en 1.056 direcciones</title>
+      <link>https://www.voxnexus.ai/blog/voxnexus-mt-0-6b-on-device-multilingual-translation</link>
+      <guid isPermaLink="false">05fc060f-6936-459a-a358-0490ad32aafc</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>VoxNexus-MT-0.6B publica un paquete Q4_0 de 346,04 MiB para correr en local con voxnexus-mt.cpp. Su variante SPT1 ocupa unos 160 MiB.</description>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B FLARE alcanza 1M de contexto en DGX Spark</title>
+      <link>https://huggingface.co/JMNI-Labs/Qwen4-35B-A3B-WARMIND-DUO-FLARE</link>
+      <guid isPermaLink="false">45aed239-0d60-4577-a88c-1da2c1ecec20</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>La rama gb10-tp1 de Qwen4-35B-A3B FLARE carga 26,64 GiB en una DGX Spark. El sidecar WARMIND llega desactivado por defecto y solo se activa por petición con steering_scale: 1.0.</description>
+    </item>
+    <item>
+      <title>Flint-v1.1 activa 2.500 millones por token</title>
+      <link>https://huggingface.co/Blaze-Workshop/Flint-v1.1-NVFP4-GGUF</link>
+      <guid isPermaLink="false">fc29d0fe-9345-44f2-abff-d264e1c43c9b</guid>
+      <pubDate>Thu, 10 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>La conversión GGUF NVFP4 de Flint-v1.1 ocupa 21,34 GiB, frente a unos 80 GB en BF16. Retiene el 98,7 % del rendimiento del modelo en precisión completa en seis suites de agentes de código.</description>
+    </item>
+    <item>
+      <title>AmphionLive abierto escucha y habla cada 80 ms</title>
+      <link>https://ttsnavi.com/blog/amphionlive-full-duplex-voice-agent-80ms-emiliaduplex-colab-run/</link>
+      <guid isPermaLink="false">e9124122-cd99-41a6-a3ee-01b4395d6fdb</guid>
+      <pubDate>Thu, 10 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Voz en tiempo real</category>
+      <description>Una cabeza dedicada lee el estado del Thinker y el audio entrante para decidir cuándo ceder el turno. En una T4 gratuita, el modelo de 1,7B acertó dos preguntas habladas.</description>
+    </item>
+    <item>
+      <title>Prepara tu piloto ComfyUI para Smartframe y Flowbox</title>
+      <guid isPermaLink="false">1645800e-f2e4-4d90-95c8-c6901d636cd5</guid>
+      <pubDate>Thu, 10 Dec 2026 13:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo cerrar la primera prueba de tu plantilla ComfyUI: elijo entre el playbook oficial de NVIDIA y el script comunitario, defino una campaña piloto genérica y te dejo los prompts 16:9 y 9:16 con su checklist en Drive, listos para una única ejecución cuando des el visto bueno.</description>
+    </item>
+    <item>
+      <title>Kitten-ASR anota la emoción al transcribir</title>
+      <link>https://github.com/KittenML/KittenTTS</link>
+      <guid isPermaLink="false">90de7f30-a9ea-45cc-83bb-487054bf58c2</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>KittenML publicó Kitten-ASR Enhanced, que devuelve el texto limpio junto a anotaciones de emoción, entrega y acento palabra a palabra. Kitten-ASR Small Enhanced ocupa 417 MB en int4.</description>
+    </item>
+    <item>
+      <title>WeSpeaker ResNet34-LM en GGUF ocupa 12,7 MiB para diarizar</title>
+      <link>https://huggingface.co/ArifiLabs/WeSpeaker-ResNet34-LM-GGUF</link>
+      <guid isPermaLink="false">2771df52-5522-4146-915d-17e41c9c9dec</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Diarización</category>
+      <description>Arifi Labs publicó hoy la conversión GGUF de WeSpeaker ResNet34-LM para llama-voice.cpp. En local convierte una grabación con varios hablantes en un SRT etiquetado por hablante a 37,3 veces el tiempo real.</description>
+    </item>
+    <item>
+      <title>Te preparo la prueba de Cohere y Voxtral para voz</title>
+      <guid isPermaLink="false">1dfc36fe-abad-4779-9b98-17e79f4e2d92</guid>
+      <pubDate>Thu, 10 Dec 2026 13:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo dejarte listo un banco de pruebas con Cohere Transcribe 2 Nano y Voxtral Transcribe 3, con criterios de precisión, diarización y licencia, sin instalar nada en tu DGX Spark hasta que lo apruebes.</description>
+    </item>
+    <item>
+      <title>TranscribePsy2 supera a Parakeet en sus 25 idiomas europeos</title>
+      <link>https://huggingface.co/blog/qvac/transcribepsy2</link>
+      <guid isPermaLink="false">146796e2-ccbc-4062-838f-cabd22ef02ea</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Tether AI Research publicó hoy TranscribePsy2-0.6B con un 19 % menos de errores en inglés que Parakeet-TDT-0.6B-v3. Sus GGUF corren en teléfonos y portátiles, con español entre los 25 idiomas europeos.</description>
+    </item>
+    <item>
+      <title>NLLB 1.3B ya traduce español a valenciano</title>
+      <link>https://huggingface.co/Transducens/nllb-1.3b-es-va</link>
+      <guid isPermaLink="false">826477a8-482e-4272-8b67-d1e444ad1762</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Transducens ajustó NLLB-200 destilado para traducir español a valenciano según la AVL. En español independiente queda por debajo de la base con AVLizador, y rinde mejor en textos cercanos al catalán.</description>
+    </item>
+    <item>
+      <title>Nemotron-3-Diarization en EXLR8 cabe en 278,4 MB</title>
+      <link>https://huggingface.co/kindlingai/nemotron-3-diarization-exlr8</link>
+      <guid isPermaLink="false">22f647f2-897c-4b2d-ac7f-0083098296c9</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Diarización</category>
+      <description>La cuantización EXLR8 de Nemotron-3-Diarization cubre las 31 capas del encoder de audio, el 98,3 % del modelo. En offline, la variante K4 obtiene un DER del 35,93 % con collar de 0,25 s, sin perder frente al FP32.</description>
+    </item>
+    <item>
+      <title>ComfyUI 0.48.0 suma Spark attention y modelos nuevos</title>
+      <link>https://localmodelwatch.tsuchitsuchi.com/en/2026/12/10/comfyui-v0480-released/</link>
+      <guid isPermaLink="false">a992377d-5524-4cd0-bfb4-8ef79d7686f4</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>ComfyUI 0.48.0 ya está publicada con Spark attention en Nvidia y AMD mediante el nodo Model Sparse Attention. Ideogram 4.6 entra en la lista de modelos soportados de esta versión.</description>
+    </item>
+    <item>
+      <title>Cohere Transcribe Nano GGUF ocupa 273,4 MiB en CPU</title>
+      <link>https://huggingface.co/ArifiLabs/Cohere-Transcribe-2.0-Nano-GGUF</link>
+      <guid isPermaLink="false">9dc4b8ca-27b0-46b3-a8d0-5ee63713b9c2</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Arifi Labs publicó hoy la cuantización GGUF de Cohere Transcribe 2.0 Nano para llama-voice.cpp. En un portátil CPU corriente corre a 39,5 veces el tiempo real y sin usar VRAM.</description>
+    </item>
+    <item>
+      <title>Meituan lanza LongCat-AudioDiT2-AR-2.5B bajo licencia MIT</title>
+      <link>https://tpsreport.news/news/longcat-audiodit2-ar-2-5b-diffusion-tts</link>
+      <guid isPermaLink="false">754b75ac-dca8-4a68-ae65-4a2b9c69c8d9</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Meituan publicó LongCat-AudioDiT2-AR-2.5B, un TTS de difusión bloque-autorregresivo de 2.500 millones de parámetros en Hugging Face. Su checkpoint dmdr destila la generación a solo 2 pasos por bloque, frente a los 16 del nft.</description>
+    </item>
+    <item>
+      <title>Nanbeige4.3-3B GGUF ocupa 2,60 GiB como modelo agente</title>
+      <link>https://ginigen-ai-edge-ai-news.static.hf.space/a/nanbeige4-3-3b-gguf-on-your-own-device-looped-3b-agent-2026-12-10.html</link>
+      <guid isPermaLink="false">a1dfec2b-6c4e-4b66-a358-7701d3727365</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>El modelo repite sus 22 capas dos veces por token, así que su caché KV llega a 176 KiB por token en f16. Un repositorio comunitario suma ocho ficheros desde 1,36 GiB en IQ2_XS para equipos con memoria muy justa.</description>
+    </item>
+    <item>
+      <title>VoxNexus lanza cuatro modelos abiertos de voz en el dispositivo</title>
+      <link>https://www.voxnexus.ai/blog/on-device-open-weight-models</link>
+      <guid isPermaLink="false">92920583-84d8-410d-b9a1-2a6316542125</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>El ASR en inglés marca un 8,03 % de error de palabras en la Open ASR Leaderboard, por debajo de Whisper large-v3-turbo. El traductor de 0,6B traduce directamente entre 33 idiomas sin pasar por inglés.</description>
+    </item>
+    <item>
+      <title>Srota-Turn sabe cuándo hablar y cuándo esperar</title>
+      <link>https://huggingface.co/Suraj527/srota-turn</link>
+      <guid isPermaLink="false">6cc80ef2-79f4-4730-bcce-92c9b95a5abe</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Srota-Turn escucha los dos canales de la llamada y cada 80 milisegundos estima si el hablante ha terminado o solo está pensando, y si su solape con el agente es una interrupción real o un simple «mm-hm». En conversaciones que nunca oyó en entrenamiento marca 0,825 de AUC en fin de turno, frente a 0,575 usando solo actividad de voz.</description>
+    </item>
+    <item>
+      <title>Phonon estrena checkpoints en diez idiomas hoy</title>
+      <link>https://github.com/huggingface/open-tts-leaderboard/pull/84</link>
+      <guid isPermaLink="false">e6bb6a32-4e47-4460-ba2f-876bc50a882e</guid>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Phonon suma hoy, 10 de diciembre de 2026, diez idiomas: árabe, finés, hindi, italiano, japonés, coreano, neerlandés, noruego, polaco y sueco. Cada checkpoint es gradium/phonon-40m-&lt;language&gt;, de 40 millones de parámetros, y corre con ptts 0.8.3.</description>
+    </item>
+    <item>
+      <title>Translate PLaMo 3 Sub traduce subtítulos con contexto</title>
+      <link>https://huggingface.co/17slever17/translate-plamo-3-sub-0.8b-GGUF</link>
+      <guid isPermaLink="false">a7dc4e18-e1dc-4d39-bd77-44af382215ea</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Translate PLaMo 3 Sub 0.8B adapta PLaMo 3 Translate 0.8B a los subtítulos y la conversación, con el español entre los idiomas de su ajuste fino. Usa las líneas anteriores y el estilo de quien habla para que cada frase suene natural en su escena.</description>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2 baja a 2,21 GiB en NVFP4</title>
+      <link>https://huggingface.co/devopsfortunato/cohere-transcribe-2.0-NVFP4</link>
+      <guid isPermaLink="false">26be81cb-0afe-4ee0-9b83-8ab57bb409f0</guid>
+      <pubDate>Wed, 09 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>La cuantización NVFP4 de Cohere Transcribe 2 reduce los 4,01 GiB de BF16 a 2,21 GiB, exportada para Blackwell con vLLM. En una DGX Spark GB10 conviene poner VLLM_NVFP4_GEMM_BACKEND=marlin si el FP4 nativo topa con los límites de memoria compartida en sm_121.</description>
+    </item>
+    <item>
+      <title>versorMT-EU10 traduce entre 10 idiomas europeos sin pasar por inglés</title>
+      <link>https://huggingface.co/onnx-community/versorMT-EU10-ONNX</link>
+      <guid isPermaLink="false">98afc0c8-d5f3-49d2-b8ea-57305e103906</guid>
+      <pubDate>Wed, 09 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>versorMT-EU10 en ONNX traduce entre cualesquiera dos de 10 idiomas europeos, español incluido, con solo 45 millones de parámetros. Funciona rotando los embeddings de origen y destino para acercar cada palabra a su traducción antes de corregir orden y gramática.</description>
+    </item>
+    <item>
+      <title>Qwen3-TTS EXLR8 K4 rinde 8,7 veces más en GB10</title>
+      <link>https://huggingface.co/kindlingai/qwen3-tts-12hz-1.7b-base-exlr8</link>
+      <guid isPermaLink="false">4d34f3c8-0727-483b-8b11-77bace30d30e</guid>
+      <pubDate>Wed, 09 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>La medición en GB10 de este 9 de diciembre de 2026 pone el primer audio en 25,2 ms, frente a los 136,3 ms de PyTorch BF16. La variante K4 reduce los pesos activos a 1.310 MB manteniendo la similitud de hablante del BF16 original.</description>
+    </item>
+    <item>
+      <title>Pandemonium en GGUF separa voces que se solapan</title>
+      <link>https://huggingface.co/winds-ai/Pandemonium-gguf</link>
+      <guid isPermaLink="false">164b27eb-4195-48f1-ae78-8e9de61af9fd</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Pandemonium en GGUF escribe las palabras de cada hablante por separado, también cuando se solapan, a partir de la actividad por hablante que le pasa un diarizador. Para correrlo en local hace falta una build de transcribe.cpp con soporte para el hablante objetivo. Tamaño Q8_0: 750 MB.</description>
+    </item>
+    <item>
+      <title>llama.cpp b13102 acelera un 25,7 % el prefill en DGX Spark</title>
+      <link>https://thebenchmarque.com/articles/llamacpp-b13102-dgx-spark-gb10-mmq-stream-k-cutoff</link>
+      <guid isPermaLink="false">0adab303-9622-44da-9f95-dcd33b81e305</guid>
+      <pubDate>Wed, 09 Dec 2026 13:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>llama.cpp b13102 invierte el orden de recorrido de teselas en GB10 para que los bloques compartan filas de pesos en la caché L2. Un binario compilado para sm_120a corre en una DGX Spark, pero pierde la mejora porque el recorrido nuevo exige sm_121a.</description>
+    </item>
+    <item>
+      <title>GLM-5.3-Flash EXL3 corre en una sola DGX Spark</title>
+      <link>https://github.com/MiaAI-Lab/GLM-5.3-Flash-Single-DGX-Spark</link>
+      <guid isPermaLink="false">a275e849-5056-4b16-85c0-051cf731a9d2</guid>
+      <pubDate>Wed, 09 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>El repositorio sirve GLM-5.3-Flash desde un checkpoint EXL3 en una sola DGX Spark de 128 GB con TensorFold. Con CONTEXT=auto y un paralelismo de 4, el contexto llega a 768K tokens en esa memoria unificada.</description>
+    </item>
+    <item>
+      <title>Sophon-Realtime v2 piensa mientras habla</title>
+      <link>https://huggingface.co/adventists-ai/Sophon-Realtime-v2-29B</link>
+      <guid isPermaLink="false">0ecb5d9c-7243-4f1e-a37e-8c4548fd8b7d</guid>
+      <pubDate>Wed, 09 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Voz en tiempo real</category>
+      <description>Sophon-Realtime v2 marca 97,1 en Big Bench Audio, por encima de GPT-Realtime-2, el mejor modelo de voz en tiempo real de OpenAI en esa prueba. Un mismo modelo de 27.000 millones de parámetros decide cuándo has terminado de hablar y distingue una interrupción real de un simple «mm-hm». Build de 4 bits: 32 GB en una GPU. Licencia: Apache-2.0.</description>
+    </item>
+    <item>
+      <title>MiniCPM5-15B-A2.5B, primer modelo local con oro en la IMO y la CMO</title>
+      <link>https://us.acrofan.com/detail.php?number=1028795</link>
+      <guid isPermaLink="false">3b83e8cc-121d-4ee2-9d8d-a2357208d5ac</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>MiniCPM5-15B-A2.5B es un MoE disperso de 15.000 millones de parámetros totales que activa solo 2.500 millones por inferencia. Los pesos ya están disponibles para llama.cpp y Ollama. IMO 2026: 32/42. CMO 2026: 123/126.</description>
+    </item>
+    <item>
+      <title>OmniASR CTC 7B cubre más de 1.600 idiomas</title>
+      <link>https://huggingface.co/hf-audio/omniasr-ctc-7b-v2</link>
+      <guid isPermaLink="false">60ab2f54-89bf-4876-b631-3744d2260a5c</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>OmniASR CTC 7B v2 cubre más de 1.600 idiomas, incluidos cientos que ningún sistema ASR soportaba antes. El resultado sale en minúsculas y sin puntuación.</description>
+    </item>
+    <item>
+      <title>IndexTTS-2.5 suma el español a la clonación de voz</title>
+      <link>https://huggingface.co/Alxej/IndexTTS-2.5</link>
+      <guid isPermaLink="false">23e25104-8e8b-4357-83f7-5ad2f498c75f</guid>
+      <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>IndexTTS-2.5 clona una voz a partir de un solo audio de referencia. El control de la emoción va separado del timbre de esa voz.</description>
+    </item>
+    <item>
+      <title>VesperASR detecta el fin de turno sin temporizador de silencio</title>
+      <link>https://huggingface.co/Xsysrith/VesperASR</link>
+      <guid isPermaLink="false">7d089d5b-4647-4aff-9f1d-01ea31debba4</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>VesperASR quedó tercero de 13 en fin de turno en TurnBench v2, la tabla del 8 de diciembre de 2026. La decisión sale de unas cabezas de 98 millones de parámetros que leen el encoder de Nemotron 3.5 en streaming.</description>
+    </item>
+    <item>
+      <title>PragmaMT 4B traduce chat al inglés en tu ordenador</title>
+      <link>https://huggingface.co/ArvritaLabs/PragmaMT-4B-v0.1-GGUF</link>
+      <guid isPermaLink="false">5f7ec207-b06e-4cd1-aaa0-8a8a88600759</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Arvrita publicó hoy PragmaMT 4B v0.1, un modelo de traducción que convierte el Tenglish, el hinglish y otros diez idiomas en inglés. La descarga GGUF ocupa 2,8 GB y corre en local con llama.cpp.</description>
+    </item>
+    <item>
+      <title>Solar Mini 4.5 se equipara a Qyuan4 entre los modelos pequeños</title>
+      <link>https://www.ajupress.com/view/20261209091670620</link>
+      <guid isPermaLink="false">041c14ca-1d87-4c7f-bcc9-228d9e1d397f</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Upstage anunció hoy Solar Mini 4.5, un modelo para agentes que activa solo 3.000 millones de sus 34.000 millones de parámetros. Puede funcionar en una sola GPU NVIDIA A100.</description>
+    </item>
+    <item>
+      <title>MAI Transcribe 2.5 baja el error de diarización un 66 %</title>
+      <link>https://i10x.ai/news/microsoft-mai-transcribe-2-5-speech-to-text-price-keywords-test</link>
+      <guid isPermaLink="false">cadf4ed2-5d17-427f-a4a6-b39693a3b8cd</guid>
+      <pubDate>Wed, 09 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Microsoft presentó el 3 de diciembre de 2026 MAI Transcribe 2.5 con listas de hasta 10.000 palabras clave por petición. Cuesta 0,10 dólares por hora de audio, igual que MAI Transcribe 2. Idiomas: 65.</description>
+    </item>
+    <item>
+      <title>Qwen4 corre con 57.000 millones de parámetros en hardware modesto</title>
+      <link>https://dataconomy.com/2026/12/08/alibabas-qwen4-model-runs-57b-parameters-on-modest-hardware/</link>
+      <guid isPermaLink="false">c998e60f-a250-4aba-9693-ffc002e51461</guid>
+      <pubDate>Tue, 08 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Qwen4-35B-A3B deja gran parte de su tabla de búsqueda fuera de la GPU, en la RAM del sistema o en un SSD. La versión FP8 puede correr en una DGX Spark.</description>
+    </item>
+    <item>
+      <title>Cohere lanza Transcribe 2 y un Nano ASR de 450M</title>
+      <link>https://cohere.com/blog/transcribe-2</link>
+      <guid isPermaLink="false">7dc1dbd8-bc5e-419a-ae67-e62901786e61</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Transcribe 2 y Transcribe 2 Nano cubren 14 idiomas, español incluido. Transcribe 2 Nano iguala la precisión del modelo original con una cuarta parte de sus parámetros.</description>
+    </item>
+    <item>
+      <title>Seis historias seguidas multiplican las respuestas</title>
+      <link>https://www.threads.com/@carlaconwifi/post/DglW3ROig2S</link>
+      <guid isPermaLink="false">d8cce60c-352d-4b8d-a694-53d6891fe91c</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Instagram</category>
+      <description>Pasar a seis o más historias seguidas elevó las respuestas diarias de 26 a 175 en los datos que Carla Díaz comparte de su propia cuenta. El alcance medio por historia cayó a menos de la mitad en esas secuencias largas. Alcance medio, 1 historia: 20.069. Alcance medio, 6 o más: 9.263. Retención con 4 o más: 79%.</description>
+    </item>
+    <item>
+      <title>Instagram limita el alcance del contenido de IA sin etiqueta</title>
+      <link>https://sucmedia.com/blog/instagram-and-facebook-now-limit-reach-of-unlabeled-ai-content-what-creators-need-to-know</link>
+      <guid isPermaLink="false">363e22d2-653f-4ce5-b094-760732793bc3</guid>
+      <pubDate>Tue, 08 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Instagram</category>
+      <description>Desde el 2 de diciembre de 2026, las fotos fotorrealistas de IA también necesitan etiqueta. Si se repite la omisión, el perfil entero puede perder las recomendaciones.</description>
+    </item>
+  </channel>
+</rss>
