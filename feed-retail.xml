@@ -5,8 +5,64 @@
     <link>https://xkortazar.github.io/feed-xabier/feed-retail.xml</link>
     <description>Novedades de retail para Xabier: IA aplicada a tienda, señalización digital y retail media, comercio agéntico y tendencias de consumo, con foco en Kendu Retail.</description>
     <language>es-ES</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:13:09 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:58:17 +0000</lastBuildDate>
     <generator>Muse — feed RSS retail generado a partir de fuentes web</generator>
+    <item>
+      <title>Mastercard y Adobe: ventas navideñas en EE. UU. +5,7 % y online +13,7 % frente a +2,9 % en tienda</title>
+      <link>https://www.emarketer.com/content/holiday-retail-sales-2026-beat-forecasts-online-growth-gta-vi</link>
+      <guid isPermaLink="false">eef167b1-173b-5c99-a208-1bcb5bb581e3</guid>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 +0100</pubDate>
+      <category>Tendencias de consumo</category>
+      <description>Mastercard SpendingPulse mide un crecimiento del 5,7 % interanual del 1 de noviembre al 20 de diciembre, por encima de su previsión del 5,5 %, con la electrónica y el software subiendo un 18,4 %; Adobe cifra el gasto online en 242.800 millones de dólares, un 8,6 % más. La brecha entre canales se ensancha (online +13,7 % frente a tienda +2,9 % según Mastercard), así que la tienda física compite ya por conveniencia, servicio y recogida inmediata, no solo por surtido.</description>
+    </item>
+    <item>
+      <title>eMarketer: el tráfico desde IA convierte un 60 % mejor, pero solo el 16,6 % compra con IA cada semana</title>
+      <link>https://www.emarketer.com/content/ai-shopping-delivers-strong-sales-retailers-divided-over-how-capitalize</link>
+      <guid isPermaLink="false">99638f51-c4fd-585a-bf2d-cae93a188ecf</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>eMarketer resume datos de Adobe, BCG y PYMNTS: el tráfico referido por IA a retailers de EE. UU. convierte un 60 % mejor que el resto y pasa un 59 % más de tiempo en el sitio, y el 83 % de quienes incorporan IA a sus compras ha cambiado alguna decisión por ella. Aun así, solo el 16,6 % de los internautas estadounidenses usa IA generativa semanalmente para buscar, comparar o comprar: influencia alta en pocos compradores, adopción todavía minoritaria.</description>
+    </item>
+    <item>
+      <title>The Vitamin Shoppe desplegará robots Carter de Robust.AI para pedidos online y reposición de tiendas</title>
+      <link>https://beverageindustrytoday.com/article/964320978-robust-ai-announces-the-vitamin-shoppe-has-selected-its-carter-robots-to-scale-the-retailer-s-ecommerce-business</link>
+      <guid isPermaLink="false">0b26b7e1-cfb4-5774-9ed8-c646b34b6ee1</guid>
+      <pubDate>Tue, 22 Dec 2026 15:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Robust.AI anunció el 22 de diciembre que The Vitamin Shoppe desplegará una flota de robots colaborativos Carter en su centro de distribución de Arizona, con la misma flota atendiendo el picking de comercio electrónico y la reposición a tiendas; no se han publicado tamaño de flota ni plazos. Es la otra cara de la IA en retail: la disponibilidad en lineal empieza en el almacén, y compartir capacidad entre canales evita duplicar automatización.</description>
+    </item>
+    <item>
+      <title>ECN amplía su red DOOH de oficinas en Europa: Londres, Fráncfort, Colonia y París</title>
+      <link>https://invidis.com/news/2026/12/dooh-ecn-expands-european-office-media-network/</link>
+      <guid isPermaLink="false">4e5b88fc-97f3-59da-92be-9249ced0ed44</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>Executive Channel Network sumó en 2026 edificios premium como One Cabot Square en Canary Wharf y 2 y 4 Kingdom Street en Paddington, cuatro inmuebles en Fráncfort, el KölnTurm en Colonia y campus en Nanterre y Meudon, con más acuerdos ya firmados en Reino Unido y Alemania. El DOOH de nicho con audiencia identificable (oficinas de grado A) sigue creciendo: para una red tipo Kendu, el argumento no es el número de pantallas, es quién está delante y con qué frecuencia.</description>
+    </item>
+    <item>
+      <title>Walmart Connect llevará sus herramientas publicitarias de EE. UU. a Sam's Club, Canadá y México en 2027</title>
+      <link>https://chainstoreage.com/walmart-connect-extend-ad-capabilities-sams-club-international</link>
+      <guid isPermaLink="false">b25f3b86-7b07-5062-85b0-d66a595006ad</guid>
+      <pubDate>Mon, 21 Dec 2026 21:20:00 +0100</pubDate>
+      <category>Retail media</category>
+      <description>Walmart extenderá en el primer semestre de 2027 las capacidades de búsqueda patrocinada y display de Walmart Connect EE. UU. a Sam's Club Connect y a Walmart Connect International (México, Centroamérica, Chile y Canadá), con Pacvue y Skai como primeros socios tecnológicos en Canadá y México. La plataforma publicitaria única entre países y formatos es la dirección del retail media: quien venda pantallas en tienda tendrá que integrarse en ese flujo de planificación y medición, no en un circuito aparte.</description>
+    </item>
+    <item>
+      <title>Stripe ya muestra qué agente de IA hizo cada compra: filtro de transacciones agénticas en su panel</title>
+      <link>https://stablecoin-news.net/latest-news/stripe-dashboard-ai-agent-purchase-tracking/</link>
+      <guid isPermaLink="false">c2a2367d-974d-5b80-867e-ed54dd64a18f</guid>
+      <pubDate>Mon, 21 Dec 2026 21:01:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Stripe añadió el 21 de diciembre un filtro de transacciones agénticas en su Dashboard, con una columna que nombra al agente que completó el pago; solo cuentan las compras que el agente inicia y cierra, no las recomendaciones que luego paga la persona. La atribución por agente se vuelve infraestructura básica de comercio: sin saber qué asistente trae y cierra la venta, no hay forma de negociar visibilidad ni de detectar fraude agéntico.</description>
+    </item>
+    <item>
+      <title>Foot Locker estrena Fits: sube una foto de tus zapatillas y la IA monta el conjunto completo</title>
+      <link>https://chainstoreage.com/foot-locker-launches-ai-recommendations-shopper-app</link>
+      <guid isPermaLink="false">1b69d369-9af7-5d03-b90b-ce7ba5ce35cf</guid>
+      <pubDate>Mon, 21 Dec 2026 20:19:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Foot Locker incorporó a su app Fits, su primera experiencia de IA de cara al cliente, construida con la plataforma Strata de Stylitics: el comprador sube una foto de unas zapatillas o una prenda que ya tiene y recibe conjuntos completos con productos en stock, mostrados sobre un modelo generado por IA. Empezar por el armario del cliente, y no por el catálogo, es un patrón trasladable a pantallas en tienda: recomendación a partir de lo que la persona ya posee o lleva puesto.</description>
+    </item>
     <item>
       <title>Actualización CMS señalización: ya son seis plataformas comprometidas y Yodeck pide revocar tokens y claves API</title>
       <link>https://www.avinteractive.com/news/cybersecurity/cyberattacker-breaches-six-digital-signage-cms-platforms-22-12-2026/</link>
