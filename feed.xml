@@ -5,8 +5,136 @@
     <link>https://muse.ai/</link>
     <description>Posts del feed personal de Xabier en Muse: ASR, diarización, detección de turnos, modelos ligeros y DGX Spark.</description>
     <language>es-ES</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:06:22 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:05:29 +0100</lastBuildDate>
     <generator>Muse — feed RSS generado a partir de los posts publicados</generator>
+    <item>
+      <title>Villanova2-15B-A3B llega en GGUF con español, sin euskera</title>
+      <link>https://huggingface.co/VillanovaAI/Villanova2-15B-A3B-GGUF</link>
+      <guid isPermaLink="false">089c0757-7fd0-41ab-99a3-e962a6bf1496</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Anunciado ayer, Villanova2-15B-A3B en GGUF traduce entre inglés e italiano, alemán, español y francés, sin euskera entre sus cinco idiomas principales. Se prueba en local con llama cli -hf VillanovaAI/Villanova2-15B-A3B-GGUF:Q8_0, bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>De 4B a 120B, siete configuraciones caben en una DGX Spark</title>
+      <link>https://slashmantools.us/blog/dgx-spark-which-llms-fit-128gb/</link>
+      <guid isPermaLink="false">2790e3b2-9877-4d86-b9e7-cb4aabc4e649</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicada ayer y actualizada hoy, la tabla medida en una DGX Spark registró carga, memoria pico y velocidad a dos profundidades de contexto. El gpt-oss-20b MXFP4 fue el modelo pequeño más rápido, con 71,4 tok/s junto a un Qwen3.8-27B residente.</description>
+    </item>
+    <item>
+      <title>llama-voice.cpp v0.7.3 pasa el vocoder a CPU si la GPU está ocupada</title>
+      <link>https://github.com/ArifiLabs/llama-voice.cpp/releases/tag/v0.7.3</link>
+      <guid isPermaLink="false">551eb03f-46ad-420d-9692-f5ad06f5ab59</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Herramientas de voz</category>
+      <description>Publicada el 22 de diciembre, la v0.7.3 de llama-voice.cpp mueve la vocodificación HiggsDAC a CPU cuando un LLM local está generando en la misma GPU. Se prueba con el pack lite de 485 MiB, solo CPU, mediante llama-voice-cli --download lite, bajo licencia MITNC-1.0.</description>
+    </item>
+    <item>
+      <title>Z.ai publica los pesos abiertos de GLM-5.4, de 780 GB</title>
+      <link>https://gpujournal.ai/story/z-ai-glm-5-4-open-weights-dec-23</link>
+      <guid isPermaLink="false">f625fb63-52b7-4d7f-9875-4f6b0a923660</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos de lenguaje</category>
+      <description>Publicado ayer, GLM-5.4 repite un bloque de 28 capas dentro de sus 78 almacenadas, hasta ejecutar 106 por token. La configuración mínima que lista vLLM son cuatro GB300, así que no es una descarga para probar en una sola máquina.</description>
+    </item>
+    <item>
+      <title>Parakeet Ultra llega en ONNX INT8 selectivo de 948 MB</title>
+      <link>https://huggingface.co/ideaplexa/parakeet-ultra-onnx-u8</link>
+      <guid isPermaLink="false">18a37ae3-bc6d-4cdf-8276-8abb306801db</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado ayer, Parakeet Ultra en ONNX cuantiza en INT8 solo algunas matrices y deja el resto en FP32. Se prueba en CPU con parakeet-rs, con español entre los idiomas medidos y licencia CC BY 4.0.</description>
+    </item>
+    <item>
+      <title>Lyrion reúne nano-LLM en español para ESP32-S3 en GGUF</title>
+      <link>https://huggingface.co/lyrionx/Lyrion-ESP32-ES-GGUF</link>
+      <guid isPermaLink="false">3f73e308-49cd-44d4-bc0a-23cf95344aca</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicada el 22 de diciembre, la familia Lyrion reúne dos nano-LLM en español entrenados desde cero para funcionar sin conexión. Se prueba en ESP32-S3 N16R8, Android o PC con el Q5_K_M de 6,70 MB (huggingface-cli download lyrionx/Lyrion-ESP32-ES-GGUF lyrion_x_final_q5_k_m.gguf --local-dir ./lyrion), bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>Kokoro multi-lang llega en fp16 para sherpa-onnx</title>
+      <link>https://huggingface.co/Assistant2525/kokoro-multi-lang-v1_0-fp16</link>
+      <guid isPermaLink="false">960e050b-f829-43b5-acb1-23df5c98546d</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, kokoro-multi-lang-v1_0-fp16 convierte a float16 los 443 tensores de pesos del paquete de sherpa-onnx y deja idénticos los otros 376 ficheros. Se prueba descargando kokoro-multi-lang-v1_0-fp16.tar.bz2, con Kokoro-82M bajo Apache-2.0 y los datos de eSpeak NG bajo GPL-3.0-or-later.</description>
+    </item>
+    <item>
+      <title>Clover-35B Q3_K_M rinde 149 tok/s en una DGX Spark</title>
+      <link>https://huggingface.co/datasets/jx25520/clover-35b-quant-battery</link>
+      <guid isPermaLink="false">dc76e0e0-7c3a-4640-a1ca-edd4a8e8e9f2</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicada hoy, la batería de cuantización de Clover-35B-A3B-Preview midió cuatro formatos en una sola DGX Spark. Se prueba el Q3_K_M, de 16 GB, con llama-server -m Clover-35B-A3B-Preview-Q3_K_M.gguf --spec-type self, sin licencia indicada en su ficha.</description>
+    </item>
+    <item>
+      <title>openWakeWord llega en GGUF de 4,71 MiB con cinco activaciones</title>
+      <link>https://huggingface.co/ArifiLabs/openWakeWord-GGUF</link>
+      <guid isPermaLink="false">7970b4a4-9473-4c1d-ba34-9bf5d796e6ec</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Palabras de activación</category>
+      <description>Publicado ayer, openWakeWord en GGUF mete las tres etapas del pipeline en un solo fichero para llama-voice.cpp, sin Python ni ONNX Runtime. Se prueba con llama-voice-cli --download openwakeword --models-dir models, con pesos bajo Apache-2.0 y el runtime bajo MITNC-1.0.</description>
+    </item>
+    <item>
+      <title>voxalign alinea por palabras en el navegador sin ElevenLabs</title>
+      <link>https://adam.strojek.info/posts/2026-12-23-stop-paying-elevenlabs-for-forced-alignment-you-can-even-run-it-in-your-browser/</link>
+      <guid isPermaLink="false">ef5bf09d-4cd2-4d0a-9aca-382a402b1613</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Alineación forzada</category>
+      <description>Presentado hoy, voxalign calcula la marca de cada palabra en el navegador con WebAssembly y WebGPU, sin enviar la grabación a un servidor. Se prueba con cargo install voxalign-cli, con código abierto bajo licencia MIT o Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Dory2.0-4B llega en GGUF con bucles ajustables</title>
+      <link>https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF</link>
+      <guid isPermaLink="false">8dfcc223-a8bb-4f1f-a0e2-47479eb9f4c7</guid>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado ayer, Dory2.0-4B en GGUF repite un bloque compartido de una a cuatro veces por petición sin añadir parámetros. Se prueba descargando NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16.gguf para la rama de llama.cpp que indica su ficha, solo en inglés y bajo OpenMDW-1.1.</description>
+    </item>
+    <item>
+      <title>Bergamot llega en espejo con euskera, español e inglés</title>
+      <link>https://huggingface.co/seungduk/bergamot-translation-models</link>
+      <guid isPermaLink="false">50b099eb-ef3e-4c60-b297-df1297a02b1c</guid>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado ayer, bergamot-translation-models reúne 114 direcciones hacia o desde el inglés, con eu-en, en-eu, es-en y en-es, así que el euskera está, pero no hay par directo euskera-español. Se prueba cargando su motor WebAssembly desde el navegador, porque el espejo sirve los ficheros con CORS, bajo licencia MPL-2.0.</description>
+    </item>
+    <item>
+      <title>Ling-3.2-air llega en GGUF Q4_K_M de 72 GiB</title>
+      <link>https://huggingface.co/tangxinyao/Ling-3.2-air-GGUF</link>
+      <guid isPermaLink="false">05bad00b-127d-4829-95e1-b118f843a577</guid>
+      <pubDate>Wed, 23 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Modelos de lenguaje</category>
+      <description>Publicado hoy, Ling-3.2-air en GGUF convierte el modelo multimodal de inclusionAI, con 124B totales y 5,5B activos. Se prueba descargando Ling-3.2-air-Q4_K_M.gguf para llama.cpp y sumando el tokenizer.json del repositorio original.</description>
+    </item>
+    <item>
+      <title>Pocket TTS en ONNX v2 suma español de 6 capas en 173 MB</title>
+      <link>https://huggingface.co/theoracleguy/pocket-tts-onnx-v2</link>
+      <guid isPermaLink="false">968f5fa2-8927-4275-b784-2f44a3da2c1c</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado ayer, pocket-tts-onnx-v2 reúne siete paquetes ONNX de 173 MB con español y sin euskera entre sus idiomas. Cada paquete se prueba con su propio pocket_tts_onnx.py, bajo licencia CC BY 4.0.</description>
+    </item>
+    <item>
+      <title>EdgeIn-Omni-2B llega en GGUF de 1,63 GiB para llama-voice.cpp</title>
+      <link>https://huggingface.co/ArifiLabs/EdgeIn-Omni-2B-GGUF</link>
+      <guid isPermaLink="false">34dc1658-dcee-4c39-8892-4886f5e0312e</guid>
+      <pubDate>Wed, 23 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Voz a voz</category>
+      <description>Publicado ayer, EdgeIn-Omni-2B en GGUF es un modelo voz a voz full-duplex de 2B que da el primer audio en 70,9 ms. Se prueba con llama-voice-cli --download edgein-pack --models-dir models/EdgeIn-Omni-2B, con pesos bajo CC-BY-NC-SA 4.0 y sin idiomas indicados en su ficha.</description>
+    </item>
+    <item>
+      <title>xlm-roberta-punctuation-truecase-int8 puntúa español en ONNX int8</title>
+      <link>https://huggingface.co/Synapsr/xlm-roberta-punctuation-truecase-int8</link>
+      <guid isPermaLink="false">63a36db6-319e-4894-b436-a46f091550fe</guid>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Postproceso de ASR</category>
+      <description>Publicado ayer, xlm-roberta-punctuation-truecase-int8 añade mayúsculas y puntuación a la salida de un ASR sin cambiar ninguna palabra. Se prueba descargando q8.onnx, de 278,9 MB, para ONNX Runtime, con español medido y sin euskera entre los 23 idiomas validados, bajo licencia Apache-2.0.</description>
+    </item>
     <item>
       <title>Community-1 llega en ONNX con segmentación y embeddings</title>
       <link>https://huggingface.co/Tinigon/mc3d-speaker-models</link>
