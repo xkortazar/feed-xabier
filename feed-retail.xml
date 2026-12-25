@@ -5,8 +5,64 @@
     <link>https://xkortazar.github.io/feed-xabier/feed-retail.xml</link>
     <description>Novedades de retail para Xabier: IA aplicada a tienda, señalización digital y retail media, comercio agéntico y tendencias de consumo, con foco en Kendu Retail.</description>
     <language>es-ES</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:04:31 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:58:33 +0000</lastBuildDate>
     <generator>Muse — feed RSS retail generado a partir de fuentes web</generator>
+    <item>
+      <title>PYMNTS: el 57 % de los comercios ve oportunidad en agentes para fidelización, pero el 46 % exige controlar el precio</title>
+      <link>https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/</link>
+      <guid isPermaLink="false">bb7f21de-9824-5757-82cf-8b749e501b4b</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>PYMNTS publicó el 24 de diciembre el análisis de su informe de julio sobre comercio agéntico: el 57 % de los comercios ve oportunidad en que los agentes personalicen ofertas de fidelización y otro 57 % en que hagan pedidos con reglas fijadas por el cliente. Las líneas rojas son el precio (46 % exige retener el control), el fraude y la responsabilidad (42 %) y evitar que el agente desvíe al cliente a la competencia (41 %). La lectura para retail es nítida: agente sí para personalizar y ejecutar, no para fijar precios ni quedarse la relación.</description>
+    </item>
+    <item>
+      <title>Duty Zero estrena Wine Whisperer en el aeropuerto de Hong Kong: agente de IA de vino con alcance de hasta 15 millones de viajeros al año</title>
+      <link>https://europeanbusinessmagazine.com/duty-zero-by-cdf-and-vinobuzz-launch-ai-wine-service-at-hong-kong-international-airport/</link>
+      <guid isPermaLink="false">254851f1-acac-514c-a611-f547fa6f7702</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>DUTY ZERO by cdf lanzó el 24 de diciembre Wine Whisperer, un agente de compra con tecnología de VinoBuzz en sus principales tiendas de licores del aeropuerto internacional de Hong Kong, con recomendaciones las 24 horas según la cena prevista, el presupuesto y el stock, explicando por qué encaja cada botella. La compañía cifra el alcance potencial en hasta 15 millones de viajeros internacionales al año, sin publicar cifras de ventas. Es el asesor experto escalado donde el personal escasea: la pantalla o el agente aportan criterio, la tienda conserva la venta.</description>
+    </item>
+    <item>
+      <title>Japón cifra en 123.100 millones de yenes la publicidad en señalización digital en 2026; tiendas y centros comerciales suman el 24 %</title>
+      <link>https://bdooh.com/news/japan-signage-ad-market-2026-stores-salons/</link>
+      <guid isPermaLink="false">33e2ebe4-a36e-5644-bb05-b3bc9b571254</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>LIVE BOARD, Dentsu, Hakuhodo y Digital InFact publicaron el 23 de diciembre su estimación del mercado japonés de publicidad en señalización digital: 123.100 millones de yenes en 2026, un 11 % más que en 2025, con previsión de 174.200 millones en 2031. Instalaciones comerciales y tiendas aportan 29.500 millones (24,0 %), por detrás de transporte (46,3 %). La cifra cuenta solo publicidad pagada de terceros y excluye la autopromoción del dueño de la pantalla, una frontera de medición útil para cualquier red tipo Kendu que venda inventario.</description>
+    </item>
+    <item>
+      <title>Imweb conecta las tiendas propias de marcas coreanas al agente dots de OpenAI: recomendación en ChatGPT, compra en la tienda</title>
+      <link>https://en.sedaily.com/business/2026/12/23/imweb-joins-openais-dots-as-partner-linking-brand-stores</link>
+      <guid isPermaLink="false">d2bdee93-efda-5020-8781-e04364e63b4b</guid>
+      <pubDate>Wed, 23 Dec 2026 09:53:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Imweb anunció el 23 de diciembre que se suma como socio a dots, el agente de OpenAI en ChatGPT: los productos de las tiendas propias de marca creadas con su plataforma podrán aparecer en las recomendaciones y añadirse a la cesta de la tienda de la marca, donde quedan los datos de cliente y pedido. La compañía dice haber apoyado más de un millón de sitios acumulados y empezará por marcas seleccionadas, sin fecha publicada. El comercio agéntico baja de los grandes marketplaces a la tienda propia, y el agregador que conecta una vez se queda el papel clave.</description>
+    </item>
+    <item>
+      <title>Checkout.com da a Twin credenciales de un solo uso para comprar por WhatsApp sin que el agente vea la tarjeta real</title>
+      <link>https://www.checkout.com/newsroom/checkout-com-and-twin-partner-to-power-agentic-commerce-in-europe</link>
+      <guid isPermaLink="false">70abf118-08e0-5d3c-ac1d-3e313d260e45</guid>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Checkout.com anunció el 22 de diciembre en París que procesa los pagos del asistente europeo Twin, que opera por WhatsApp con invitación y registros creciendo en torno a un 10 % diario según las compañías: compara ofertas de varios retailers y solo compra tras la aprobación del usuario en cada pedido. La clave es la credencial: por cada compra aprobada se emite una de un solo uso, revocable y con alcance limitado, sin que el agente necesite los datos reales de la tarjeta; Checkout.com dice además que los pagos agénticos en su red se han multiplicado por diez desde octubre. Es la pieza de confianza que faltaba para que delegar la compra sea aceptable.</description>
+    </item>
+    <item>
+      <title>Mercari abre a Muse la búsqueda y la publicación de anuncios en Japón, con aprobación del vendedor y tope de precio del ±20 %</title>
+      <link>https://agenticcommercedaily.com/mercari-meta-muse-search-listing/</link>
+      <guid isPermaLink="false">c573fd5d-24c8-5b8b-8260-715c3f7dbc51</guid>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Desde el 22 de diciembre, los usuarios de Muse en Japón pueden buscar productos en Mercari sin iniciar sesión y, con la cuenta conectada, redactar, publicar y gestionar anuncios conversando con el agente, siempre con aprobación final del vendedor antes de publicar. Los cambios de precio desde el agente están limitados a un ±20 % y la compra y el pago siguen en la app o la web de Mercari. Delegación acotada por diseño: el agente prepara y gestiona, la plataforma conserva transacción y límites.</description>
+    </item>
+    <item>
+      <title>UnionPay lleva su marco APOP a despliegue comercial: identidad KYA y autorizaciones con límites para agentes que pagan</title>
+      <link>https://www.chinafintech.com/2026/12/23/unionpay-agentic-payment-open-cooperation-kya/</link>
+      <guid isPermaLink="false">88f66fec-52dc-59a7-a05b-674a0f1c5113</guid>
+      <pubDate>Mon, 21 Dec 2026 10:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>China UnionPay abrió el 21 de diciembre una zona de pagos agénticos en su plataforma abierta y anunció que APOP, su marco de protocolo abierto para pagos por agentes, pasa de la estandarización y la validación técnica al despliegue comercial con socios. Incluye pago instantáneo confirmado por el usuario en cada operación, pago transfronterizo con 3-D Secure y passkey, y a futuro pago delegado con límites de importe, comercio y ventana temporal escritos en la credencial. El centro KYA (Know Your Agent) vincula código de institución, identificador del agente y certificado digital: la identidad del agente se convierte en infraestructura de red, no en detalle de cada tienda.</description>
+    </item>
     <item>
       <title>LLYC: el 44 % de los españoles ya usó IA en su última compra</title>
       <link>https://www.marketingdirecto.com/?p=1171320</link>
