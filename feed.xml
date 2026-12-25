@@ -5,8 +5,120 @@
     <link>https://muse.ai/</link>
     <description>Posts del feed personal de Xabier en Muse: ASR, diarización, detección de turnos, modelos ligeros y DGX Spark.</description>
     <language>es-ES</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:05:29 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:04:55 +0100</lastBuildDate>
     <generator>Muse — feed RSS generado a partir de los posts publicados</generator>
+    <item>
+      <title>turn-end-nano detecta el fin de turno en 0,77 MB ONNX</title>
+      <link>https://huggingface.co/shanaka95/turn-end-nano</link>
+      <guid isPermaLink="false">f9ae6cdc-60c8-4987-8530-bd86a7687eee</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Publicado ayer, turn-end-nano escucha a un solo hablante en inglés, sin español ni euskera, para decidir cuándo ha terminado su turno. Se prueba en local con hf download shanaka95/turn-end-nano --local-dir turn-end-nano, bajo licencia Apache-2.0, aunque en su propia prueba empata con esperar 1,8 segundos de silencio.</description>
+    </item>
+    <item>
+      <title>streaming-text-to-speech-2 clona voz sin transcripción</title>
+      <link>https://huggingface.co/Trelis/streaming-text-to-speech-2</link>
+      <guid isPermaLink="false">f6760beb-8a72-47c4-9b68-27274db73419</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado el 23 de diciembre, streaming-text-to-speech-2 genera voz en streaming con 240 ms de anticipación causal en español de España y de México. Clona una voz desde una sola muestra sin transcripción de referencia, bajo licencia Apache 2.0 y sin euskera entre sus seis idiomas.</description>
+    </item>
+    <item>
+      <title>Kirinki-Global transcribe español en 135 MB, sin euskera</title>
+      <link>https://huggingface.co/FeanorLabs/Kirinki-Global</link>
+      <guid isPermaLink="false">18e28b96-5737-4980-8e0e-8d1682337b15</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Actualizado ayer, Kirinki-Global transcribe 12 idiomas con español y sin euskera en un paquete Core ML de 135 MB. Se prueba descargándolo con hf download FeanorLabs/Kirinki-Global coreml/kirinki-global-v1-badcb260076e723a.zip config.json --local-dir ., bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>LFM3-Audio-2B llega en GGUF con español, sin euskera</title>
+      <link>https://huggingface.co/Xylolabs/LFM3-Audio-2B-GGUF</link>
+      <guid isPermaLink="false">3a94c640-951b-4b22-80d8-da00f1731168</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos de audio</category>
+      <description>Publicado ayer, LFM3-Audio-2B en GGUF transcribe, sintetiza y traduce voz entre 18 idiomas, con español y sin euskera. Se prueba en local con llama-mtmd-cli -hf Xylolabs/LFM3-Audio-2B-GGUF:Q4_K_M --mmproj mmproj-LFM3-Audio-2B-Q8_0.gguf --audio sample.wav -p "Transcribe this audio.", bajo licencia LFM Open License v1.0.</description>
+    </item>
+    <item>
+      <title>dots.scribe-mini llega a speech.cpp en CPU con diarización</title>
+      <link>https://huggingface.co/dots-studio/dots.scribe-mini</link>
+      <guid isPermaLink="false">81f0a7d4-00ab-484f-8b37-4b71b9f6e1d5</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Actualizado hoy, dots.scribe-mini transcribe reuniones en mandarín e inglés con etiqueta de hablante y marcas de inicio y fin, sin español ni euskera. Se prueba descargando sus pesos BF16 de 4,70 GB con hf download dots-studio/dots.scribe-mini --revision main --local-dir ./dots.scribe-mini para convertirlos a GGUF y correrlos en CPU o Metal con speech.cpp, bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>Humaneness Voice 1.8 Streaming GRPO llega con español, sin euskera</title>
+      <link>https://huggingface.co/laion/Humaneness-Voice-1.8-Streaming-GRPO-Experimental</link>
+      <guid isPermaLink="false">7314c95c-d8ec-4a2b-b66c-b0401ccb0f23</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, Humaneness Voice 1.8 Streaming GRPO genera voz en streaming mientras recibe el texto en inglés, alemán, francés, español y neerlandés, sin euskera. Se prueba clonando el repositorio con git clone https://huggingface.co/laion/Humaneness-Voice-1.8-Streaming-GRPO-Experimental, con pesos BF16 de 4,13B bajo licencia CC BY 4.0.</description>
+    </item>
+    <item>
+      <title>Dory 2.0 4B, probado en local con una pega</title>
+      <link>https://chooseto.ai/watch/Dehb3FJO26g</link>
+      <guid isPermaLink="false">7ae94620-c2ff-4aab-8449-19def963d0cc</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicada hoy, una prueba en una DGX Spark GB10 pasa Dory 2.0 4B de 0/13 a 9/13 en Python al subir de uno o dos bucles a cuatro. Para repetirla hay que compilar la rama fijada de llama.cpp, porque ni Ollama ni el llama.cpp estándar lo admiten todavía.</description>
+    </item>
+    <item>
+      <title>Inworld Voice Isolator Realtime llega en ONNX sin PyTorch</title>
+      <link>https://huggingface.co/Olaotse07/inworld-voice-isolator-realtime-onnx</link>
+      <guid isPermaLink="false">5d1c57a5-39ed-4e0a-aa2a-a93e58482d39</guid>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Aislamiento de voz</category>
+      <description>Publicado hoy, Inworld Voice Isolator Realtime en ONNX aísla voz en streaming a 48 kHz con un fichero FP16W de 135,25 MB. Su autor avisa de que en una CPU portátil de 2017 no llega a tiempo real, así que su valor está en la portabilidad bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Hy-MT3-1.8B llega a LiteRT-LM en int8 con euskera</title>
+      <link>https://huggingface.co/litert-community/Hy-MT3-1.8B</link>
+      <guid isPermaLink="false">085d923d-88c5-4949-bdb2-cd6cfe647342</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Actualizado hoy, Hy-MT3-1.8B para LiteRT-LM traduce entre 102 idiomas, con euskera y español, en ficheros int8 de unos 1,8 GB. Se prueba en CPU con hf download litert-community/Hy-MT3-1.8B Hy-MT3-1.8B_int8.litertlm --local-dir hy-mt3, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2.0 Catalan v2 llega en GGUF de 1,40 GB</title>
+      <link>https://huggingface.co/Lemmi93/cohere-transcribe-2.0-ca-v2-GGUF</link>
+      <guid isPermaLink="false">ef5fc66d-27ed-43f8-a2e2-12faed59348e</guid>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, Cohere Transcribe 2.0 Catalan v2 en GGUF transcribe catalán y español mezclados en una misma grabación, además de inglés, sin euskera. Se prueba en un portátil sin GPU con transcribe-cli -m cohere-transcribe-2.0-ca-v2-Q4_K_M.gguf --style clean recording.wav, bajo licencia CC BY-NC 4.0.</description>
+    </item>
+    <item>
+      <title>NeMo-Speech.cpp v0.4.0 suma Canary con español</title>
+      <link>https://starstruk.ai/repository/NVIDIA/NeMo-Speech.cpp/release/v0.4.0</link>
+      <guid isPermaLink="false">2f65a46a-0c41-484b-bcae-51f78d48bd6e</guid>
+      <pubDate>Thu, 24 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Herramientas de voz</category>
+      <description>Publicada hoy, la v0.4.0 de NeMo-Speech.cpp añade reconocimiento y traducción Canary en inglés, alemán, español y francés, sin euskera. El runtime se publica bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Cascade-3-30B-A3B llega en GGUF MXFP4 de 16,75 GiB</title>
+      <link>https://huggingface.co/superbolt-labs/Nemotron-Labs-Cascade-3-30B-A3B-GGUF</link>
+      <guid isPermaLink="false">c8fde850-2ee5-4a5c-acde-86e0aac0e0c9</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicado ayer, Nemotron-Labs-Cascade-3-30B-A3B en GGUF alcanza 107,3 tok/s en una DGX Spark GB10 con decodificación especulativa ngram-cache. Se prueba descargando Nemotron-Labs-Cascade-3-30B-A3B-SB-MXFP4.gguf para llama.cpp, bajo la NVIDIA Open Model License del modelo base.</description>
+    </item>
+    <item>
+      <title>Chotu-TTS-ES habla español en CPU con 0,99 MB en ONNX int8</title>
+      <link>https://huggingface.co/Keiner-dev/Chotu-TTS-ES</link>
+      <guid isPermaLink="false">84a37317-27a5-4b46-8962-1634a54dc32c</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado ayer, Chotu-TTS-ES v0.1 genera español latinoamericano neutro a 24 kHz en CPU, solo en español y sin euskera. Se prueba con chotu_tts_es_int8_min.onnx, con pesos y código bajo Apache 2.0, aunque su conversión a fonemas usa componentes GPL-3.0.</description>
+    </item>
+    <item>
+      <title>Parakeet TDT 0.6B v3 en ONNX int8 ya no desborda sin VNNI</title>
+      <link>https://huggingface.co/CristianRojaas/parakeet-tdt-0.6b-v3-onnx-int8</link>
+      <guid isPermaLink="false">4cd05e00-dfd7-47b6-806e-7ae191e0d2b1</guid>
+      <pubDate>Thu, 24 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado ayer, parakeet-tdt-0.6b-v3-onnx-int8 corrige el desbordamiento que devolvía texto sin sentido en procesadores x86-64 sin VNNI. En FLEURS en español baja las palabras erróneas del 3,70 % al 2,96 % frente al INT8 anterior.</description>
+    </item>
     <item>
       <title>Villanova2-15B-A3B llega en GGUF con español, sin euskera</title>
       <link>https://huggingface.co/VillanovaAI/Villanova2-15B-A3B-GGUF</link>
