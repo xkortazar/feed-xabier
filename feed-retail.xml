@@ -5,8 +5,88 @@
     <link>https://xkortazar.github.io/feed-xabier/feed-retail.xml</link>
     <description>Novedades de retail para Xabier: IA aplicada a tienda, señalización digital y retail media, comercio agéntico y tendencias de consumo, con foco en Kendu Retail.</description>
     <language>es-ES</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:58:33 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:59:04 +0000</lastBuildDate>
     <generator>Muse — feed RSS retail generado a partir de fuentes web</generator>
+    <item>
+      <title>Amazon negocia con OpenAI y Meta abrir su tienda a agentes externos, sin acuerdo cerrado según el FT</title>
+      <link>https://hispanicpost.com/2026/12/25/amazon-negocia-con-meta-y-openai-para-que-sus-asistentes-de-ia-compren-por-los-usuarios/</link>
+      <guid isPermaLink="false">e7eaf167-b785-58d3-8a0a-fa477050eb88</guid>
+      <pubDate>Fri, 25 Dec 2026 21:30:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>El Financial Times informó el 25 de diciembre de que Amazon mantiene conversaciones con OpenAI y Meta para que sus asistentes compren en su tienda, sin acuerdo ni condiciones cerradas y sin pronunciamiento de las tres compañías. El modelo sería el ya pactado con Instinct el 21 de diciembre: el agente recomienda fuera, pero el pago se completa en Amazon, que conserva cliente y publicidad. El freno es el reparto de datos y una posible comisión, sobre todo con Meta, cuyo agente Muse fue bloqueado por Amazon en septiembre.</description>
+    </item>
+    <item>
+      <title>Stratacache anuncia un pivote tras vender Scala y PRN: primeros productos entre finales del T1 y mediados del T2 de 2027</title>
+      <link>https://invidis.com/news/2026/12/stratacache-riegel-promises-a-comeback-in-2027/</link>
+      <guid isPermaLink="false">85c9e044-810f-5b5e-918c-623ffc732c99</guid>
+      <pubDate>Fri, 25 Dec 2026 07:37:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>Chris Riegel, CEO de Stratacache, dijo al Dayton Daily News, en entrevista recogida por invidis el 25 de diciembre, que la compañía pivota a un mercado nuevo aún sin anunciar tras un 2026 en el que Scala pasó a Vertiseit, PRN a Perion y varias filiales se liquidaron. Espera los primeros productos entre finales del primer trimestre y mediados del segundo de 2027. Para redes tipo Kendu, la lección es de dependencia de proveedor: conviene saber quién responde hoy del CMS y del soporte de cada pantalla instalada.</description>
+    </item>
+    <item>
+      <title>Francia cuenta 41.644 pantallas en entornos comerciales y casi la mitad está fuera de la tienda</title>
+      <link>https://bdooh.com/news/france-in-store-screens-alliance-digitale-2026/</link>
+      <guid isPermaLink="false">162c667f-fd98-59b8-9b70-717a7ea4898e</guid>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 +0100</pubDate>
+      <category>Retail media</category>
+      <description>El panorama 2026 de Alliance Digitale, publicado el 3 de diciembre y analizado por BDOOH el 25, suma 41.644 pantallas declaradas por las comercializadoras en Francia, con E.Leclerc (12.826) y Carrefour (10.210) a la cabeza; otra cobertura da 39.971, así que las cifras son orientativas y autodeclaradas. Casi la mitad está en puntos de recogida drive, gasolineras y centros comerciales, y en torno a la mitad del parque se ofrece en programática. El inventario vendible ya no es solo el lineal: es todo el recorrido de compra.</description>
+    </item>
+    <item>
+      <title>España: el 47,5 % de 3.662 ofertas navideñas con precio tachado no era más barato que en otras tiendas</title>
+      <link>https://wherelow.com/blog/rebajas-reales-estudio</link>
+      <guid isPermaLink="false">73752c80-2f81-51e2-82bd-0cb33c141b2d</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Tendencias de consumo</category>
+      <description>Wherelow comparó el 24 y 25 de diciembre 3.662 ofertas con precio tachado de 27 tiendas online españolas con el mismo producto en otras tiendas: el 47,5 % no era más barato, el 38,7 % era más caro y solo el 15,4 % ahorraba lo que anunciaba el cartel. La muestra (63.004 precios, sobre todo electrónica, electrodomésticos, perfumería y mascotas) no prueba ilegalidad, porque la norma mira el precio previo de la misma tienda, pero sí mide la desconfianza que un agente comparador puede explotar en segundos.</description>
+    </item>
+    <item>
+      <title>Muse sumará KakaoPay en Corea: recomendación y pago dentro de la conversación, con PIN del usuario</title>
+      <link>https://agenticcommercedaily.com/ec-ai-news-digest-2026-12-25/</link>
+      <guid isPermaLink="false">717d98ed-fb8d-5c6e-8dbb-2a2d4603bb46</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Platum informó el 24 de diciembre de que Meta ha acordado con KakaoPay activar en pocos días el pago dentro de Muse en Corea: vinculado el monedero, el usuario revisa el pedido, lo aprueba e introduce su PIN cuando el vendedor acepta KakaoPay. Es el cierre local del circuito agéntico, frente a un Google Pay aún limitado a EE. UU. según la misma información: quien resuelve el método de pago habitual de cada mercado convierte la recomendación en compra.</description>
+    </item>
+    <item>
+      <title>TikTok Shop cierra 2026 con más de 2,5 millones de creadores cobrando comisión y más de 1.000 millones de dólares en Black Friday</title>
+      <link>https://digiday.com/marketing/tiktok-shop-looks-back-on-2026-and-sees-creators-everywhere/</link>
+      <guid isPermaLink="false">135cb081-ca5d-5359-a90e-a1fc802e79df</guid>
+      <pubDate>Thu, 24 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Tendencias de consumo</category>
+      <description>Digiday recogió el 24 de diciembre el balance de TikTok Shop: más de 2,5 millones de creadores ganaron comisiones en su campaña de Black Friday y Cyber Monday y movieron más de 1.000 millones de dólares, según cifras internas de la plataforma, con ventas de negocios de EE. UU. un 84 % mayores entre el 11 y el 30 de noviembre y directos un 255 % arriba. Su apuesta es la contraria al agente: la IA ayuda al creador a vender, pero quien vende es una persona. Para retail, descubrimiento humano y agéntico van a convivir.</description>
+    </item>
+    <item>
+      <title>Haveli se queda Commerce.com, matriz de BigCommerce, por unos 380 millones de dólares</title>
+      <link>https://www.saastr.com/when-the-2-loses-badly-commerce-com-formerly-bigcommerce-sells-for-380m-shopify-ends-the-year-at-220b/</link>
+      <guid isPermaLink="false">455f83e8-fffb-5bc3-b37c-cf3c6932a85c</guid>
+      <pubDate>Thu, 24 Dec 2026 10:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Commerce.com, matriz de BigCommerce, Feedonomics y Makeswift, acordó el 23 de diciembre su venta a Haveli Investments por 4,15 dólares por acción en efectivo, unos 380 millones de dólares de valor de empresa y una prima del 28 % sobre el cierre anterior, con cierre previsto en el primer trimestre de 2027. Haveli dice que seguirá invirtiendo en comercio agéntico, plataforma abierta e inteligencia de producto. La consolidación de plataformas deja a muchos retailers medianos decidiendo si su tienda está preparada para agentes o toca migrar.</description>
+    </item>
+    <item>
+      <title>EssilorLuxottica compra New Look Vision Group: casi 500 ópticas y unos 380 millones de euros de facturación</title>
+      <link>https://news1.fr/news/essilorluxottica-new-look-vision-group-acquisition-december-2026</link>
+      <guid isPermaLink="false">6930dadd-48f7-5550-8d00-0536e12b41ec</guid>
+      <pubDate>Thu, 24 Dec 2026 17:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>EssilorLuxottica anunció el 24 de diciembre un acuerdo para adquirir la canadiense New Look Vision Group, con casi 500 tiendas en Norteamérica y unos 380 millones de euros de ingresos consolidados en 2025, sin precio publicado y con cierre previsto en la segunda mitad de 2027. El grupo vincula la operación a diagnóstico precoz, IA clínica y wearables: la tienda física se compra como canal donde probar y vender gafas inteligentes, no solo como punto de venta.</description>
+    </item>
+    <item>
+      <title>La IA llega al mostrador de devoluciones: agentes que aprueban, deniegan y ofrecen cambio de talla</title>
+      <link>https://www.pymnts.com/news/retail/2026/ai-gets-its-first-big-holiday-test-at-the-returns-counter/</link>
+      <guid isPermaLink="false">1ebbefeb-5bf3-5444-bd95-b6a9863bc866</guid>
+      <pubDate>Thu, 24 Dec 2026 10:03:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>PYMNTS describió el 24 de diciembre la primera campaña posnavideña con IA extendida en devoluciones, un flujo que la NRF y Happy Returns estimaron en el 17 % de las ventas navideñas de 2025: Happy Returns compara fotos del artículo devuelto con el catálogo para detectar fraude, FedEx dice haber reducido un 17 % las consultas sobre reembolsos con avisos automáticos y el agente NAVI de Narvar aplica la política del retailer, aprueba o deniega y propone cambio de talla. Cada cambio aceptado es ingreso que no se devuelve: la posventa agéntica vale tanto como la venta.</description>
+    </item>
+    <item>
+      <title>Canadá: la publicidad en espacios cerrados sube un 23,9 % en el tercer trimestre y la programática cae un 11,7 %</title>
+      <link>https://bdooh.com/news/canada-ooh-q3-2026-place-based-programmatic/</link>
+      <guid isPermaLink="false">ef50de02-7b7c-57d1-9350-b81f87c6b7a8</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>COMMB cifró el mercado canadiense de exterior en 240,5 millones de dólares en el tercer trimestre de 2026, un 11,2 % más interanual, con el segmento de espacios cerrados (place-based) subiendo un 23,9 % hasta 33,5 millones y la programática cayendo un 11,7 %, según el informe de noviembre analizado por BDOOH el 24 de diciembre. Matiz importante para vender pantallas: dentro de ese segmento, lo digital creció en torno a un 17,6 % y parte del tirón fue soporte clásico. El titular del segmento no es el titular de la pantalla.</description>
+    </item>
     <item>
       <title>PYMNTS: el 57 % de los comercios ve oportunidad en agentes para fidelización, pero el 46 % exige controlar el precio</title>
       <link>https://www.pymnts.com/news/artificial-intelligence/2026/merchants-welcome-ai-agents-want-control-over-customer-relationship/</link>
@@ -168,12 +248,12 @@
       <description>Executive Channel Network sumó en 2026 edificios premium como One Cabot Square en Canary Wharf y 2 y 4 Kingdom Street en Paddington, cuatro inmuebles en Fráncfort, el KölnTurm en Colonia y campus en Nanterre y Meudon, con más acuerdos ya firmados en Reino Unido y Alemania. El DOOH de nicho con audiencia identificable (oficinas de grado A) sigue creciendo: para una red tipo Kendu, el argumento no es el número de pantallas, es quién está delante y con qué frecuencia.</description>
     </item>
     <item>
-      <title>Walmart Connect llevará sus herramientas publicitarias de EE. UU. a Sam's Club, Canadá y México en 2027</title>
+      <title>Walmart Connect llevará sus herramientas publicitarias de EE. UU. a Sam&#x27;s Club, Canadá y México en 2027</title>
       <link>https://chainstoreage.com/walmart-connect-extend-ad-capabilities-sams-club-international</link>
       <guid isPermaLink="false">b25f3b86-7b07-5062-85b0-d66a595006ad</guid>
       <pubDate>Mon, 21 Dec 2026 21:20:00 +0100</pubDate>
       <category>Retail media</category>
-      <description>Walmart extenderá en el primer semestre de 2027 las capacidades de búsqueda patrocinada y display de Walmart Connect EE. UU. a Sam's Club Connect y a Walmart Connect International (México, Centroamérica, Chile y Canadá), con Pacvue y Skai como primeros socios tecnológicos en Canadá y México. La plataforma publicitaria única entre países y formatos es la dirección del retail media: quien venda pantallas en tienda tendrá que integrarse en ese flujo de planificación y medición, no en un circuito aparte.</description>
+      <description>Walmart extenderá en el primer semestre de 2027 las capacidades de búsqueda patrocinada y display de Walmart Connect EE. UU. a Sam&#x27;s Club Connect y a Walmart Connect International (México, Centroamérica, Chile y Canadá), con Pacvue y Skai como primeros socios tecnológicos en Canadá y México. La plataforma publicitaria única entre países y formatos es la dirección del retail media: quien venda pantallas en tienda tendrá que integrarse en ese flujo de planificación y medición, no en un circuito aparte.</description>
     </item>
     <item>
       <title>Stripe ya muestra qué agente de IA hizo cada compra: filtro de transacciones agénticas en su panel</title>
@@ -328,12 +408,12 @@
       <description>Lumana anunció el 16 de diciembre agentes de visión en tiempo real sobre tecnología NVIDIA, analizando vídeo en local y en nube; el franquiciado de Carrefour en Israel ya lo opera en más de 80 tiendas reutilizando sus cámaras. Para un despliegue con DGX Spark, es la referencia de arquitectura: inferencia en el borde, alertas operativas para el encargado y nada de enviar todo el vídeo fuera.</description>
     </item>
     <item>
-      <title>Sam's Club vende la demo de pasillo: cinco formatos de pantalla junto al producto</title>
+      <title>Sam&#x27;s Club vende la demo de pasillo: cinco formatos de pantalla junto al producto</title>
       <link>https://www.adweek.com/commerce/sams-club-debuts-in-store-ad-units-meta-retargeting/</link>
       <guid isPermaLink="false">ba11b462-6347-5f2a-948c-00c81e180a70</guid>
       <pubDate>Wed, 16 Dec 2026 14:00:00 +0100</pubDate>
       <category>Retail media</category>
-      <description>Sam's Club Connect lanzó el 16 de diciembre In-Club Showcase Media: cinco formatos con pantallas junto al producto, carros de demostración y neveras con pantalla frontal y lateral, en piloto en 30 clubes y con despliegue en Texas en el primer trimestre de 2027. Suma retargeting en Meta según actividad web; la pantalla en tienda se vende ya como medio medible, no como decoración.</description>
+      <description>Sam&#x27;s Club Connect lanzó el 16 de diciembre In-Club Showcase Media: cinco formatos con pantallas junto al producto, carros de demostración y neveras con pantalla frontal y lateral, en piloto en 30 clubes y con despliegue en Texas en el primer trimestre de 2027. Suma retargeting en Meta según actividad web; la pantalla en tienda se vende ya como medio medible, no como decoración.</description>
     </item>
     <item>
       <title>Adobe presenta un agente comercial para que agentes personales transaccionen con marcas</title>
@@ -357,7 +437,7 @@
       <guid isPermaLink="false">dc34a6a1-9f78-554a-9ae0-2e57227e2f1e</guid>
       <pubDate>Tue, 15 Dec 2026 16:00:00 +0100</pubDate>
       <category>Comercio agéntico</category>
-      <description>Google Cloud mostró el 15 de diciembre doce escaparates con su agente de compra Gemini integrado en buscador y fichas de producto, entre ellos Gap, Macy's, Ulta Beauty, Wayfair y Unieuro, que además lleva un asistente multimodal y multilingüe a tienda física. En THG Ingenuity, el asistente atendió 1,9 millones de mensajes en 30 idiomas en Black Friday y Cyber Week, con compradores 3,3 veces más propensos a comprar según la compañía.</description>
+      <description>Google Cloud mostró el 15 de diciembre doce escaparates con su agente de compra Gemini integrado en buscador y fichas de producto, entre ellos Gap, Macy&#x27;s, Ulta Beauty, Wayfair y Unieuro, que además lleva un asistente multimodal y multilingüe a tienda física. En THG Ingenuity, el asistente atendió 1,9 millones de mensajes en 30 idiomas en Black Friday y Cyber Week, con compradores 3,3 veces más propensos a comprar según la compañía.</description>
     </item>
     <item>
       <title>Dollar General extiende su retail media a DOOH 3D cerca de más de 21.000 tiendas</title>
