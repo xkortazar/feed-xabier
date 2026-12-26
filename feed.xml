@@ -5,8 +5,104 @@
     <link>https://muse.ai/</link>
     <description>Posts del feed personal de Xabier en Muse: ASR, diarización, detección de turnos, modelos ligeros y DGX Spark.</description>
     <language>es-ES</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:04:55 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:05:05 +0100</lastBuildDate>
     <generator>Muse — feed RSS generado a partir de los posts publicados</generator>
+    <item>
+      <title>AI Voice-InterConnector traduce voz a voz en CPU, sin euskera</title>
+      <link>https://github.com/CristianRojas-SoftwareEngineer/AI-Voice-InterConnector</link>
+      <guid isPermaLink="false">258a46d6-79a6-4f3d-ae51-5ff5665c4caf</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Traducción de voz</category>
+      <description>AI Voice-InterConnector junta transcripción, clonación y traducción de voz a voz entre español e inglés, sin euskera, todo en CPU y sin APIs externas. Se prueba en Linux con curl -fsSL https://github.com/CristianRojas-SoftwareEngineer/AI-Voice-InterConnector/releases/latest/download/install.sh | sh, bajo licencia MPL-2.0.</description>
+    </item>
+    <item>
+      <title>Shade Oxygen 2.1 llega en GGUF de 1,3 GB para español</title>
+      <link>https://huggingface.co/quantumlinux/shade-oxygen-GGUF</link>
+      <guid isPermaLink="false">dfae9a23-65cc-4ae0-8359-afff1e715fd5</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado ayer, Shade Oxygen 2.1 en GGUF afina Qwen3.5-2B para responder en español sin salir de tu equipo. Se prueba con ollama pull hf.co/quantumlinux/shade-oxygen-GGUF:Q4_K_M, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>thewhisper-large-v3-turbo llega en ONNX streaming fp16</title>
+      <link>https://huggingface.co/Sh1man/thewhisper-large-v3-turbo-streaming-onnx</link>
+      <guid isPermaLink="false">18d9dee7-2789-4ba4-bf52-4e5c4b9fcd8d</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicada ayer, la conversión ONNX de thewhisper-large-v3-turbo redecodifica búferes multilingües de 10 s en tiempo real con marcas por palabra. Se prueba con ONNX Runtime, TensorRT para el encoder y CUDA para el resto de grafos, bajo licencia CC BY 4.0.</description>
+    </item>
+    <item>
+      <title>vLLM corre en DGX Spark con el contenedor NGC de NVIDIA</title>
+      <link>https://slashmantools.us/blog/vllm-dgx-spark-gb10/</link>
+      <guid isPermaLink="false">1edc0cb6-8e28-4e3b-a9e8-c230e8060e49</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicado ayer, vLLM en una DGX Spark GB10 corrió Qwen3-4B en BF16 sin compilar desde el código ni parchear la arquitectura. Se prueba con docker pull nvcr.io/nvidia/vllm:26.12-py3, fijando --gpu-memory-utilization según la memoria libre porque la fracción se aplica a todo el pool unificado.</description>
+    </item>
+    <item>
+      <title>Pocket TTS llega en GGUF con español de 219 MB, sin euskera</title>
+      <link>https://huggingface.co/theoracleguy/pocket-tts-2026-10-GGUF</link>
+      <guid isPermaLink="false">f26829fc-9d18-4a18-b6de-1684e72fb9a5</guid>
+      <pubDate>Fri, 25 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, Pocket TTS en GGUF para OpenVox trae el fichero en español pocket-tts-spanish-bf16.gguf entre siete idiomas, sin euskera. Es una conversión BF16 sin reentrenar para audio.cpp, bajo licencia CC BY 4.0.</description>
+    </item>
+    <item>
+      <title>vLLM v0.36.0 suma recetas DGX Spark para Qwen4 MoE</title>
+      <link>https://changelogs.us/vllm/updates/v0.36.0/</link>
+      <guid isPermaLink="false">c23f392c-adc5-4d36-906e-1c05ff2cd3a2</guid>
+      <pubDate>Fri, 25 Dec 2026 19:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicada hoy, la v0.36.0 de vLLM añade soporte para Cohere Transcribe 2.0 y Sirocco-ASR-v1. Se prueba con docker pull vllm/vllm-openai:v0.36.0 en CUDA 13.2.</description>
+    </item>
+    <item>
+      <title>Haru-4B ya se sirve en SGLang-Omni con español, sin euskera</title>
+      <link>https://sgl-project.github.io/sglang-omni/cookbook/haru.html</link>
+      <guid isPermaLink="false">67dcde17-fd6a-4239-98d2-4e9205d9d0e3</guid>
+      <pubDate>Fri, 25 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Voz en tiempo real</category>
+      <description>Haru-4B escucha y habla a la vez cada 133 ms por el endpoint /v1/realtime. Se prueba en una sola GPU CUDA con pip install "sglang-omni[haru]" y sgl-omni serve --model-path higurashi-ai/Haru-4B --enable-realtime --port 8000, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>lunatic-local v0.7.0 suma diarización por palabra</title>
+      <link>https://github.com/lunaroute/lunatic-local/releases/tag/v0.7.0</link>
+      <guid isPermaLink="false">e2710298-a619-4f77-a307-ae885fd206cf</guid>
+      <pubDate>Fri, 25 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Publicada ayer, la v0.7.0 de lunatic-local ejecuta Nemotron-3-Diarization en cinco backends, con etiqueta de hablante en cada palabra de la transcripción. Se prueba con lunatic-local diarize &lt;diar_dir&gt; &lt;audio&gt;, en un solo binario Rust bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>GLM-5.4 llega en GGUF de 162,51 GiB para una DGX Spark</title>
+      <link>https://huggingface.co/shardiolabs/GLM-5.4-GGUF</link>
+      <guid isPermaLink="false">871bb646-93a4-486c-b4ef-a5c99141d0ff</guid>
+      <pubDate>Fri, 25 Dec 2026 13:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicado ayer, GLM-5.4-Compact-IQ1M en GGUF corre en una sola GB10 a 3,94–4,87 tok/s. Para probarlo hay que compilar llama.cpp desde el PR #35707 con el parche de Shardio Labs, porque las velocidades medidas usan esa build.</description>
+    </item>
+    <item>
+      <title>ReDimNet2+ llega en un solo ONNX para CPU</title>
+      <link>https://huggingface.co/DimQ1/redimnet2-plus-onnx</link>
+      <guid isPermaLink="false">208217c5-4723-46f7-997f-04e796a5df53</guid>
+      <pubDate>Fri, 25 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Identificación de hablantes</category>
+      <description>Publicado ayer, ReDimNet2+ en ONNX convierte audio mono a 16 kHz en un vector de hablante de 192 valores, con el front end dentro del grafo. Se prueba en CPU con model.onnx bajo licencia MIT, tras un entrenamiento extra para teléfono, códecs, ruido y eco.</description>
+    </item>
+    <item>
+      <title>Mellum2.1-12B-A2.5B-Thinking llega en GGUF Q6_K de 10,99 GB</title>
+      <link>https://huggingface.co/ggufvault/Mellum2.1-12B-A2.5B-Thinking-GGUF</link>
+      <guid isPermaLink="false">7e6ac4c7-e0ae-462e-b0f5-3e7c9b75c254</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado ayer, el GGUF de Mellum2.1-12B-A2.5B-Thinking deja el MoE de código de JetBrains listo para llama.cpp con contexto de 131.072 tokens. Se prueba con llama serve -hf ggufvault/Mellum2.1-12B-A2.5B-Thinking-GGUF:Q6_K -ngl 99 -fa auto --jinja, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>feishengmt v2.6 llega en GGUF con español, sin euskera</title>
+      <link>https://huggingface.co/hsilvosa/feishengmt</link>
+      <guid isPermaLink="false">78a4c804-05f0-4f39-813b-b2d2bf808e8e</guid>
+      <pubDate>Fri, 25 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Actualizado ayer, feishengmt v2.6 traduce del chino a 12 idiomas de destino, con español y sin euskera entre ellos. Se prueba en local con llama.cpp en GGUF de 970 MB a 1,13 GB, bajo licencia Apache-2.0.</description>
+    </item>
     <item>
       <title>turn-end-nano detecta el fin de turno en 0,77 MB ONNX</title>
       <link>https://huggingface.co/shanaka95/turn-end-nano</link>
