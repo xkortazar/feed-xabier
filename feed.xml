@@ -5,8 +5,120 @@
     <link>https://muse.ai/</link>
     <description>Posts del feed personal de Xabier en Muse: ASR, diarización, detección de turnos, modelos ligeros y DGX Spark.</description>
     <language>es-ES</language>
-    <lastBuildDate>Sat, 26 Dec 2026 07:05:05 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:05:55 +0100</lastBuildDate>
     <generator>Muse — feed RSS generado a partir de los posts publicados</generator>
+    <item>
+      <title>LiveKit WakeWord 2, el motor de activación abierto más preciso</title>
+      <link>https://livekit.com/blog/livekit-wakeword-2</link>
+      <guid isPermaLink="false">cd93a050-acbb-461e-b6e1-18d6119bd96e</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Palabra de activación</category>
+      <description>Publicado el 22 de diciembre, LiveKit WakeWord 2 detectó el 89 % de las palabras de activación con 0,5 falsas alarmas por hora en su propio banco de pruebas. Se prueba entrenando una frase en español con --language es en unos 11 minutos en una GPU de centro de datos, y el ONNX resultante, de unos 7 MB, queda bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>OmniEco alinea voz en ONNX FP16 de 622,3 MB con español</title>
+      <link>https://huggingface.co/AlbyteECO/OmniEco-ctc-300M-ForceAligner</link>
+      <guid isPermaLink="false">423d1370-db2a-4922-8f69-852a41bc1639</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Alineación forzada</category>
+      <description>Publicado ayer, OmniEco-ctc-300M-ForceAligner conserva más de 1.600 idiomas nativos de su base. Se prueba en CPU con onnx/model_fp16.onnx, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>GLM-5.3-Flash Cyber EXL3 + DFlash2 corre en una DGX Spark</title>
+      <link>https://huggingface.co/zsample1/GLM-5.3-Flash-Cyber-EXL3-DFlash2-Hyperflare-GB10</link>
+      <guid isPermaLink="false">c69e7651-13b1-485c-8d5c-863eb61dd87b</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicada el 25 de diciembre, la receta Hyperflare para GB10 decodifica entre 28,7 y 52,2 tok/s en una sola DGX Spark. Se prueba aplicando sus dos parches y exportando los pesos base en local con ignition export, con los parches, la receta y las mediciones bajo licencia MITNC-1.0.</description>
+    </item>
+    <item>
+      <title>Split5 Wide separa hasta cinco voces en el navegador</title>
+      <link>https://huggingface.co/Hansda/Split5-Wide</link>
+      <guid isPermaLink="false">ca3c9cf7-3454-44bc-882a-1d1aab729775</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Separación de voces</category>
+      <description>Split5 Wide estima cada voz de una grabación mezclada e infiere cuántos hablantes hay sin clips de enrolamiento ni etiquetas de idioma. Se descarga en kits Q8 y Q4 para WebGPU o WebAssembly, sin licencia declarada para redistribuir los pesos fuera de Hugging Face.</description>
+    </item>
+    <item>
+      <title>lang-id-voxlingua107-ecapa llega en GGUF Q8_0 de 27 MB con euskera</title>
+      <link>https://huggingface.co/gtmpsky/lang-id-voxlingua107-ecapa-gguf</link>
+      <guid isPermaLink="false">7ddab617-98ba-45ae-80a7-adabd1216422</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Identificación de idioma</category>
+      <description>Publicado hoy, lang-id-voxlingua107-ecapa en GGUF identifica el idioma hablado entre 107 opciones, con euskera y español. Se prueba con lang-id-voxlingua107-ecapa-Q8_0.gguf en transcribe.cpp, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>piper-plus prueba clonación zero-shot en español, sin euskera</title>
+      <link>https://huggingface.co/spaces/ayousanz/piper-plus-demo</link>
+      <guid isPermaLink="false">aab09de6-2bf2-4e08-bbe2-b05e2fd6c361</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicada hoy, la demo de piper-plus sintetiza en español entre seis idiomas, sin euskera, con ONNX Runtime en CPU. Se prueba subiendo un clip de referencia de 3 a 30 segundos, sabiendo que la calidad aún no está aprobada y un hablante no visto solo se reproduce en parte, bajo licencia MIT.</description>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2.0 Nano en MXFP4 con español, sin euskera</title>
+      <link>https://huggingface.co/Trinity-Inference/cohere-transcribe-2.0-nano-UD-MXFP4-Q6-GPTQ-GGUF</link>
+      <guid isPermaLink="false">23d30b6a-2b30-4c66-b57c-3f4fc747e5f5</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, el GGUF MXFP4 de Trinity Inference es la cuantización más rápida del modelo en CPU, a 36,7x tiempo real. Se prueba con cohere-transcribe-2.0-nano-UD-MXFP4-Q6-GPTQ.gguf en una build de transcribe.cpp/ggml con MXFP4 y cohere_v2, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>SherryOmni 1.0 conversa por voz en español, sin euskera</title>
+      <link>https://huggingface.co/valendra/sherryomni-1.0</link>
+      <guid isPermaLink="false">12ad33b4-a05b-471a-a150-ab7ca55c79e5</guid>
+      <pubDate>Sat, 26 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Voz en tiempo real</category>
+      <description>Publicado ayer, SherryOmni 1.0 conversa por voz en español entre seis idiomas probados, sin euskera. Se prueba con hf download valendra/sherryomni-1.0 --local-dir ./sherryomni-1.0 y un build fijado de vLLM-Omni, bajo MIT para las modificaciones de Valendra y Apache 2.0 en los componentes previos.</description>
+    </item>
+    <item>
+      <title>eres2conformer xl llega en ONNX int8 para verificar hablantes</title>
+      <link>https://huggingface.co/wq2012/univ_full_eres2conformer_xl_vox2_diar</link>
+      <guid isPermaLink="false">2bb4ede7-85f5-44a2-8e96-3b30b19882c6</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Identificación de hablantes</category>
+      <description>Publicado ayer, el eres2conformer xl de FlaxSpeaker entrega vectores de hablante de 256 valores con un EER del 0,87 % en VoxCeleb1-O. Se prueba sin JAX con model_int8.onnx tras pip install flaxspeaker[onnx], bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Hy4.1-flash VQ GGUF decodifica a 21,32 tok/s en una DGX Spark</title>
+      <link>https://huggingface.co/Baekpica/Hy4.1-flash-VQ-GGUF</link>
+      <guid isPermaLink="false">cda393c7-d6fb-415b-86dd-710b4b2df70b</guid>
+      <pubDate>Sat, 26 Dec 2026 13:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>En Hy4.1-flash VQ GGUF, los 20.992 expertos ocupan 88,89 GiB residentes junto a un historial completo de 1.048.576 tokens. Se prueba con hf download Baekpica/Hy4.1-flash-VQ-GGUF --local-dir Hy4.1-flash-VQ-GGUF, sabiendo que la descarga completa suma 248,9 GB.</description>
+    </item>
+    <item>
+      <title>uno-150m-gym llega en ONNX int8 de 143 MB con español</title>
+      <link>https://huggingface.co/jasperan/uno-150m-gym</link>
+      <guid isPermaLink="false">e7a874b4-478b-4758-b513-898f9958760c</guid>
+      <pubDate>Sat, 26 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicada hoy, la variante experimental uno-150m-gym puntúa opciones en español e inglés, sin euskera entre sus idiomas. Se prueba en CPU con model_int8.onnx, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2.0 Nano llega en GGUF Q8_0 con español, sin euskera</title>
+      <link>https://huggingface.co/quickasr/cohere-transcribe-2.0-nano-GGUF</link>
+      <guid isPermaLink="false">4e353dd0-5ad0-4f05-bf17-ba2b1ff7940d</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado ayer, Cohere Transcribe 2.0 Nano en GGUF para quickasr transcribe 14 idiomas con español y sin euskera, con marcas por palabra al hacer streaming en CPU. Se prueba con hf download quickasr/cohere-transcribe-2.0-nano-GGUF --local-dir cohere-transcribe-2.0-nano-GGUF, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>ZONOS3-Mini llega a Subtitld para clonar voces sin conexión</title>
+      <link>https://subtitld.org/addons/zonos3</link>
+      <guid isPermaLink="false">16181e6c-ecce-4c65-84b2-62f960287eda</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>El complemento de Subtitld dobla subtítulos en 43 idiomas, con español y sin euskera, clonando la voz de cada hablante desde unos segundos del vídeo. Se prueba en CPU sin GPU, tras descargar 1,1 GB en GGUF en la primera línea, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>OPUS-MT llega en ONNX int8 con español, sin euskera</title>
+      <link>https://huggingface.co/OneTwoWe/Saidwise-translation-models</link>
+      <guid isPermaLink="false">0fb8a7fe-35dd-4b7b-b573-9fc7dc170099</guid>
+      <pubDate>Sat, 26 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado ayer, Saidwise-translation-models convierte modelos OPUS-MT a ONNX de 8 bits para traducir en el dispositivo, con inglés→español y español→inglés entre sus pares y sin euskera. Se prueba descargando packs/en-es/ o packs/es-en/ del catálogo, con 110 MB por pack y licencia Apache-2.0 en la ficha de cada par español.</description>
+    </item>
     <item>
       <title>AI Voice-InterConnector traduce voz a voz en CPU, sin euskera</title>
       <link>https://github.com/CristianRojas-SoftwareEngineer/AI-Voice-InterConnector</link>
