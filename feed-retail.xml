@@ -5,8 +5,88 @@
     <link>https://xkortazar.github.io/feed-xabier/feed-retail.xml</link>
     <description>Novedades de retail para Xabier: IA aplicada a tienda, señalización digital y retail media, comercio agéntico y tendencias de consumo, con foco en Kendu Retail.</description>
     <language>es-ES</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:59:04 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:03:55 +0000</lastBuildDate>
     <generator>Muse — feed RSS retail generado a partir de fuentes web</generator>
+    <item>
+      <title>Alemania mapea su retail media en tienda: 39 retailers y más conexión programática, pero sin KPI comparables entre redes</title>
+      <link>https://bdooh.com/news/bvdw-instore-retail-media-landscape-2026/</link>
+      <guid isPermaLink="false">83c6b3a1-a510-56b5-a180-a668f359622f</guid>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 +0100</pubDate>
+      <category>Retail media</category>
+      <description>BDOOH analizó el 27 de diciembre el Instore Retail Media Landscape 2026 de la BVDW alemana (publicado el 3 de diciembre): 39 logos de retailers, operadores de red como grupo que más crece y más redes en tienda conectadas a compra programática. El punto débil es la medición: el glosario de 21 páginas exige declarar método, base y ventana de atribución de cada métrica, pero no hay KPI común ni siquiera una definición de impresión en pantalla en tienda. Para Kendu es el argumento comercial a preparar: quien entregue método transparente y comparable venderá antes que quien solo entregue alcance.</description>
+    </item>
+    <item>
+      <title>McKinsey: las webs de marca son solo el 1 % de las fuentes que citan los LLM en gran consumo; el 28 % de la Gen Z ya compra con IA generativa</title>
+      <link>https://www.newkerala.com/news/a/ai-shopping-agents-set-reshape-consumer-buying-forcing-551.htm</link>
+      <guid isPermaLink="false">d1852c57-e535-5eb4-8f01-201e90b1c288</guid>
+      <pubDate>Sat, 26 Dec 2026 12:51:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>El informe de McKinsey «Who wins when AI does the shopping?», recogido el 26 de diciembre por ANI y Mint, sostiene que los agentes pasarán de descubrir y comparar a completar la compra, con Shopify, Amazon y Walmart alineándose en estándares comunes de transacción. Las cifras citadas: las webs propias de marca aportan solo el 1 % de las fuentes que citan los modelos en bienes de consumo, el tráfico web abierto ha caído un 8 % desde 2023 y usa IA generativa para comprar el 28 % de la Gen Z frente al 16 % de los baby boomers. Si el agente decide con fuentes de terceros, la ficha de producto y la presencia en agregadores valen más que la propia web.</description>
+    </item>
+    <item>
+      <title>ACE Robotics presenta XiaoMan, robot que repone y prepara pedidos en tiendas de conveniencia chinas; negocia despliegues de miles de unidades</title>
+      <link>https://globtechwire.com/articles/ace-robotics-unveils-three-robots-for-retail-hotels-and-public-spaces</link>
+      <guid isPermaLink="false">c1d405a9-f1c2-5c76-a27b-81202270b1e6</guid>
+      <pubDate>Sun, 27 Dec 2026 06:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>ACE Robotics presentó el 25 de diciembre en Shanghái tres robots comerciales; el de retail, XiaoMan, ya opera en tiendas de conveniencia de PetroChina y otros dos operadores chinos, recogiendo productos del lineal, reponiendo y preparando pedidos, y la compañía negocia con uno de ellos un despliegue de varios miles de unidades sin calendario ni precios publicados. Su plataforma W1 se mueve por pasillos de 75 centímetros y usa los datos de transacciones y de lineal para mejorar el reconocimiento. La automatización física baja del almacén al lineal: el siguiente cuello de botella de la tienda es la reposición, no la caja.</description>
+    </item>
+    <item>
+      <title>Boxing Day británico: más compradores (37 %) y menos gasto (3.000 millones de libras según Barclays); el 80 % comprará online y el 41 % ya usa IA para comprar</title>
+      <link>https://365retail.co.uk/barclays-boxing-day-sales-2026-spending-forecast/</link>
+      <guid isPermaLink="false">2188ef20-cb60-5d4b-80a8-6926401f76bd</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0100</pubDate>
+      <category>Tendencias de consumo</category>
+      <description>Barclays estimó para el 26 de diciembre un gasto de 3.000 millones de libras en las rebajas de Boxing Day, por debajo de los 3.600 millones de 2025, aunque participará más gente: el 37 % de los adultos frente al 26 % del año pasado, con un gasto medio previsto de 145 libras (encuesta Opinium a 2.000 adultos). El 80 % de quienes compran en rebajas lo hará online, frente al 69 % en 2025, y el 41 % de los adultos ya usa IA o herramientas inteligentes al comprar, el 54 % entre millennials. Más participación con menos ticket y descubrimiento asistido: la tienda física se queda el papel de visita y recogida, no el de primera búsqueda.</description>
+    </item>
+    <item>
+      <title>EE. UU.: el 72 % comprará en la semana posnavideña y los retailers esperan devolver el 18,6 % de las ventas navideñas</title>
+      <link>https://newstodayusa.net/business/after-christmas-shopping-72-percent-americans-returns-18-6-percent/</link>
+      <guid isPermaLink="false">d2e0262d-8f14-5c91-b860-d7c09f053604</guid>
+      <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Tendencias de consumo</category>
+      <description>Una encuesta de la NRF y Prosper Insights a 7.819 adultos cifra en el 72 % quienes planeaban comprar en la semana posterior al 25 de diciembre: el 45 % por las rebajas, el 26 % para gastar tarjetas regalo y el 18 % para devolver o cambiar. En paralelo, la vista previa del informe 2027 de devoluciones de NRF y ReturnPro (17 de diciembre) espera que se devuelva de media el 18,6 % de las ventas navideñas de 2026, frente al 16,8 % del año anterior, con un coste medio de procesar una devolución del 15 % del precio. La semana posnavideña es a la vez venta y logística inversa: quien convierte la devolución en cambio o en compra adicional se queda el margen.</description>
+    </item>
+    <item>
+      <title>PYMNTS y PayPal: el 31 % pediría a su agente cambiar de tienda si no está su método de pago a plazos preferido</title>
+      <link>https://www.retailnews.ai/article/pymnts-survey-bnpl-could-steer-us-shoppers-ai-agents</link>
+      <guid isPermaLink="false">a562e1c0-2dd8-5633-bf9b-a681f1383314</guid>
+      <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>El informe de diciembre de PYMNTS Intelligence con PayPal, sobre una encuesta de julio a 2.634 consumidores de EE. UU., encuentra que si su opción de pago a plazos preferida no está disponible, el 31 % instruiría a un asistente de IA a buscar otro comercio que la ofrezca y otro 17 % abandonaría la compra: unos 121 millones de clientes potenciales en juego, según PYMNTS. Solo el 37 % compraría igualmente. Son intenciones declaradas en escenarios hipotéticos y el patrocinador vende ese producto, pero el mecanismo es nuevo: el agente filtra comercios por preferencias de pago antes de que el cliente vea la tienda.</description>
+    </item>
+    <item>
+      <title>Beeline abre a compra programática miles de pantallas sobre las cajas de supermercados rusos, con esperas de 3 a 5 minutos</title>
+      <link>https://tilsim.io/news/i/48610ff306/</link>
+      <guid isPermaLink="false">57e5c021-600c-5721-bcc7-2fd466f9a507</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0100</pubDate>
+      <category>Retail media</category>
+      <description>Desde el 26 de diciembre, las pantallas sobre las cajas de cadenas rusas como Lenta y METRO, operadas por Beeline Adtech con su propio reproductor y software de emisión y medición de impresiones, se pueden comprar desde el DSP Omni360 en la misma campaña que el exterior digital. La compañía estima hasta 160 millones de contactos mensuales (OTS) para un anuncio estándar y sitúa la espera media en caja entre 3 y 5 minutos; es una estimación de oportunidades de ver, sin alcance único ni frecuencia publicados. Es el inventario que Kendu conoce bien, la caja, vendido ya con las herramientas del medio digital: el listón pasa a ser la medición, no la pantalla.</description>
+    </item>
+    <item>
+      <title>Walmart cierra 2026 con 6.400 millones de dólares en publicidad (+46 %) frente a los 68.000 millones de Amazon, según Digiday</title>
+      <link>https://www.markhub24.com/post/walmart-expands-its-ad-tech-to-challenge-amazon</link>
+      <guid isPermaLink="false">6dcdbb18-b85c-5eca-ba3c-7caa98f932e2</guid>
+      <pubDate>Sat, 26 Dec 2026 15:01:00 +0100</pubDate>
+      <category>Retail media</category>
+      <description>El balance de Digiday del 25 de diciembre, recogido el 26, sitúa a Walmart como segunda red de retail media de EE. UU. según WARC, con 6.400 millones de dólares de ingresos publicitarios globales en su ejercicio 2026, un 46 % más, y crecimiento del 37 % en EE. UU. en el trimestre cerrado el 31 de octubre, frente a unos 68.000 millones anuales de Amazon. En 2026 Walmart sumó la compra reportada de Vibe.co por unos 1.400 millones, acuerdos con Yahoo DSP y Google DV360, autoservicio en Meta y más publicidad dentro de su asistente Sparky. La dirección para cualquier red en tienda: el presupuesto se planifica en los DSP y se mide contra ventas, también dentro del local.</description>
+    </item>
+    <item>
+      <title>Target: quien usa su asistente Ask Target compra al doble de ritmo, aunque el volumen aún es bajo</title>
+      <link>https://www.inc.com/temilola-agbede/target-ai-shoppers-convert-fix-reviews-before-ads/91452151</link>
+      <guid isPermaLink="false">62c618f3-c5fe-5c4d-91bd-43dd0712cba4</guid>
+      <pubDate>Sat, 26 Dec 2026 15:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Inc. recogió el 26 de diciembre lo dicho por la dirección de Target en su llamada de resultados del 18 de noviembre: los clientes que usan Ask Target, su asistente de compra con IA, pasan a comprar a un ritmo aproximadamente doble que el resto, aunque la propia compañía admite que los volúmenes todavía no son altos y la cifra viene de una beta. Walmart ya vende posiciones patrocinadas dentro de Sparky desde enero y Alexa for Shopping también lleva publicidad. Antes de comprar visibilidad dentro del asistente, la palanca barata es el contenido que el asistente lee: reseñas, fichas y disponibilidad.</description>
+    </item>
+    <item>
+      <title>Rituals y el DOOH programático: +82 % de visitas a tienda en Reino Unido y +1,77 % en Alemania en la misma campaña</title>
+      <link>https://bdooh.com/news/rituals-ayurveda-programmatic-dooh-uk-germany/</link>
+      <guid isPermaLink="false">ed6c1351-1022-5964-a209-1eb49d110195</guid>
+      <pubDate>Fri, 25 Dec 2026 10:00:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>BDOOH analizó el 25 de diciembre el caso de Vistar Media sobre la campaña programática de Rituals del segundo trimestre de 2026: el titular es un 82,05 % de incremento incremental de visitas a tienda en Reino Unido, pero en Alemania el mismo caso da un 1,77 % nacional, con segmentación distinta por mercado y sin publicar tasa de visita del grupo de control, tamaños de grupo ni gasto. La parte reutilizable es el diseño: pantallas cerca de las tiendas propias, creatividad con la tienda más cercana y grupo de control sin exposición acordado antes de lanzar. La cifra británica no es una previsión para otra marca ni para pantallas dentro de tienda.</description>
+    </item>
     <item>
       <title>Amazon negocia con OpenAI y Meta abrir su tienda a agentes externos, sin acuerdo cerrado según el FT</title>
       <link>https://hispanicpost.com/2026/12/25/amazon-negocia-con-meta-y-openai-para-que-sus-asistentes-de-ia-compren-por-los-usuarios/</link>
@@ -248,12 +328,12 @@
       <description>Executive Channel Network sumó en 2026 edificios premium como One Cabot Square en Canary Wharf y 2 y 4 Kingdom Street en Paddington, cuatro inmuebles en Fráncfort, el KölnTurm en Colonia y campus en Nanterre y Meudon, con más acuerdos ya firmados en Reino Unido y Alemania. El DOOH de nicho con audiencia identificable (oficinas de grado A) sigue creciendo: para una red tipo Kendu, el argumento no es el número de pantallas, es quién está delante y con qué frecuencia.</description>
     </item>
     <item>
-      <title>Walmart Connect llevará sus herramientas publicitarias de EE. UU. a Sam&#x27;s Club, Canadá y México en 2027</title>
+      <title>Walmart Connect llevará sus herramientas publicitarias de EE. UU. a Sam's Club, Canadá y México en 2027</title>
       <link>https://chainstoreage.com/walmart-connect-extend-ad-capabilities-sams-club-international</link>
       <guid isPermaLink="false">b25f3b86-7b07-5062-85b0-d66a595006ad</guid>
       <pubDate>Mon, 21 Dec 2026 21:20:00 +0100</pubDate>
       <category>Retail media</category>
-      <description>Walmart extenderá en el primer semestre de 2027 las capacidades de búsqueda patrocinada y display de Walmart Connect EE. UU. a Sam&#x27;s Club Connect y a Walmart Connect International (México, Centroamérica, Chile y Canadá), con Pacvue y Skai como primeros socios tecnológicos en Canadá y México. La plataforma publicitaria única entre países y formatos es la dirección del retail media: quien venda pantallas en tienda tendrá que integrarse en ese flujo de planificación y medición, no en un circuito aparte.</description>
+      <description>Walmart extenderá en el primer semestre de 2027 las capacidades de búsqueda patrocinada y display de Walmart Connect EE. UU. a Sam's Club Connect y a Walmart Connect International (México, Centroamérica, Chile y Canadá), con Pacvue y Skai como primeros socios tecnológicos en Canadá y México. La plataforma publicitaria única entre países y formatos es la dirección del retail media: quien venda pantallas en tienda tendrá que integrarse en ese flujo de planificación y medición, no en un circuito aparte.</description>
     </item>
     <item>
       <title>Stripe ya muestra qué agente de IA hizo cada compra: filtro de transacciones agénticas en su panel</title>
@@ -408,12 +488,12 @@
       <description>Lumana anunció el 16 de diciembre agentes de visión en tiempo real sobre tecnología NVIDIA, analizando vídeo en local y en nube; el franquiciado de Carrefour en Israel ya lo opera en más de 80 tiendas reutilizando sus cámaras. Para un despliegue con DGX Spark, es la referencia de arquitectura: inferencia en el borde, alertas operativas para el encargado y nada de enviar todo el vídeo fuera.</description>
     </item>
     <item>
-      <title>Sam&#x27;s Club vende la demo de pasillo: cinco formatos de pantalla junto al producto</title>
+      <title>Sam's Club vende la demo de pasillo: cinco formatos de pantalla junto al producto</title>
       <link>https://www.adweek.com/commerce/sams-club-debuts-in-store-ad-units-meta-retargeting/</link>
       <guid isPermaLink="false">ba11b462-6347-5f2a-948c-00c81e180a70</guid>
       <pubDate>Wed, 16 Dec 2026 14:00:00 +0100</pubDate>
       <category>Retail media</category>
-      <description>Sam&#x27;s Club Connect lanzó el 16 de diciembre In-Club Showcase Media: cinco formatos con pantallas junto al producto, carros de demostración y neveras con pantalla frontal y lateral, en piloto en 30 clubes y con despliegue en Texas en el primer trimestre de 2027. Suma retargeting en Meta según actividad web; la pantalla en tienda se vende ya como medio medible, no como decoración.</description>
+      <description>Sam's Club Connect lanzó el 16 de diciembre In-Club Showcase Media: cinco formatos con pantallas junto al producto, carros de demostración y neveras con pantalla frontal y lateral, en piloto en 30 clubes y con despliegue en Texas en el primer trimestre de 2027. Suma retargeting en Meta según actividad web; la pantalla en tienda se vende ya como medio medible, no como decoración.</description>
     </item>
     <item>
       <title>Adobe presenta un agente comercial para que agentes personales transaccionen con marcas</title>
@@ -437,7 +517,7 @@
       <guid isPermaLink="false">dc34a6a1-9f78-554a-9ae0-2e57227e2f1e</guid>
       <pubDate>Tue, 15 Dec 2026 16:00:00 +0100</pubDate>
       <category>Comercio agéntico</category>
-      <description>Google Cloud mostró el 15 de diciembre doce escaparates con su agente de compra Gemini integrado en buscador y fichas de producto, entre ellos Gap, Macy&#x27;s, Ulta Beauty, Wayfair y Unieuro, que además lleva un asistente multimodal y multilingüe a tienda física. En THG Ingenuity, el asistente atendió 1,9 millones de mensajes en 30 idiomas en Black Friday y Cyber Week, con compradores 3,3 veces más propensos a comprar según la compañía.</description>
+      <description>Google Cloud mostró el 15 de diciembre doce escaparates con su agente de compra Gemini integrado en buscador y fichas de producto, entre ellos Gap, Macy's, Ulta Beauty, Wayfair y Unieuro, que además lleva un asistente multimodal y multilingüe a tienda física. En THG Ingenuity, el asistente atendió 1,9 millones de mensajes en 30 idiomas en Black Friday y Cyber Week, con compradores 3,3 veces más propensos a comprar según la compañía.</description>
     </item>
     <item>
       <title>Dollar General extiende su retail media a DOOH 3D cerca de más de 21.000 tiendas</title>
