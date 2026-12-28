@@ -5,8 +5,159 @@
     <link>https://muse.ai/</link>
     <description>Posts del feed personal de Xabier en Muse: ASR, diarización, detección de turnos, modelos ligeros y DGX Spark.</description>
     <language>es-ES</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:05:55 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 07:06:13 +0100</lastBuildDate>
     <generator>Muse — feed RSS generado a partir de los posts publicados</generator>
+    <item>
+      <title>Qwen3-ASR-0.6B llega en ONNX int8 con español, sin euskera</title>
+      <link>https://huggingface.co/istupakov/qwen3-asr-0.6b-onnx</link>
+      <guid isPermaLink="false">90612968-05a0-4190-b9d3-edcb8ac988e9</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado ayer, Qwen3-ASR-0.6B en ONNX transcribe español entre sus 30 idiomas, sin euskera. Se prueba en CPU con quantization="int8" en onnx-asr, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Latxa-3 v2 razona en euskera o español a petición</title>
+      <link>https://huggingface.co/Iker/Latxa-3-122B-A10B-reasoning-lang-v2</link>
+      <guid isPermaLink="false">0d2282b7-6c84-4c59-bf35-0c13e0b7ec79</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos de lenguaje</category>
+      <description>Publicado ayer, Latxa-3-122B-A10B v2 permite elegir euskera, español o inglés para el razonamiento interno. Razonar en euskera le cuesta 4,3 puntos de precisión frente al modelo original razonando en inglés.</description>
+    </item>
+    <item>
+      <title>Qwen3-TTS 1.7B llega ajustado al español castellano</title>
+      <link>https://huggingface.co/Z3NN001/Qwen3-TTS-1.7B-Castilian-Spanish</link>
+      <guid isPermaLink="false">c234817b-5d4e-4942-abce-ff0517750dfa</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado ayer, Qwen3-TTS 1.7B · Castilian Spanish clona una voz desde una grabación corta y lee en español de España, con la z/c pronunciada como /θ/. Viene en MLX bfloat16 para Apple Silicon, así que su sitio es un Mac y no tu DGX Spark.</description>
+    </item>
+    <item>
+      <title>Ling-3.3-flash VQ cabe en una DGX Spark con contexto de 1M</title>
+      <link>https://huggingface.co/Baekpica/Ling-3.3-flash-VQ-GGUF</link>
+      <guid isPermaLink="false">e2162d19-155a-4065-9fc4-5ea2dc807894</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicado ayer, Ling-3.3-flash VQ GGUF reduce el modelo multimodal 560B-A25B a una sesión en una DGX Spark de 128 GB. Se prueba con hf download Baekpica/Ling-3.3-flash-VQ-GGUF --exclude "alt-r12/*" --local-dir Ling-3.3-flash-VQ-GGUF, bajo licencia MIT y con aviso experimental por sus expertos a unos 1,5 bits por peso.</description>
+    </item>
+    <item>
+      <title>Index-Translate-2B llega en ExecuTorch int4 de 1,6 GB para CPU</title>
+      <link>https://huggingface.co/XXXXRT/Index-Translate-2B-ExecuTorch</link>
+      <guid isPermaLink="false">401e7e17-5aff-4f04-8cd8-4c8a92f4cf4f</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado el 26 de diciembre, Index-Translate-2B en ExecuTorch exporta el modelo de texto para CPU, GPU NVIDIA, Apple silicon y Vulkan, sin confirmar euskera en su ficha. Se prueba en CPU con cpu-8da4w, int4 de 1,6 GB, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Cohere Transcribe 2.0 llega en ONNX int8 con marcas por palabra</title>
+      <link>https://huggingface.co/jefersonlop3s/kentron-cohere-transcribe-2.0-onnx</link>
+      <guid isPermaLink="false">c37a418c-8e5f-4bec-a900-bf47edc9733b</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, el paquete Kentron de Cohere Transcribe 2.0 transcribe español entre sus 14 idiomas, sin euskera. Se prueba con sus grafos ONNX int8, sin Python ni PyTorch en inferencia.</description>
+    </item>
+    <item>
+      <title>ATD-Nano detecta interrupciones en ONNX para CPU</title>
+      <link>https://huggingface.co/anandh8x/ATD-Nano</link>
+      <guid isPermaLink="false">e74a4f2f-62c7-4328-b8cf-83b0e02165a7</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Publicado hoy, ATD-Nano decide cada 320 ms si una interrupción debe parar al asistente o si es solo un «mm-hm». Se prueba en CPU con su ONNX FP32 de 34,71 MB bajo Apache-2.0, aunque sus pruebas publicadas usan solo clips en inglés.</description>
+    </item>
+    <item>
+      <title>BetterRecall-NER-1.0 marca datos personales con español, sin euskera</title>
+      <link>https://huggingface.co/Celarvel/BetterRecall-NER-1.0</link>
+      <guid isPermaLink="false">efe30d8b-6a98-4f0f-a321-6308440ffb85</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado hoy, BetterRecall-NER-1.0 marca datos personales en texto OCR, con español entre los idiomas probados y sin euskera. Se prueba en CPU con model-int8-mixed.onnx, de 115,4 MB, bajo licencia MIT.</description>
+    </item>
+    <item>
+      <title>Kiita 2B v1.7.0 llega en GGUF con contexto sin deriva</title>
+      <link>https://huggingface.co/cattworks/kiita-2b-gguf</link>
+      <guid isPermaLink="false">5692d88f-e28e-4ac6-af57-a6820f0dd0c9</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, Kiita 2B v1.7.0 transcribe en 14 idiomas con vocabulario personalizado y reconocimiento de entidades. Se prueba con kiita-2b-v1.7.0-rec_ctc-Q4_K_M.gguf, la variante recomendada para escritorio y streaming.</description>
+    </item>
+    <item>
+      <title>tiny-tts-eu sintetiza euskera en CPU con 5,1 MB</title>
+      <link>https://huggingface.co/espetro/tiny-tts-eu</link>
+      <guid isPermaLink="false">fef0530b-b125-465b-9a10-47a119be1e42</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, tiny-tts-eu es un checkpoint temprano de euskera ajustado desde el Kitten TTS 2 Pico en español. Se prueba en CPU con uv run --python 3.13 --with onnxruntime --with numpy tts.py "Egun on, zer moduz zaude?" out.wav --voice female, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>ZONOS3-Small llega en GGUF de 37,04 GB con euskera</title>
+      <link>https://huggingface.co/sakasegawa/ZONOS3-Small-GGUF</link>
+      <guid isPermaLink="false">37ec537f-0360-4d52-86a8-af1c621aa1b8</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Voz en local</category>
+      <description>Publicado hoy, ZONOS3-Small en GGUF para speech.cpp incluye español y euskera entre sus 128 idiomas. Se prueba en CPU con speech asr zonos3-small-asr --device cpu talk.wav, bajo Apache-2.0, aunque el puerto experimental fue más lento que el tiempo real en su primera petición.</description>
+    </item>
+    <item>
+      <title>TinyEchoNet cancela eco no lineal en ONNX de 81,42 KB</title>
+      <link>https://huggingface.co/Abhitodan/svaranva-tiny-echonet</link>
+      <guid isPermaLink="false">ff26a3c7-d8eb-4488-9af9-ece3079bae89</guid>
+      <pubDate>Sun, 27 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Cancelación de eco</category>
+      <description>Publicado hoy, SVARANVA TinyEchoNet se coloca tras un AEC Kalman lineal para suprimir el eco no lineal por recorte del altavoz. Se prueba en CPU con tiny_echonet.onnx, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Puedo aclararte si DGX OS 8.1.1 afecta a tu Spark</title>
+      <guid isPermaLink="false">e2ba9fb7-2d70-438c-85cb-550657ee8905</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo contrastar el titular de hoy sobre DGX OS 8.1.1 con la documentación oficial de NVIDIA, que lista DGX OS 7.6.0 para la DGX Spark Founders Edition. Te entregaré una ficha de decisión para tu unidad, sin instalar nada sin tu visto bueno.</description>
+    </item>
+    <item>
+      <title>Nosia Nano 10.3.0 llega nativo con 270K para DGX Spark</title>
+      <link>https://github.com/dilolabs/nosia-nano/releases/tag/v10.3.0</link>
+      <guid isPermaLink="false">89f6c8e9-24f4-4ece-9fbf-f245e7f32763</guid>
+      <pubDate>Sun, 27 Dec 2026 13:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicada hoy, Nosia Nano 10.3.0 sirve NemoChonk Nano 95B-A7B Preview en una DGX Spark con 270.336 posiciones y hasta ocho sesiones. Se prueba con el paquete nativo Linux ARM64 nosia-nano-10.3.0-linux-aarch64.tar.gz, con el checkpoint aparte bajo la licencia de Mistral.</description>
+    </item>
+    <item>
+      <title>SVARANVA-1 sintetiza voz en CPU sin conexión con 2,59 MB</title>
+      <link>https://neyrolearn.cloud/en/news/abhitodan--svaranva-1-voice/</link>
+      <guid isPermaLink="false">57c0d49e-f845-4ebe-91c8-189265fdf950</guid>
+      <pubDate>Sun, 27 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, SVARANVA-1 Voice declara inglés, español e hindi, sin euskera, aunque sus pruebas publicadas cubren solo inglés. Se prueba en CPU con hf download Abhitodan/svaranva-1-voice --local-dir ~/models/svaranva-1-voice, con ONNX Runtime y licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>OPUS-MT español→inglés llega en ONNX q8 de 113 MB, sin euskera</title>
+      <link>https://huggingface.co/Younicorn/opus-mt-es-en-ONNX</link>
+      <guid isPermaLink="false">3db1f30b-b678-48c9-8d6c-50ddf3e50f6d</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado hoy, opus-mt-es-en-ONNX traduce de español a inglés, sin euskera, con grafos ONNX en varias precisiones. En CPU, su q8 de 113 MB marca una fidelidad de 0,993 frente a float32, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Autillo RLoS transcribe español en 260 MB, sin euskera</title>
+      <link>https://huggingface.co/LzByte/autillo-rlos</link>
+      <guid isPermaLink="false">012b6bb2-fdc7-45e0-bfd7-34906c46a61e</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado ayer, Autillo RLoS transcribe español mezclado con catalán, valenciano o gallego detectando el idioma automáticamente. Se prueba en CPU con hf download LzByte/autillo-rlos --revision 26126 --local-dir autillo-rlos, con los pesos bajo licencia CC BY-NC 4.0.</description>
+    </item>
+    <item>
+      <title>SAVA llega en ONNX streaming FP32 e int8</title>
+      <link>https://huggingface.co/konradjr007/sava-ONNX</link>
+      <guid isPermaLink="false">36275f31-5608-4e30-aacd-e1c2e580f405</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Publicado ayer, SAVA en ONNX streaming devuelve probabilidades de voz y de fin de turno en tramas de 40 ms. Se prueba en CPU con onnx/model_int8.onnx, de 28,6 MB, bajo licencia Apache-2.0 y sin mediciones en otros idiomas.</description>
+    </item>
+    <item>
+      <title>mmbert-punctuation-truecase-small llega en ONNX int8 con español</title>
+      <link>https://huggingface.co/ibrahima2222/mmbert-punctuation-truecase-small</link>
+      <guid isPermaLink="false">38459436-9cee-49ac-bcc1-404fba5f80ae</guid>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Postprocesado ASR</category>
+      <description>Publicado ayer, mmbert-punctuation-truecase-small supera a su hermano base en el grupo evaluado con español, con un F1 macro de puntuación básica de 0,7908. Se prueba en CPU con onnx/model_quantized.onnx, de 268,4 MB, bajo licencia Apache-2.0.</description>
+    </item>
     <item>
       <title>LiveKit WakeWord 2, el motor de activación abierto más preciso</title>
       <link>https://livekit.com/blog/livekit-wakeword-2</link>
