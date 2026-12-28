@@ -5,8 +5,64 @@
     <link>https://xkortazar.github.io/feed-xabier/feed-retail.xml</link>
     <description>Novedades de retail para Xabier: IA aplicada a tienda, señalización digital y retail media, comercio agéntico y tendencias de consumo, con foco en Kendu Retail.</description>
     <language>es-ES</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:03:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:59:12 +0000</lastBuildDate>
     <generator>Muse — feed RSS retail generado a partir de fuentes web</generator>
+    <item>
+      <title>CU abre su inventario a ChatGPT y Claude vía MCP: recomendación en el agente, compra en su app Pocket CU</title>
+      <link>https://www.ajupress.com/view/20261228110338393</link>
+      <guid isPermaLink="false">76dc441b-e569-5192-bc1d-1274599ad1d8</guid>
+      <pubDate>Mon, 28 Dec 2026 03:04:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>BGF Retail anunció el 27 de diciembre que CU, su cadena coreana de conveniencia, conecta Pocket CU con ChatGPT, Claude y Kakao Tools mediante Model Context Protocol (MCP): el agente recomienda según presupuesto y preferencias, consulta promociones y localiza tiendas cercanas con stock del producto. La compra, la entrega y la recogida siguen cerrándose en la app propia, y la compañía planea extender la conexión a más plataformas, incluida Pickle. Es el patrón que se impone frente al bloqueo de agentes: abrir catálogo e inventario en tiempo real sin ceder transacción ni cliente.</description>
+    </item>
+    <item>
+      <title>Boxing Day británico, dato final: visitas a tienda −9,4 % y calles comerciales −13 %, pese a la previsión de más compradores</title>
+      <link>https://britainquant.com/news/boxing-day-2026-spending-forecast-3-73bn-down-2-1-percent/</link>
+      <guid isPermaLink="false">b43d0520-435a-55a7-aa78-d393609c0124</guid>
+      <pubDate>Sun, 27 Dec 2026 18:00:00 +0100</pubDate>
+      <category>Tendencias de consumo</category>
+      <description>MRI Software publicó el 27 de diciembre el dato de jornada completa del Boxing Day: las visitas a tiendas británicas cayeron un 9,4 % interanual, con las calles comerciales un 13 % abajo, los parques comerciales un 9 % y los centros comerciales solo un 2,7 %; Sensormatic midió una caída menor, del 6,5 %, con el mismo punto débil en calle. El contraste con la encuesta previa de Barclays (37 % de adultos pensando comprar, 80 % online) es la lección: intención de compra no es visita a tienda. Para el retail físico, el centro comercial con ocio y restauración aguanta mejor que la calle de solo compras.</description>
+    </item>
+    <item>
+      <title>OpenAI contrata equipo de retail físico: hasta 423.000 dólares para definir espacios propios y expositores en tiendas de terceros</title>
+      <link>https://www.zeniteq.com/news/openai-job-listings-point-to-in-store-hardware-demos-jg7rxr</link>
+      <guid isPermaLink="false">8b356326-c40d-592d-950b-d691fc2691af</guid>
+      <pubDate>Sun, 27 Dec 2026 10:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Dos ofertas de empleo en San Francisco, reportadas por Fortune el 23 de diciembre y detalladas por Business Insider el 24, muestran a OpenAI montando su canal físico antes de lanzar su primer dispositivo con Jony Ive, que no llegará a clientes antes de finales de febrero de 2027: un Channel Lead (381.000–423.000 dólares más acciones) para fijar la estrategia retail y un Visual Merchant (287.000–318.000) para expositores, señalización y estaciones de demostración en espacios propios y de terceros. No hay número de tiendas, ubicaciones ni fechas, y OpenAI no ha confirmado tiendas permanentes. La señal para Kendu es directa: incluso la empresa del agente conversacional necesita superficie física, demo guiada y señalización para vender hardware de IA.</description>
+    </item>
+    <item>
+      <title>Devoluciones posnavideñas en EE. UU.: tasas de reposición del 15 % y ventanas de 14 días para artículos rebajados</title>
+      <link>https://www.cnn.com/2026/12/26/economy/holiday-returns-gifts?cid=external-feeds_iluminar_meta</link>
+      <guid isPermaLink="false">bbac6835-c127-5428-a66d-c658d4e1a224</guid>
+      <pubDate>Sat, 26 Dec 2026 11:10:00 +0100</pubDate>
+      <category>Tendencias de consumo</category>
+      <description>CNN describió el 26 de diciembre el endurecimiento de las políticas de devolución en EE. UU.: Best Buy aplica una tasa de reposición del 15 % a cámaras, drones y proyectores abiertos y 45 dólares fijos a móviles abiertos, Todd Snyder cobra 7 dólares salvo crédito en tienda o devolución presencial y limita a 14 días los artículos rebajados, y Walmart y Amazon advierten de que monitorizan devoluciones abusivas. El contexto es el coste: procesar una devolución cuesta de media el 15 % del precio de venta según NRF y ReturnPro. La tienda física se convierte en la vía barata de devolver, y esa visita es inventario de atención que una pantalla en el mostrador puede convertir en cambio o compra adicional.</description>
+    </item>
+    <item>
+      <title>Kivisense lleva el probador virtual a un espejo AR para tienda: cambio de prenda por gestos, sin cifras de conversión</title>
+      <link>https://www.globenewswire.com/news-release/2026/12/27/3427535/0/en/kivisense-showcases-ai-powered-virtual-try-on-and-ar-retail-innovations-at-gitex-dubai-2026.html</link>
+      <guid isPermaLink="false">0433c2f4-37c2-550c-8bf9-52ab019b5fc2</guid>
+      <pubDate>Sun, 27 Dec 2026 13:15:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Kivisense anunció el 27 de diciembre su paso por GITEX Expand North Star en Dubái (8–10 de diciembre) con Live Try-On y un espejo de realidad aumentada para tienda física: cámara integrada, sensores de movimiento y control por gestos para cambiar de prenda sin tocar la pantalla, además de probador virtual en la ficha de producto online para ropa, gafas, joyas, relojes, calzado y bolsos. Es una nota de la propia compañía, sin retailers clientes nombrados ni datos de conversión o de devoluciones evitadas. El formato interesa para Smartframe/Flowbox como superficie interactiva, pero la venta exigirá la prueba que falta: cuánto vende o ahorra el espejo frente a un probador normal.</description>
+    </item>
+    <item>
+      <title>Deloitte, vía ETP: el 29 % de las empresas de consumo de Asia-Pacífico adopta IA agéntica y se espera el 76 % en dos años</title>
+      <link>https://www.wcia.com/business/press-releases/ein-presswire/964762585/whats-next-in-retail-tech-for-2027-architecting-the-invisible-ai-and-agentic-commerce-core-across-apac/</link>
+      <guid isPermaLink="false">98361d4e-bf20-5cc2-a30a-b5c79dc5b91a</guid>
+      <pubDate>Mon, 28 Dec 2026 01:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>ETP Group recogió el 27 de diciembre datos del estudio de Deloitte sobre comercio agéntico en Asia-Pacífico: el 29 % de las empresas de consumo ya adopta IA agéntica, con previsión del 76 % en dos años, nueve de cada diez directivos de retail esperan que la IA se use más que los buscadores tradicionales y la mitad anticipa que el viaje de compra online de varios pasos colapsará en 2027. El freno también está medido: solo en torno al 30 % declara que al menos el 40 % de sus iniciativas de IA llega a producción, con la arquitectura heredada fragmentada como barrera. Es una nota de un proveedor citando a Deloitte, pero el mensaje operativo es sólido: sin inventario y catálogo legibles por máquina en tiempo real, el agente no puede recomendar ni reservar.</description>
+    </item>
+    <item>
+      <title>España adelanta las rebajas: Adidas desde el 24 de diciembre, Bimba y Lola y Cortefiel desde el 26, con hasta el 60 %</title>
+      <link>https://elfolio.es/rebajas-de-enero-2027/</link>
+      <guid isPermaLink="false">4eecd24b-c428-5606-ae3b-8db0b5cd5815</guid>
+      <pubDate>Mon, 28 Dec 2026 06:00:00 +0100</pubDate>
+      <category>Tendencias de consumo</category>
+      <description>El calendario de rebajas recopilado a 28 de diciembre confirma el adelanto en España: Adidas abrió su promoción de invierno online el 24 de diciembre, Bimba y Lola el 26 en web, tiendas y El Corte Inglés hasta el 28 de febrero, y Cortefiel anuncia hasta el 60 % desde el 25 online y el 26 en tienda, mientras Zara, Mango y El Corte Inglés mantienen como referencia prevista el 6 de enero online y el 7 en tienda física. La temporada ya no tiene una fecha única de arranque que concentre la visita. Para una red de pantallas en tienda, el contenido promocional tiene que seguir el calendario de cada cadena y canal, no el del cartel de rebajas de enero.</description>
+    </item>
     <item>
       <title>Alemania mapea su retail media en tienda: 39 retailers y más conexión programática, pero sin KPI comparables entre redes</title>
       <link>https://bdooh.com/news/bvdw-instore-retail-media-landscape-2026/</link>
