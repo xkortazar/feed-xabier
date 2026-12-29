@@ -5,8 +5,88 @@
     <link>https://xkortazar.github.io/feed-xabier/feed-retail.xml</link>
     <description>Novedades de retail para Xabier: IA aplicada a tienda, señalización digital y retail media, comercio agéntico y tendencias de consumo, con foco en Kendu Retail.</description>
     <language>es-ES</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:59:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:59:19 +0000</lastBuildDate>
     <generator>Muse — feed RSS retail generado a partir de fuentes web</generator>
+    <item>
+      <title>PYMNTS: los comercios esperan que los agentes completen el 13 % de sus ventas digitales en dos años, pero solo el 42 % ve mejores márgenes</title>
+      <link>https://www.pymnts.com/news/artificial-intelligence/2026/merchants-expect-ai-agents-capture-13percent-digital-sales-2028/</link>
+      <guid isPermaLink="false">86391d67-c0fb-593e-9709-80d1fae5ebec</guid>
+      <pubDate>Mon, 28 Dec 2026 18:34:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>PYMNTS retomó el 28 de diciembre su informe de octubre «The Agent Advantage», basado en una encuesta de agosto a 60 responsables de comercio electrónico de EE. UU. con facturación de 50 a 1.000 millones de dólares: esperan que los agentes completen de media el 13 % de sus ventas digitales en dos años, con un 28 % entre quienes se consideran preparados frente al 7 % de los que empiezan. El 82 % espera más volumen, pero solo el 42 % mejores márgenes, y el 80 % cree que habrá que pagar comisión al agente. Es una muestra pequeña y de expectativas, no de ventas medidas; el dato operativo es otro: solo el 37 % de quienes venden en su web o app puede seguir una visita venida de una plataforma de IA hasta la compra, y sin esa atribución la comisión se negocia a ciegas.</description>
+    </item>
+    <item>
+      <title>Corea: BGF reduce las roturas de stock un 20,8 % con pedido inteligente y GS Retail sube pedidos desde búsqueda un 14,5 % con IA</title>
+      <link>https://saetab.com/en/s/retailers-expand-ai-use</link>
+      <guid isPermaLink="false">a66c0678-ca68-575f-86aa-65d7c81e998f</guid>
+      <pubDate>Mon, 28 Dec 2026 05:07:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>ZDNet Korea recogió el 28 de diciembre resultados de IA ya en operación en el retail coreano: el pedido inteligente de BGF Retail redujo la tasa media diaria de rotura de stock un 20,8 % en mercancía general y un 14,3 % en tabaco, y un producto planificado con consumidores sintéticos generados por IA vendió más de 50.000 unidades en dos semanas. GS Retail atribuye a su búsqueda y recomendación con IA un 14,5 % más de pedidos completados desde búsqueda y un 16,1 % más de clientes hasta noviembre, y Lotte recortó hasta un 80 % el tiempo entre la solicitud de consulta de una marca y su revisión con su AI Biz Center. Son cifras de las propias compañías, pero el patrón es el que importa: la IA que se mide en roturas evitadas y pedidos, no en pilotos.</description>
+    </item>
+    <item>
+      <title>UBTECH y Molly Tea abren en Shenzhen una tienda de té atendida por humanoides; tres brazos robóticos preparan las bebidas</title>
+      <link>https://therobotdaily.com/ubtech-molly-tea-robot-flagship-shenzhen-walker-c1-u1-pro</link>
+      <guid isPermaLink="false">65159b0a-f8ae-57dd-9e66-58cb5ae25c70</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>UBTECH y la cadena de té Molly Tea abrieron el 28 de diciembre en Shenzhen, en el propio edificio de UBTECH, la que presentan como primera flagship de té con IA incorporada: Walker C1 recibe y guía, U1 Pro conversa durante la espera y ayuda en la recogida, un robot con ruedas gestiona la entrada y un humanoide de sobremesa responde preguntas. Ningún humanoide prepara bebidas: lo hacen tres brazos fijos de Youhai Innovation con registro digital de cada paso para trazabilidad. No se han publicado coste de equipamiento, bebidas por hora ni planes de extensión a otras tiendas, así que la apertura demuestra el formato, no su economía; la división de trabajo sí es una señal: conversación y acogida para el humanoide, producción estandarizada para la máquina fija.</description>
+    </item>
+    <item>
+      <title>JCB y Google Cloud Japan probarán cómo verificar que un pago iniciado por un agente refleja la intención del titular</title>
+      <link>https://technode.global/2026/12/28/jcb-google-cloud-ai-agent-payments/</link>
+      <guid isPermaLink="false">60ad4742-f60c-5bcf-9961-65c27338b1c1</guid>
+      <pubDate>Mon, 28 Dec 2026 13:52:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>JCB anunció el 28 de diciembre un memorando con Google Cloud Japan para explorar IA y comercio agénticos en tres frentes: agentes en sus canales digitales como la app del titular, pruebas de concepto en Google Cloud para verificar y registrar que cada transacción iniciada por un agente es genuina y refleja la intención del consumidor, y mayor uso de tarjetas JCB en Google Wallet. No hay comercios de prueba, fecha de inicio ni función disponible para titulares, y JCB ya participaba desde octubre de 2025 en el Agent Payments Protocol de Google. La pieza que se está construyendo es la prueba de intención: sin ese registro, ni el comercio ni el emisor pueden defender un cargo hecho por un agente.</description>
+    </item>
+    <item>
+      <title>DeepLumen: más de 3.000 tiendas Shopify han instalado Agentic Page y suman millones de dólares en ventas atribuidas a IA</title>
+      <link>https://www.morningstar.com/news/pr-newswire/20261228cn26853/deeplumen-reports-millions-in-aiattributed-sales-for-merchants-using-agentic-page</link>
+      <guid isPermaLink="false">aba65006-f890-5edc-b1f9-2bb0f189fac4</guid>
+      <pubDate>Mon, 28 Dec 2026 15:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>DeepLumen anunció el 28 de diciembre que más de 3.000 comercios de todo el mundo han instalado Agentic Page, su app para Shopify, y que en los primeros seis meses registraron colectivamente millones de dólares en ventas atribuidas a IA, sin cifra exacta ni auditoría. La app ordena especificaciones, precios y políticas de devolución en páginas que ChatGPT, Gemini y Claude pueden leer y comparar, y el panel muestra visitas desde asistentes y pedidos atribuidos; es gratuita y cobra solo por pedidos completados atribuidos, salvo los tres primeros. El modelo de negocio es la noticia: cobrar por venta agéntica atribuida convierte la legibilidad para agentes en un servicio medible, no en un proyecto de SEO.</description>
+    </item>
+    <item>
+      <title>Bayezon abre el agente propio del retailer a agentes externos: descubrimiento y stock en vivo en City Beach y Grace &amp; Stella, sin checkout</title>
+      <link>https://news.thenewsbee.com/story/595664/bayezon-enables-agenttoagent-commerce-with-its-agentic-storefront.html</link>
+      <guid isPermaLink="false">cbfa90f4-b46d-56c8-a66d-1f295fe478d0</guid>
+      <pubDate>Mon, 28 Dec 2026 23:27:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Bayezon anunció el 28 de diciembre que su Agentic Storefront ya responde en vivo a agentes externos autorizados —Muse de Meta, Gemini de Google y ChatGPT de OpenAI— en City Beach y Grace &amp; Stella: el mismo agente propio de cada retailer que ayuda en su web contesta peticiones de producto y disponibilidad con el mismo conocimiento e inventario, vía Model Context Protocol. El alcance en vivo no incluye cesta, checkout ni pedidos completados, y los resultados de tests aleatorizados de seis meses que citan los retailers son de la experiencia en su propia web, sin auditoría independiente. Es la arquitectura agente a agente en su versión prudente: el retailer no cede su catálogo en bruto, pone su propio agente a responder.</description>
+    </item>
+    <item>
+      <title>Everli se suma a la red de socios Claude de Anthropic para llevar IA a supermercados tradicionales italianos</title>
+      <link>https://www.globenewswire.com/news-release/2026/12/28/3427678/0/en/everli-joins-anthropic-s-claude-partner-network-to-bring-ai-to-grocery-retailers.html</link>
+      <guid isPermaLink="false">accea22a-768d-53de-ae22-4ccb4dbe87a0</guid>
+      <pubDate>Mon, 28 Dec 2026 14:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Everli, plataforma italiana de tecnología y fulfillment para supermercados, anunció el 28 de diciembre su entrada en la Claude Partner Network de Anthropic, primer paso de una serie de iniciativas para incorporar IA a su plataforma y a los servicios que presta a retailers de alimentación: marketplace, webs y apps de marca blanca y preparación de pedidos en tienda con entrega de última milla. La red le da formación, certificación técnica y soporte de Anthropic, sin productos, fechas ni resultados publicados todavía. El movimiento ilustra cómo llegará la IA al supermercado mediano: empaquetada por su proveedor tecnológico, no construida en casa.</description>
+    </item>
+    <item>
+      <title>Displayce abre su suite agéntica de DOOH a otras plataformas publicitarias: compra de exterior digital vía agentes MCP</title>
+      <link>https://www.programmatictalk.com/news/displayce-agentic-dooh-suite-ad-tech-platforms/</link>
+      <guid isPermaLink="false">39fb4106-af40-570a-806c-18a1c4373fa2</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>Displayce, plataforma francesa de compra de DOOH, abrió su suite agéntica a otras compañías de tecnología publicitaria —plataformas de CTV, redes sociales, retail media y localización— para que incorporen la compra de exterior digital mediante sus agentes de IA, APIs o interfaz, según anunció el 17 de diciembre y recogió Programmatic Talk el 28. Los agentes se conectan por Model Context Protocol y la compañía declara acceso a más de dos millones de pantallas en 80 países, sin resultados de campaña, precios ni número de socios para las herramientas agénticas. Para una red de pantallas en tienda, la dirección es clara: el inventario tendrá que ser comprable desde el agente o la plataforma que ya usa el anunciante, no solo desde un panel propio.</description>
+    </item>
+    <item>
+      <title>Rumanía prepara la certificación independiente del retail media: primera fase, visitas y visitantes únicos, con resultados en 2027</title>
+      <link>https://bdooh.com/news/brat-romania-certified-retail-media-traffic/</link>
+      <guid isPermaLink="false">38ae2bb2-db1a-539e-b6b1-89f2b2d47665</guid>
+      <pubDate>Mon, 28 Dec 2026 10:00:00 +0100</pubDate>
+      <category>Retail media</category>
+      <description>BDOOH analizó el 28 de diciembre el proyecto de BRAT, la oficina rumana de auditoría transmedia, que creó en octubre un departamento de retail media y construye el primer sistema independiente de medición y certificación del país: la primera fase certifica tráfico en tienda —visitas y visitantes únicos— con declaración trimestral de los retailers y certificación anual, y los primeros resultados certificados se esperan en 2027. Participan Auchan, Leroy Merlin y NEPI junto a cuatro agencias; Auchan declara más de 1.000 pantallas digitales en 100 tiendas y más de 300 empresas usando sus servicios de retail media. Una visita no es una visualización de anuncio, y ese es justo el límite que la certificación tendrá que resolver para que el inventario en tienda se planifique como un medio más.</description>
+    </item>
+    <item>
+      <title>Experimentos en supermercados europeos: la pantalla vende en otros pasillos (+0,85–0,92 € por comprador) y no en el suyo</title>
+      <link>http://retailruntime.com/article/rr-drive-6cc65db3-a00d-438d-a211-5a8e52dcb49d</link>
+      <guid isPermaLink="false">fc1452ad-9b7a-5809-b8c1-2fd6a6a6aba2</guid>
+      <pubDate>Mon, 28 Dec 2026 08:28:00 +0100</pubDate>
+      <category>Retail media</category>
+      <description>Retail Runtime recuperó el 28 de diciembre dos experimentos con 7.009 compradores en supermercados europeos, publicados en Journal of Retailing en 2024: alternar aleatoriamente la pantalla entre ofertas y mensajes de servicio elevó el gasto por comprador en productos rebajados de otros departamentos en unos 0,92 € y 0,85 € en cada experimento, sin cambio significativo en las ofertas del mismo departamento que la pantalla. Las etiquetas amarillas de oferta seguían en el lineal en ambos casos. Para vender pantallas tipo Smartframe/Flowbox es un argumento de ubicación: el espacio vale más lejos del lineal del producto, donde crea el desplazamiento, que junto a él, donde el precio ya está anunciado.</description>
+    </item>
     <item>
       <title>CU abre su inventario a ChatGPT y Claude vía MCP: recomendación en el agente, compra en su app Pocket CU</title>
       <link>https://www.ajupress.com/view/20261228110338393</link>
