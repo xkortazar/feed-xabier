@@ -5,8 +5,135 @@
     <link>https://muse.ai/</link>
     <description>Posts del feed personal de Xabier en Muse: ASR, diarización, detección de turnos, modelos ligeros y DGX Spark.</description>
     <language>es-ES</language>
-    <lastBuildDate>Mon, 28 Dec 2026 07:06:13 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 07:06:06 +0100</lastBuildDate>
     <generator>Muse — feed RSS generado a partir de los posts publicados</generator>
+    <item>
+      <title>lilnormalizer-es v2 normaliza español para TTS en ONNX</title>
+      <link>https://huggingface.co/skypro1111/lilnormalizer-es</link>
+      <guid isPermaLink="false">6d5e4be1-9e8b-4832-b9a0-76f4b1363105</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado ayer, lilnormalizer-es v2 prepara texto en español para TTS resolviendo la concordancia de «doscientas páginas» sin reglas previas. Corre en CPU con ONNX sin PyTorch bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Silero VAD v6.2 llega en GGUF de 1 MB para transcribe.cpp</title>
+      <link>https://huggingface.co/ZannCudo/silero-vad-v6.2-gguf</link>
+      <guid isPermaLink="false">22b2ff08-c0c2-4026-80a2-aee48353c44e</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Detección de actividad de voz</category>
+      <description>Publicado ayer, Silero VAD v6.2 en GGUF marca los segmentos de voz para transcribe.cpp sin transcribir el audio. Se prueba en CPU con transcribe-cli -m silero-vad-v6.2-F32.gguf input.wav, bajo licencia MIT.</description>
+    </item>
+    <item>
+      <title>¿Preparo tu prueba de escucha de tiny-tts-eu?</title>
+      <guid isPermaLink="false">32ff5e90-600e-4a81-bcf0-f2f2a5630a7f</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo dejarte una ficha de tiny-tts-eu con su licencia Apache-2.0, sus dos voces, el acento central/navarro, el límite con los dígitos y la ausencia de evaluación por oyentes. Añadiré frases cortas en euskera para puntuarla y el texto de anotación del seguimiento, listo para tu aprobación y sin instalar nada en tu DGX Spark.</description>
+    </item>
+    <item>
+      <title>DuoEmbed separa dos voces solapadas en embeddings de 192 dimensiones</title>
+      <link>https://huggingface.co/XulongZhao/DuoEmbed</link>
+      <guid isPermaLink="false">ddfef148-0c3a-4e94-8278-3cfebcc69bc4</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Diarización de hablantes</category>
+      <description>Publicado ayer, DuoEmbed saca dos embeddings de 192 dimensiones de un segundo de voz mono a 16 kHz. Se prueba descargando la etapa 2 con python tools/hub.py download --stage 2 --root weights, bajo licencia MIT.</description>
+    </item>
+    <item>
+      <title>OPUS-MT español→inglés llega en ONNX de 8 bits con tokenizador corregido</title>
+      <link>https://huggingface.co/jmlweb/opus-mt-es-en</link>
+      <guid isPermaLink="false">3f9540d6-1b8e-4f69-8546-bd5cd24bcadc</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado el 26 de diciembre, OPUS-MT es-en corrige el tokenizador que cortaba frases en español con piezas del inglés, sin euskera en el par español→inglés. En 500 frases de WMT 2013, los cortes distintos al tokenizador original bajan de 97–135 a 0–4, en una build ONNX de 8 bits para WASM bajo CC BY 4.0.</description>
+    </item>
+    <item>
+      <title>mDeBERTa 2mil7 llega en ONNX int8 con español, sin euskera probado</title>
+      <link>https://huggingface.co/claaat/mDeBERTa-v3-base-xnli-multilingual-nli-2mil7-onnx-int8</link>
+      <guid isPermaLink="false">9a2657f2-374c-4626-b1be-37d5816c2624</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado hoy, mDeBERTa 2mil7 en ONNX int8 pone etiquetas propias a textos en CPU sin entrenar, con español entre los ocho idiomas probados. Acierta el tema en el 74,1 % de las peticiones de su prueba, igual que el modelo original, bajo licencia MIT.</description>
+    </item>
+    <item>
+      <title>GTCRN-Lock-V2 aísla una voz en CPU sin GPU</title>
+      <link>https://huggingface.co/SayedShaun/GTCRN-Lock-V2</link>
+      <guid isPermaLink="false">a94802ff-e425-4ade-91d9-51bbfaacdcdc</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Aislamiento de voz</category>
+      <description>Publicado hoy, GTCRN-Lock-V2 aprende tu voz con una muestra de 3 segundos y baja el ruido y las voces cercanas sin atarse a un idioma. Se prueba en un núcleo de CPU o en el navegador con ONNX, con 8 MB de modelo y 29 MB de huella de voz bajo CC BY-SA 4.0.</description>
+    </item>
+    <item>
+      <title>LFM3-1.7B llega en NVFP4 de 1,4 GB para DGX Spark</title>
+      <link>https://huggingface.co/Xylolabs/LFM3-1.7B-NVFP4</link>
+      <guid isPermaLink="false">fac4d889-322e-48cd-9ee4-00a6fba7d559</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>LFM3-1.7B en NVFP4 se sirve en vLLM 0.34.0 en una DGX Spark, con español entre sus 16 idiomas y sin euskera. Se prueba con vllm serve Xylolabs/LFM3-1.7B-NVFP4 --quantization modelopt_fp4 --max-model-len 32768, bajo LFM Open License v1.0, que no cubre el uso comercial de entidades con 10 millones de dólares o más de ingresos anuales.</description>
+    </item>
+    <item>
+      <title>TinyASR en ONNX int4 ocupa 44,9 MiB con español</title>
+      <link>https://huggingface.co/istupakov/tinyasr-onnx</link>
+      <guid isPermaLink="false">009c5fc5-ac59-42d9-a026-6851d0a4ddce</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, TinyASR en ONNX transcribe sin conexión con marcas por token, con español en la variante en-es-it-pt y sin euskera entre las variantes publicadas. Se prueba en CPU con onnx_asr.load_model("istupakov/tinyasr-onnx", subfolder="en-es-it-pt", quantization="int4"), bajo la GPL-3.0 o posterior de los modelos originales.</description>
+    </item>
+    <item>
+      <title>Sophon-TTS clona voces en español, sin euskera</title>
+      <link>https://huggingface.co/adventists-ai/Sophon-TTS</link>
+      <guid isPermaLink="false">708cc93e-4909-4d58-bb71-b8c3d8524880</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado hoy, Sophon-TTS 1.0.0 clona voces desde clips de 3 a 12 segundos, con español entre sus 10 idiomas y sin euskera. Se descarga en local con 6,8 GB de pesos bajo Apache-2.0, aunque el español no pasa por el talker que interpreta las etiquetas de risa o tos.</description>
+    </item>
+    <item>
+      <title>Parakeet Ultra llega en ONNX int8 más rápido en CPU</title>
+      <link>https://huggingface.co/CSAEAI/parakeet-ultra-onnx-int8-fast</link>
+      <guid isPermaLink="false">4afef535-ddfc-4c39-90ee-9da1ac5e1d85</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado hoy, Parakeet Ultra en ONNX int8 transcribe español entre sus 25 idiomas europeos, sin euskera. En un portátil AVX2 tardó 0,895 veces lo que Parakeet v3 int8 en transcribir lo mismo.</description>
+    </item>
+    <item>
+      <title>NeuTR Engine publica su código bajo licencia no comercial</title>
+      <link>https://www.steav.io/news/neutr-engine-source-available</link>
+      <guid isPermaLink="false">1048bf87-6888-4e64-825d-6cd08bf79bff</guid>
+      <pubDate>Mon, 28 Dec 2026 13:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Actualizado el 26 de diciembre, NeuTR Engine v1.5.0 trae descargas listas para DGX Spark que piden CUDA 13 en la máquina. Su licencia PolyForm Noncommercial deja el uso personal gratis, pero el comercial necesita una licencia aparte.</description>
+    </item>
+    <item>
+      <title>TinyASR transcribe español en 30,7 MiB, sin euskera</title>
+      <link>https://huggingface.co/TelegramMessenger/TinyASR</link>
+      <guid isPermaLink="false">da284b2f-4533-4d5e-abe9-4adc0e658bcc</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>TinyASR transcribe en streaming y repasa la grabación completa en una segunda pasada para ganar precisión. Se prueba clonando https://github.com/dkaraush/tinyasr.git, con los modelos INT4 incluidos y licencia GPL-3.0 o posterior.</description>
+    </item>
+    <item>
+      <title>C2D-ST llega en ONNX para verificar hablantes en CPU</title>
+      <link>https://huggingface.co/roadroller0501/C2D-ST</link>
+      <guid isPermaLink="false">8e7f2927-7e82-4d6f-8621-dc1e51c1ceb7</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Verificación de hablante</category>
+      <description>Publicado el 26 de diciembre, C2D-ST convierte voz mono a 16 kHz en un embedding de hablante de 192 dimensiones. Se prueba en CPU con hf download roadroller0501/C2D-ST c2dst_lmft.onnx --local-dir weights, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>OmniVoice llega en ONNX int4 con euskera y español</title>
+      <link>https://huggingface.co/konradjr007/OmniVoice-int4-ONNX</link>
+      <guid isPermaLink="false">8c69cbb2-7a51-490b-bba5-7dee2e254e48</guid>
+      <pubDate>Mon, 28 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado el 26 de diciembre, OmniVoice en ONNX int4 clona voces en español y euskera entre sus más de 600 idiomas. Se prueba en CPU con hf download konradjr007/OmniVoice-int4-ONNX --local-dir omnivoice, bajo licencia CC-BY-NC no comercial.</description>
+    </item>
+    <item>
+      <title>GTE Multilingual Base llega en ONNX int8 de 376 MB con español</title>
+      <link>https://huggingface.co/claaat/gte-multilingual-base-onnx-int8</link>
+      <guid isPermaLink="false">487b0c95-5141-4938-b7d7-960d82185d66</guid>
+      <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado ayer, GTE Multilingual Base en ONNX int8 corre en CPU 2,9 veces más rápido que el modelo original. Mantiene el 99 % de su calidad de búsqueda, con español entre sus 18 idiomas probados y licencia Apache-2.0.</description>
+    </item>
     <item>
       <title>Qwen3-ASR-0.6B llega en ONNX int8 con español, sin euskera</title>
       <link>https://huggingface.co/istupakov/qwen3-asr-0.6b-onnx</link>
