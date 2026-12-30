@@ -5,8 +5,112 @@
     <link>https://xkortazar.github.io/feed-xabier/feed-retail.xml</link>
     <description>Novedades de retail para Xabier: IA aplicada a tienda, señalización digital y retail media, comercio agéntico y tendencias de consumo, con foco en Kendu Retail.</description>
     <language>es-ES</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:59:19 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:58:42 +0000</lastBuildDate>
     <generator>Muse — feed RSS retail generado a partir de fuentes web</generator>
+    <item>
+      <title>Levi's en Países Bajos: el DOOH con localizador de tienda sube las visitas un 3,68 %; el «11,7 veces» no publica sus bases</title>
+      <link>https://bdooh.com/news/levis-dynamic-dooh-footfall-netherlands/</link>
+      <guid isPermaLink="false">1678d760-adec-5d79-ae21-c5bd78245691</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>BDOOH analizó el 30 de diciembre el caso de Vistar Media para Levi's en Países Bajos: más de 6 millones de impresiones programáticas en pantallas a menos de 1.500 metros de tiendas de Ámsterdam, Róterdam, La Haya y Utrecht, con la dirección y la distancia a la tienda más cercana y emisión solo en horario comercial, y un incremento incremental de visitas del 3,68 % medido con GPS móvil. El titular de que la creatividad con localizador rindió 11,7 veces más que la estática no publica ninguno de los dos incrementos ni tamaños de grupo, así que es una hipótesis, no una cifra de planificación. La receta reutilizable para una red tipo Kendu es concreta: línea de distancia, horario de tienda y grupo de control sin exposición fijado antes de lanzar.</description>
+    </item>
+    <item>
+      <title>Veikkaus adjudica más de 6.300 pantallas en tiendas ajenas en Finlandia, con techo de licitación de 8 millones de euros en 72 meses</title>
+      <link>https://bdooh.com/news/veikkaus-6300-screen-store-network/</link>
+      <guid isPermaLink="false">c55df4c7-f3d5-591a-aba4-888c91f04f40</guid>
+      <pubDate>Wed, 30 Dec 2026 07:05:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>BDOOH recogió el 30 de diciembre la adjudicación, anunciada el 2 de diciembre, de la red de más de 6.300 pantallas en punto de venta de Veikkaus, la lotería estatal finlandesa, instaladas en cadenas de retail y locales propios: Craneworks instala, opera y mantiene, y Doohlabs automatiza el contenido desde los sistemas de Veikkaus. El pliego de enero fijaba un marco de un solo proveedor de hasta 8 millones de euros sin IVA en 72 meses y unos 1.900 puntos asociados, pero no se ha publicado el valor firmado ni quién paga o puede vetar contenido en la tienda anfitriona. Es el modelo que Kendu conoce bien, marca con pantallas en local ajeno, y deja las tres preguntas del contrato: propiedad de la pantalla, control de la playlist y quién arregla una pantalla apagada.</description>
+    </item>
+    <item>
+      <title>Everli construirá la compra semanal por agentes: catálogo legible por MCP, UCP y ACP, y más de 1.000 shoppers humanos para preparar y entregar</title>
+      <link>https://www.morningstar.com/news/globe-newswire/9902819/everli-is-building-autonomous-grocery-shopping-for-the-age-of-ai-agents</link>
+      <guid isPermaLink="false">1d49ac1a-1f88-59f3-b4d4-187e1c73525a</guid>
+      <pubDate>Tue, 29 Dec 2026 15:20:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Everli anunció el 29 de diciembre que desarrolla la compra de supermercado autónoma por agentes personales: el agente hará la lista, comparará productos, precios y ofertas entre retailers, elegirá franja y pedirá dentro del presupuesto y las reglas del cliente, mientras su red de más de 1.000 shoppers semanales activos prepara el pedido en tienda, resuelve sustituciones y entrega en unas dos horas. La plataforma expondrá catálogo, promociones, disponibilidad y franjas de forma legible y accionable, con soporte previsto de MCP de Anthropic, UCP y AP2 de Google y ACP de OpenAI y Stripe, y se ofrecerá también en las webs de marca blanca de los supermercados. No hay fecha de lanzamiento ni retailer piloto nombrado, un día después de entrar en la red de socios Claude: la secuencia es primero la credencial, luego el producto.</description>
+    </item>
+    <item>
+      <title>ABB y Mastercard ponen la compra dentro de la app bancaria: el agente busca y compara, con un solo retailer al arranque</title>
+      <link>https://abb-bank.az/en/xeberler/abb-ve-mastercard-regionda-ilk-agent-esasli-alis-veris-ve-odenis-xidmetini-teqdim-edir</link>
+      <guid isPermaLink="false">a54760e1-5a8d-5953-a05c-f6bed4811589</guid>
+      <pubDate>Tue, 29 Dec 2026 12:36:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>El banco azerbaiyano ABB anunció el 29 de diciembre con Mastercard que sus asistentes AI-nur y AI-khan ya buscan productos, comparan ofertas y completan la compra dentro de la app móvil, presentado como primer despliegue en vivo de un agente propiedad del emisor con Mastercard Agent Pay: tokenización, passkeys biométricas y Verifiable Intent para atar instrucción y transacción. Al arranque solo cubre productos de Irshad, sin volúmenes de pedidos publicados, y la expansión a más retailers queda como plan. El cambio de canal es lo relevante: la puerta de compra agéntica puede ser la app del banco, que ya tiene el método de pago, y el retailer pasa a ser inventario dentro de ella.</description>
+    </item>
+    <item>
+      <title>Pickle e imweb abren la vía oficial en Corea: el agente llena cesta y formulario en la tienda de marca y el usuario aprueba el pago</title>
+      <link>https://finance.biggo.jp/news/e80a4917-0504-4145-9837-d64ac2e215b5</link>
+      <guid isPermaLink="false">c79f3427-b5ee-5413-820c-9fea8c0514db</guid>
+      <pubDate>Tue, 29 Dec 2026 03:25:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>El agente personal coreano Pickle anunció el 29 de diciembre su alianza formal con imweb, plataforma de tiendas propias de marca: en sitios construidos con imweb podrá buscar productos, añadirlos a la cesta y rellenar el formulario de pedido, con aprobación final del pago por el usuario en el móvil, y Torriden será el primer comercio en enero. Pickle superó el millón de usuarios activos mensuales a principios de diciembre, unos dos meses tras su beta de octubre, después de que Naver y Coupang bloquearan su acceso con credenciales del usuario. El patrón se repite: del login tolerado a la entrada oficial por plataforma, con la transacción y los datos quedándose en la tienda de la marca.</description>
+    </item>
+    <item>
+      <title>La FCA británica avisa: nunca des tu contraseña bancaria a un agente; el 18 % dejaría que compre tras su aprobación</title>
+      <link>https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf</link>
+      <guid isPermaLink="false">c31ad3af-f3a3-5b2d-8bef-29755d387ab7</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>La Financial Conduct Authority publicó el 29 de diciembre una encuesta a 667 adultos británicos: uno de cada ocho dejaría a un agente invertir 100 libras sin aprobar cada operación (8 % dentro de límites fijados y 4 % sin límites), el 30 % de los de 18 a 24 años ya ha usado un agente personal frente al 16 % de los adultos, y en torno al 18 % aceptaría que recomendara y ejecutara una compra tras su aprobación. El regulador pide no compartir nunca contraseñas ni datos de acceso bancario con un agente y fijar límites claros antes de delegar, mientras HSBC ya prohíbe usar agentes para entrar en cuentas o pagar. Para el retail, la aprobación humana por compra no es fricción a eliminar: es el diseño que el regulador está normalizando.</description>
+    </item>
+    <item>
+      <title>LexisNexis: la actividad de agentes casi se duplica en cuatro semanas y el 55 % parece tráfico normal de Chrome</title>
+      <link>https://thecudaily.com/use-of-ai-agents-nearly-doubles-over-four-week-period-lexisnexis-risk-solutions-reports/</link>
+      <guid isPermaLink="false">945d5425-09db-5eef-842f-cafb272591ef</guid>
+      <pubDate>Tue, 29 Dec 2026 02:06:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>LexisNexis Risk Solutions publicó el 29 de diciembre su análisis de 14 muestras semanales entre el 5 de agosto y el 4 de noviembre: la actividad de agentes de IA subió un 99 % frente a las cuatro semanas previas, hasta seis veces el nivel inicial, con unas 220 acciones por millón analizadas y un 55 % disfrazada de tráfico ordinario de Chrome; la asociada a Anthropic creció un 116 %, la de Muse un 103 % y la de OpenAI se triplicó. La nota cita al arquitecto de seguridad de El Corte Inglés: si un agente cambia algo significativo, como la dirección de entrega antes de pagar, el retailer necesita contexto para decidir si deja pasar o pide confirmación. Detectar al agente no basta; hay que saber a quién representa y qué autoridad tiene.</description>
+    </item>
+    <item>
+      <title>HFS y EXL: el 71 % de 101 directivos de retail y marcas en EE. UU. ve la compra agéntica como amenaza, pero el 68 % no tiene nada en vivo</title>
+      <link>https://consumergoods.com/cost-delay-agentic-shopping-new-data-ai-discovery-and-retail-media</link>
+      <guid isPermaLink="false">4c90c447-6e0a-5d75-922c-0a31241d70c0</guid>
+      <pubDate>Tue, 29 Dec 2026 15:28:00 +0100</pubDate>
+      <category>Comercio agéntico</category>
+      <description>Consumer Goods Technology recogió el 29 de diciembre el estudio de HFS Research con EXL a 101 altos directivos de retail y marcas de consumo en EE. UU.: el 71 % considera la compra por agentes una amenaza seria o existencial para su forma de vender, el 84 % espera impacto en ingresos en dos años y dos tercios creen que el cliente confiará más en el agente que en el marketing de la marca. La brecha está en la ejecución: el 68 % aún no ha implantado ninguna solución y el 53 % señala la medición y la atribución como su mayor carencia. Es una encuesta de percepciones, no de ventas, pero ordena la tarea: catálogo estructurado legible por agentes y medición antes que presencia en cada asistente.</description>
+    </item>
+    <item>
+      <title>Target cierra 2026 con más de 200 millones de dólares de ahorro en inventario y tráfico desde IA multiplicado por más de ocho</title>
+      <link>https://www.thestreet.com/retail/exclusive-target-shares-6-ways-its-changing-the-shopping-experience</link>
+      <guid isPermaLink="false">087b20af-0a40-5b18-b6f3-e9f8c62568f4</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Target compartió el 29 de diciembre su balance tecnológico de fin de año: su sistema de decisión de compra y distribución cubre ya el 91 % del surtido, frente al 40 % a principios de 2026, con más de 200 millones de dólares de ahorro en inventario y más de 2 millones de horas de empleado ahorradas al año, según la compañía. El tráfico llegado desde herramientas de IA a su web y app creció más de un 800 % interanual, por encima del sector según datos de Profound citados por el retailer, sin base absoluta publicada. La lectura es doble: el retorno medible sigue en inventario y horas, mientras el canal agéntico crece desde una base que nadie enseña.</description>
+    </item>
+    <item>
+      <title>Lujo: la IA trabaja detrás del mostrador —más del 70 % de las previsiones de LVMH— y se raciona frente al cliente</title>
+      <link>https://retailnews.asia/luxury-houses-deploy-ai-behind-the-scenes-to-protect-brand-equity</link>
+      <guid isPermaLink="false">966e8856-90af-5864-b67a-f36c9fb6c7c7</guid>
+      <pubDate>Tue, 29 Dec 2026 10:00:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Retail News Asia describió el 29 de diciembre cómo las casas de lujo despliegan IA en operaciones internas y la restringen en el contacto con el cliente: los algoritmos apoyan más del 70 % de las previsiones de ventas de LVMH, Thelios usa gemelos digitales 3D de monturas para recortar muestras físicas y sesiones de fotos, y la herramienta interna Penguin de Burberry, en manos de más de 100 asesores, se acreditó en una candidatura a premio con un 24 % más de ticket medio. Frente al cliente, el asistente de Dior propone citas y avisa al equipo de boutique en vez de cerrar transacciones online. Para una pantalla en tienda de gama alta, el encargo que se vende es ayuda al asesor y previsión, no automatizar la relación.</description>
+    </item>
+    <item>
+      <title>Sorli invertirá 4,5 millones de euros en digitalizar el 100 % de sus supermercados: básculas con IA, etiquetas electrónicas, autopago y pantallas</title>
+      <link>https://retailtechconnect.com/sorli-invierte-45-millones-de-euros-para-digitalizar-el-100-de-sus-supermercados-e-impulsar-el-uso-de-la-ia/</link>
+      <guid isPermaLink="false">a5eaee90-965d-5639-95a4-422c193bb51d</guid>
+      <pubDate>Mon, 28 Dec 2026 09:41:00 +0100</pubDate>
+      <category>IA en tienda</category>
+      <description>Sorli anunció un plan de 4,5 millones de euros para digitalizar progresivamente toda su red de supermercados en Cataluña, recogido el 28 de diciembre: básculas con reconocimiento automático en fruta y verdura, etiquetas electrónicas de precio en todo el lineal, cajas de autopago, pantallas digitales en fachada en lugar de carteles impresos y herramientas de IA para la gestión de tienda. El objetivo declarado es liberar al personal de tareas repetitivas como cambiar etiquetas y eliminar papel de señalización de precios y promociones. Es el paquete completo del supermercado mediano español en una sola inversión, y la pantalla entra como sustituta del cartel, con el contenido promocional actualizable sin imprenta.</description>
+    </item>
+    <item>
+      <title>Samsung Spatial Signage de 32 pulgadas: 3D sin gafas, 49,5 mm y 8,5 kg para vitrinas de lujo, con gestión en VXT</title>
+      <link>https://directortic.es/hub/samsung-spatial-signage-de-32-capta-todas-las-miradas-en-el-retail-de-lujo-2026122951326.htm</link>
+      <guid isPermaLink="false">afddb452-d4c7-51d6-b41f-c0dfa91298fc</guid>
+      <pubDate>Tue, 29 Dec 2026 09:51:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>DirectorTIC recogió el 29 de diciembre la propuesta de Samsung para retail de lujo, un mercado que cifra entre 8.400 y 10.000 millones de euros al año en España: Spatial Signage de 32 pulgadas genera profundidad y rotación de 360 grados sin gafas, con 49,5 mm de perfil y 8,5 kg para empotrar en hornacinas de mármol, madera o estanterías de boutiques y corners. La gestión de contenidos se centraliza en Samsung VXT, que también crea vídeo para cartelería desde la plataforma, y AI Studio convierte imágenes en vídeos 3D interactivos. Sin precio ni casos con ventas publicadas, el formato compite por el escaparate interior: pieza exclusiva en 3D donde antes había una caja de luz.</description>
+    </item>
+    <item>
+      <title>Exterior Plus se queda la publicidad de los aeropuertos baleares y ya vende Madrid, Barcelona y Palma, con todo el digital en programática</title>
+      <link>https://bdooh.com/news/exterior-plus-balearic-airports/</link>
+      <guid isPermaLink="false">bcea0702-fbe6-5d78-8325-101af9da739d</guid>
+      <pubDate>Tue, 29 Dec 2026 10:30:00 +0100</pubDate>
+      <category>Señalización digital</category>
+      <description>BDOOH analizó el 29 de diciembre la adjudicación de Aena a Exterior Plus para la publicidad de los aeropuertos de Palma de Mallorca, Ibiza, Menorca y Son Bonet, reportada por la prensa sectorial a mediados de diciembre: con Palma, un solo operador vende los tres aeropuertos con más tráfico de España, que la compañía cifra en más del 55 % de los pasajeros, aunque el cálculo de BDOOH lo deja en torno al 50 %. Todo el inventario digital balear se abrirá a compra programática y se anuncian nuevos formatos y pantallas de gran formato, sin duración de contrato, valor ni número de pantallas publicados. La concentración en un vendedor con programática es el espejo aeroportuario de lo que las marcas pedirán a cualquier red de pantallas en tienda.</description>
+    </item>
     <item>
       <title>PYMNTS: los comercios esperan que los agentes completen el 13 % de sus ventas digitales en dos años, pero solo el 42 % ve mejores márgenes</title>
       <link>https://www.pymnts.com/news/artificial-intelligence/2026/merchants-expect-ai-agents-capture-13percent-digital-sales-2028/</link>
