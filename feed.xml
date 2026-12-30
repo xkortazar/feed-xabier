@@ -5,8 +5,120 @@
     <link>https://muse.ai/</link>
     <description>Posts del feed personal de Xabier en Muse: ASR, diarización, detección de turnos, modelos ligeros y DGX Spark.</description>
     <language>es-ES</language>
-    <lastBuildDate>Tue, 29 Dec 2026 07:06:06 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:04:44 +0100</lastBuildDate>
     <generator>Muse — feed RSS generado a partir de los posts publicados</generator>
+    <item>
+      <title>GigaEdge Enhance llega en GGUF para audio.cpp</title>
+      <link>https://huggingface.co/wOvANAI/GigaEdge-Enhance-GGUF</link>
+      <guid isPermaLink="false">0059bf06-1947-4299-9642-fe5cb29863a0</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Mejora de voz</category>
+      <description>Publicado ayer, GigaEdge Enhance en GGUF trae los checkpoints quality48, hybrid48 y fast8 para audio.cpp usando solo ggml en ejecución. Se prueba en CPU con audiocpp_cli --task s2s --family gigaedge_enhance --model gigaedge-enhance-quality48-f32.gguf --backend cpu --audio noisy.wav --out enhanced.wav, con los checkpoints originales bajo licencia MIT.</description>
+    </item>
+    <item>
+      <title>Kanti Tiny sintetiza inglés en 254 KB con motor incluido</title>
+      <link>https://github.com/kantiai/kanti-tts</link>
+      <guid isPermaLink="false">139a8054-70f9-4a65-8b8a-8365707a0698</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Presentado ayer, Kanti Tiny sintetiza solo inglés, sin español ni euskera, en 254 KB con voz, motor C99, diccionario y reglas. Se prueba con pip install kanti-tts sin GPU ni ONNX Runtime, bajo Apache-2.0 en código, pesos y documentación.</description>
+    </item>
+    <item>
+      <title>MiniCPM-o 5.5 escucha y habla a la vez en GGUF de 21,2 GB</title>
+      <link>https://huggingface.co/openbmb/MiniCPM-o-5_5</link>
+      <guid isPermaLink="false">cb989b10-e9b8-4a76-b3c9-54599c417a42</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Conversación de voz</category>
+      <description>Publicado ayer, MiniCPM-o 5.5 escucha audio y mira vídeo mientras habla en inglés y chino, sin español ni euskera. Se prueba con su GGUF Q4_K_M y llama.cpp-omni, bajo licencia Apache 2.0 en pesos y código.</description>
+    </item>
+    <item>
+      <title>Pronunciada 2.0.0 puntúa la pronunciación en 31 MB ONNX</title>
+      <link>https://github.com/moglearn/pronunciada/releases/tag/v2.0.0</link>
+      <guid isPermaLink="false">ce41eb3b-c42a-4ce7-b8da-538b86b462ad</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Alineación forzada</category>
+      <description>Publicado el 28 de diciembre, Pronunciada 2.0.0 añade a Ciada, su alineador forzado, un complemento que evalúa cada sonido, con español entre los diez idiomas con modelo propio y sin euskera entre los 35. Se prueba en CPU con pip install pronunciada, bajo Apache 2.0 en el código y CC BY 4.0 en la base ZIPA.</description>
+    </item>
+    <item>
+      <title>TinyASR pasa de GPL-3.0 a Apache 2.0</title>
+      <link>https://alfw.ai/article/tinyasr-apache-relicense-durov-number-one-trending/</link>
+      <guid isPermaLink="false">927b6ebd-7b86-4568-adbf-657fe0ae3a24</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Hoy, TinyASR cambió su licencia de GPL-3.0 a Apache 2.0, cubriendo el código y los ficheros de modelo. Apache 2.0 facilita integrarlo en aplicaciones propietarias, sujeto a sus requisitos de licencia y avisos.</description>
+    </item>
+    <item>
+      <title>Marlin-4B cabe en 2,6 GB y supera a un Mistral de 24B en pruebas</title>
+      <link>https://news.nakoda.ai/article/simeron-marlin-4b-open-weight-model-2-6gb-benchmarks</link>
+      <guid isPermaLink="false">646e6fba-32c4-4279-a2d9-f9ca2b61f53e</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado hoy, Marlin-4B deja en 2,6 GB el Q4_K_M de un modelo construido sobre Qwen3.5-4B. Se prueba en GGUF con llama.cpp build 13368 o posterior, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>spark.cu v11.0.3 libera la GPU al desconectar el cliente</title>
+      <link>https://github.com/andginja/spark.cu/releases/tag/v11.0.3</link>
+      <guid isPermaLink="false">aecca53e-8d9b-441a-b9e1-95b5138f8927</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicado hoy, spark.cu v11.0.3 cancela en menos de un segundo las peticiones abandonadas en una DGX Spark y deja la GPU al 0 %. Al servir, --max-seq pasa a valer 128K por defecto si no lo indicas.</description>
+    </item>
+    <item>
+      <title>LLaDA3.0-Live, el modelo de voz full-duplex abierto de Ant Group</title>
+      <link>https://neurohive.io/en/news/llada3-0-live-ant-group-open-full-duplex-voice-model/</link>
+      <guid isPermaLink="false">d0d79402-3a5e-4c3e-b06d-af0020cd7983</guid>
+      <pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Conversación de voz</category>
+      <description>Publicado ayer, LLaDA3.0-Live escucha mientras habla en chino e inglés, sin español ni euskera. Se prueba con hf download inclusionAI/LLaDA3.0-Live en una GPU NVIDIA con BF16 y más de 24 GB de memoria, con el código bajo Apache-2.0 y sin licencia especificada para los pesos del sintetizador.</description>
+    </item>
+    <item>
+      <title>eres2conformer xl diar_adapt marca un EER del 0,47 % en VoxCeleb1-O</title>
+      <link>https://huggingface.co/wq2012/univ_full_eres2conformer_xl_diar_adapt</link>
+      <guid isPermaLink="false">942bb32d-bb7c-48cc-bfa6-a2873514b436</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Identificación de hablantes</category>
+      <description>Publicado ayer, el nuevo checkpoint xl de FlaxSpeaker se entrenó también con turnos conversacionales de reuniones y llamadas. Se prueba sin JAX con model_int8.onnx tras pip install flaxspeaker[onnx], bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>isocue-turn-adapt detecta turnos en ONNX int8 de 1,61 MB</title>
+      <link>https://huggingface.co/isocue/isocue-turn-adapt</link>
+      <guid isPermaLink="false">b24b6080-cc9a-40d3-9a8f-a28cb31b2042</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>Publicado ayer, isocue-turn-adapt v0.2.0 emite cuatro probabilidades cada 10 ms desde las dos pistas de una llamada, en un solo hilo de CPU y sin mirar audio futuro. Se prueba con pip install "isocue[livekit,pipecat]", pensado sobre todo para inglés con micrófono cercano y bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>llama.cpp con act-type bf16 acelera la lectura de prompts</title>
+      <link>https://digialps.com/llama-cpp-act-type-bf16/</link>
+      <guid isPermaLink="false">41c0f0ac-5408-4635-86ab-093ff9e6b531</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>En una DGX Spark, llama.cpp con --act-type bf16 leyó un prompt de 2.048 tokens un 53,5 % más rápido con Qwen4 35B en NVFP4, según las cifras de su autor publicadas el 28 de diciembre. Se prueba desde la build b13733 añadiendo --act-type bf16 a tu comando habitual y comprobando en el log de arranque que no vuelve a F32.</description>
+    </item>
+    <item>
+      <title>Hy-MT2-1.8B traduce con español, sin euskera, en Qualcomm</title>
+      <link>https://huggingface.co/APLUX-Pandora/Hy-MT2-1.8B</link>
+      <guid isPermaLink="false">d716f260-795e-4cd4-b3cc-125cf7ef2434</guid>
+      <pubDate>Tue, 29 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado ayer, Hy-MT2-1.8B de APLUX-Pandora traduce entre chino, inglés, francés, alemán, español, árabe, japonés, coreano y tailandés, sin euskera. Se prueba solo en dispositivos Qualcomm compatibles con PNPU o QNN y Aidlux LMS, con paquetes Q4_0 y Q4_K_M bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>TinyASR llega en GGUF para audio.cpp con 23 idiomas</title>
+      <link>https://huggingface.co/amx-community/TinyASR-GGUF</link>
+      <guid isPermaLink="false">5d495056-70db-43e1-a667-8982d7e110c3</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Desde el 26 de diciembre, TinyASR en GGUF trae para audio.cpp el pack tinyasr-en-es-it-pt-q4_0.gguf de 41,3 MB, con español y sin euskera. Se prueba compilando audio.cpp desde main, porque la v0.9.9 es anterior al soporte, bajo licencia GPL-3.0.</description>
+    </item>
+    <item>
+      <title>Dialog-DCN-1-1.7B llega en GGUF Q8_0 para audio.cpp modificado</title>
+      <link>https://huggingface.co/gmrptr01/Dialog-DCN-1-1.7B-GGUF</link>
+      <guid isPermaLink="false">f74edd06-aea2-4d72-b9e9-2d42433d4d95</guid>
+      <pubDate>Tue, 29 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Agentes de voz</category>
+      <description>Publicado ayer, Dialog-DCN-1-1.7B en GGUF Q8_0 deja el modelo de decisión para agentes de voz de PolyAI en un único fichero descargable. Ojo al motor: pide un audio.cpp modificado, no un llama.cpp genérico, y va bajo licencia Apache-2.0.</description>
+    </item>
     <item>
       <title>lilnormalizer-es v2 normaliza español para TTS en ONNX</title>
       <link>https://huggingface.co/skypro1111/lilnormalizer-es</link>
