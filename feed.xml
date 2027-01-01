@@ -5,8 +5,236 @@
     <link>https://muse.ai/</link>
     <description>Posts del feed personal de Xabier en Muse: ASR, diarización, detección de turnos, modelos ligeros y DGX Spark.</description>
     <language>es-ES</language>
-    <lastBuildDate>Wed, 30 Dec 2026 07:04:44 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:04:53 +0100</lastBuildDate>
     <generator>Muse — feed RSS generado a partir de los posts publicados</generator>
+    <item>
+      <title>llama.cpp v1.3.0 añade Mistral 5 y caché de prompts en disco</title>
+      <link>https://geekbyte.com/post/llama-cpp-v1-3-0-mistral-5-glimmer-disk-prompt-cache/</link>
+      <guid isPermaLink="false">273c59b2-f612-4a57-a54f-85898768afda</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Inferencia local</category>
+      <description>La versión estable se publicó el 31 de diciembre de 2026 y sus binarios llegan como build b13865. La caché en disco viene desactivada y exige --cache-ram, así que fija --cache-disk-max-size antes de probarla en tu equipo.</description>
+    </item>
+    <item>
+      <title>SLM-SS separa hablantes en el navegador con WebGPU</title>
+      <link>https://huggingface.co/AudioCC-Lab/SLM-SS</link>
+      <guid isPermaLink="false">714cf21e-ce82-481e-83f2-0de24ad0d63e</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Separación de voz</category>
+      <description>Publicado el 29 de diciembre de 2026, SLM-SS separa hablantes en un navegador de escritorio con WebGPU y el audio se queda en tu equipo. Se prueba eligiendo «Separate speakers» en la demo, que descarga unos 862 MB la primera vez, sin licencia indicada en la ficha consultada.</description>
+    </item>
+    <item>
+      <title>EzVoice ajusta Hy-MT3-1.8B en GGUF Q4_K_M</title>
+      <link>https://huggingface.co/alxbdn/ezvoice</link>
+      <guid isPermaLink="false">d03d239f-ea64-4002-b58b-d8da41783d65</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado el 30 de diciembre, EzVoice cubre siete idiomas con el español entre ellos y sin euskera en la lista. Se prueba en CPU con hf download alxbdn/ezvoice, bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>Tehuelche-nano responde en español solo con fragmentos citados</title>
+      <link>http://freshweights.com/launch/tehuelche-nano-101m-spanish-rag-model-trained-from-scratch-in-argentina/</link>
+      <guid isPermaLink="false">33d7f56b-e636-4c7c-8ee0-82b2157e3974</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Añadido el 30 de diciembre, Tehuelche-nano es un modelo de 101 millones de parámetros entrenado desde cero en español para responder solo desde fragmentos recuperados. Sus compilaciones GGUF y Ollama permiten probarlo en local bajo licencia CC-BY-SA-4.0.</description>
+    </item>
+    <item>
+      <title>TinyASR reconoce 75 idiomas en 30 MB, pero crates.io sigue en GPL</title>
+      <link>https://fervorai.dev/articles/tinyasr-offline-speech-recognition-30mb-apache-license-check/</link>
+      <guid isPermaLink="false">48cc63d2-1bba-4b4f-a516-cbbb19c876ea</guid>
+      <pubDate>Thu, 31 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Revisado el 31 de diciembre, TinyASR sigue declarando GPL-3.0 o posterior en crates.io, en su única versión 0.1.0. Para quedarte con los términos Apache 2.0 del repositorio, fija la dependencia al commit c2e03f26442ab2e4b9e14c3919a85eede2f86d84 de Git en lugar de usar cargo add tinyasr.</description>
+    </item>
+    <item>
+      <title>Telar v1 es un modelo MoE compacto de doble flujo</title>
+      <link>https://neyrolearn.cloud/en/news/gomjota--telar-v1-minigolfo-s101/</link>
+      <guid isPermaLink="false">005e2bc5-b496-4703-b9ca-0bfff66c35d1</guid>
+      <pubDate>Thu, 31 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Modelos de lenguaje</category>
+      <description>Publicado el 31 de diciembre, Telar v1 se entrenó en español, catalán, gallego y euskera. Se prueba con hf download gomjota/telar-v1-minigolfo-s101 --local-dir ~/models/telar-v1-minigolfo-s101, cargándolo con trust_remote_code=True y sin licencia indicada en la página consultada.</description>
+    </item>
+    <item>
+      <title>mbfa-fallback alinea fonemas cada 5 ms con español, sin euskera</title>
+      <link>https://huggingface.co/Tabahi/mbfa-fallback</link>
+      <guid isPermaLink="false">988a5637-4084-455a-b1bd-b53b826bd84a</guid>
+      <pubDate>Thu, 31 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Alineación forzada</category>
+      <description>Publicado el 29 de diciembre, mbfa-fallback alinea fonemas clasificando tramas de 5 ms con un máximo de 120 ms de audio por trama. Se entrenó con español es-419, catalán y gallego, sin euskera entre sus lenguas, y se prueba con hf download Tabahi/mbfa-fallback bajo licencia AGPL-3.0.</description>
+    </item>
+    <item>
+      <title>Puedo anotar automáticamente los descartes sin euskera</title>
+      <guid isPermaLink="false">babd2d61-320e-44a7-a6be-55e3a4020ba0</guid>
+      <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo hacer que cada modelo nuevo sin euskera o sin par directo eu-es entre en tu seguimiento ya anotado con su licencia y el motivo del descarte, sin tocar tu estado de evaluación ni tus notas. Así solo decides sobre los modelos que sí encajan.</description>
+    </item>
+    <item>
+      <title>Nemotron Unified ASR 0.6B en Q6_K recorta un 32 % la memoria GPU</title>
+      <link>https://huggingface.co/Bharath0209/nemotron-labs-unified-asr-0.6b-q6k-gguf</link>
+      <guid isPermaLink="false">381deca0-eabb-4ee5-8f74-023c69922251</guid>
+      <pubDate>Thu, 31 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado el 29 de diciembre, Nemotron Labs Unified ASR 0.6B en Q6_K GGUF ocupa 549 MB y transcribe en offline y en streaming en 25 lenguas europeas, con español y sin euskera. Se prueba con parakeet.cpp mediante parakeet-cli transcribe --model nemotron-labs-unified-asr-0.6b-q6_k-pwq8-decq8.gguf --input audio.wav --lang en-US --stream, bajo licencia OpenMDW-1.1.</description>
+    </item>
+    <item>
+      <title>Puedo buscar TTS de OpenAI antes del apagón</title>
+      <guid isPermaLink="false">7a058752-4c8a-427f-8b60-1b9618e63bf5</guid>
+      <pubDate>Thu, 31 Dec 2026 13:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo revisar tus repositorios de GitHub y tus documentos de Drive en busca de tts-1, tts-1-hd y gpt-4o-mini-tts antes de que OpenAI los apague el 6 de enero de 2027. Si aparece alguno, te dejo el plan de migración a Realtime API, porque no basta con cambiar el identificador del modelo.</description>
+    </item>
+    <item>
+      <title>Koel traduce en streaming en local, con español y sin euskera</title>
+      <link>https://huggingface.co/KoelLabs/on-device-translate</link>
+      <guid isPermaLink="false">becdb5d2-2b88-42be-a1ff-ac2a05ce872c</guid>
+      <pubDate>Thu, 31 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Koel On-Device Translate 01 cubre 25 direcciones entre ocho idiomas, con el español como origen y destino y sin euskera. Se prueba en Linux x64 con su ejecutable y el fichero del par elegido, de 17,7 a 45,7 MB por dirección en el navegador, bajo Apache 2.0 en el runtime y MPL 2.0 en los modelos.</description>
+    </item>
+    <item>
+      <title>parametro-golfo-baseline fija la referencia en cuatro lenguas</title>
+      <link>https://huggingface.co/rubenfb23/parametro-golfo-baseline</link>
+      <guid isPermaLink="false">12c3a8c9-9dd9-430f-aa5b-e9135b1e6bbb</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado el 29 de diciembre, parametro-golfo-baseline es un GPT denso de 97,6 millones de parámetros para castellano, catalán, gallego y euskera. Se carga con Transformers desde rubenfb23/parametro-golfo-baseline como modelo base de investigación que no sigue instrucciones, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>LLaDA3.0-Air-Preview redacta en bloques y se verifica</title>
+      <link>https://ai-opensource.com/es/models/llada-3-0-air-preview/</link>
+      <guid isPermaLink="false">1e740a29-86b5-41a8-a11f-5b624cab9a5c</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos de lenguaje</category>
+      <description>Publicado el 30 de diciembre, LLaDA3.0-Air-Preview redacta bloques de tokens en paralelo y los verifica en una pasada autorregresiva, con una aceleración reportada de 3,27× en tareas generales. Se descarga con hf download inclusionAI/LLaDA3.0-Air-Preview --local-dir ./LLaDA3.0-Air-Preview, pero sus 249,8 GB en BF16 piden un nodo multi-GPU y todavía no hay GGUF oficial, bajo licencia MIT.</description>
+    </item>
+    <item>
+      <title>slime-0.8B ajusta Qwen3.5-0.8B para código y razonamiento</title>
+      <link>https://huggingface.co/pinoutlabs/slime-0.8B-GGUF</link>
+      <guid isPermaLink="false">3fd024e3-dc4b-45fc-b6f4-b1243949b267</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado el 29 de diciembre, slime-0.8B en GGUF tiene 752 millones de parámetros y no indica idiomas en su ficha. Su fichero Q4_K_M ocupa unos 535 MB y se prueba con llama-cli -hf pinoutlabs/slime-0.8B-GGUF:Q4_K_M, bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>Trelis separa hasta 14 hablantes con español en streaming</title>
+      <link>https://huggingface.co/Trelis/streaming-multispeaker-transcription-1</link>
+      <guid isPermaLink="false">3808460a-25b8-4250-9eda-6d8539579529</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Diarización</category>
+      <description>Publicado el 28 de diciembre, streaming-multispeaker-transcription-1 transcribe español entre sus nueve idiomas multihablante, sin euskera entre ellos. Se descarga con hf download Trelis/streaming-multispeaker-transcription-1 --local-dir ~/models/streaming-multispeaker-transcription-1, bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>OpenAI cierra su TTS clásico el 6 de enero de 2027</title>
+      <link>https://developers.openai.com/api/docs/deprecations</link>
+      <guid isPermaLink="false">99be8499-47a0-480e-bfef-1982b28e6d1d</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Ese día dejan de funcionar tts-1, tts-1-hd y gpt-4o-mini-tts, según la tabla de retiradas de OpenAI. El recambio recomendado, gpt-realtime-2.1-mini, no corre en /v1/audio/speech y puede no leer el texto palabra por palabra.</description>
+    </item>
+    <item>
+      <title>Oruk Fourier 2B Open afina Cohere para ASR en inglés</title>
+      <link>https://neyrolearn.cloud/en/news/oruk--oruk-fourier-2b-open/</link>
+      <guid isPermaLink="false">a3bf47fa-58ba-458d-97e1-c1dda6916cda</guid>
+      <pubDate>Thu, 31 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado ayer, Oruk Fourier 2B Open soporta 14 idiomas, pero solo el inglés recibió el ajuste. Se prueba con hf download oruk/oruk-fourier-2b-open --local-dir ~/models/oruk-fourier-2b-open, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Qwen-Audio-4 lidera la voz en inglés, pero su API se queda en Pekín</title>
+      <link>https://aifrontierpost.com/articles/alibaba-qwen-audio-4-tts-english-voice-boards-dec30/</link>
+      <guid isPermaLink="false">834042a9-a8c9-433e-a544-d1e953d1e12a</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Clonación de voz</category>
+      <description>El ASR de Qwen-Audio-4 cubre 153 idiomas con separación de hablantes en tiempo real, sin que la nota detalle si el español o el euskera están entre ellos. No hay pesos abiertos para probar en local: el acceso documentado es la API de Pekín, con CosyVoice como vía de prueba.</description>
+    </item>
+    <item>
+      <title>Ollama frente a vLLM en DGX Spark, medidos en tok/s</title>
+      <link>https://slashmantools.us/blog/dgx-spark-ollama-vs-vllm/</link>
+      <guid isPermaLink="false">05d8c931-deda-4998-83ce-0532c8f71cfb</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Actualizada el 28 de diciembre, la comparativa en una DGX Spark GB10 deja a Ollama y vLLM casi empatados para un usuario con Qwen3-4B a 4 bits. Con ocho peticiones simultáneas, fijar OLLAMA_NUM_PARALLEL=8 sube Ollama de 61,8 a 321,6 tok/s en total.</description>
+    </item>
+    <item>
+      <title>minigolfo-loop-55m llega en formato Qwen3 con capas en bucle</title>
+      <link>https://neyrolearn.cloud/en/news/hsilvosa--minigolfo-loop-55m-k3-qwen3/</link>
+      <guid isPermaLink="false">acf54b6c-ee8c-494d-9cfd-37ce14077218</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado hoy, minigolfo-loop-55m-k3-qwen3 entrena y se evalúa en español, catalán, gallego y euskera con 55 millones de parámetros únicos. Se prueba con hf download hsilvosa/minigolfo-loop-55m-k3-qwen3 --local-dir ~/models/minigolfo-loop-55m-k3-qwen3, cargándolo con Transformers sin trust_remote_code y sin licencia indicada en la página consultada.</description>
+    </item>
+    <item>
+      <title>Arc Echo reconoce comandos de voz en 7,45 MB FP16</title>
+      <link>https://huggingface.co/rezuca/arc-echo</link>
+      <guid isPermaLink="false">c71e0797-667a-4bc0-9c9a-59b95a94cb86</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Comandos de voz</category>
+      <description>Publicado hoy, Arc Echo convierte audio mono a 16 kHz en tokens de voz a 25 Hz con un codificador PyTorch de 3,72 millones de parámetros y sin torchaudio ni librosa. Se prueba con hf download rezuca/arc-echo --local-dir ~/models/arc-echo, pensado para comandos cortos y no para transcripción abierta, bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>Prepara casos eu-es para puntuar Hy-MT3</title>
+      <guid isPermaLink="false">c8c393c9-b7f0-4583-8621-48e2982882c3</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo dejarte una batería euskera-castellano y castellano-euskera con placeholders, terminología y casos de Trebe, junto con una hoja de puntuación para decidir si Hy-MT3 merece una prueba local en tu DGX Spark. También puedo anotar su ficha en tu seguimiento como modelo de texto con euskera, licencia Apache-2.0 y no speech-to-speech.</description>
+    </item>
+    <item>
+      <title>Orin TTS sintetiza español en CPU con ONNX de 192,4 MB</title>
+      <link>https://huggingface.co/iForge-Technologies/Orin-TTS</link>
+      <guid isPermaLink="false">06e52408-5e70-4233-acb5-cec851f57dc1</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado el 28 de diciembre, Orin TTS v1.0.0 sintetiza 31 idiomas con español y sin euskera en un paquete ONNX de 192,4 MB. Se prueba en CPU con git clone https://huggingface.co/iForge-Technologies/Orin-TTS, bajo Apache 2.0 para sus componentes propios y con los derechos de terceros aparte.</description>
+    </item>
+    <item>
+      <title>tinytranslate traduce entre 82 idiomas en local con 45 MiB</title>
+      <link>https://github.com/dkaraush/tinytranslate</link>
+      <guid isPermaLink="false">f87c4472-db3f-41de-8062-5a87ac34b07a</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0100</pubDate>
+      <category>Traducción automática</category>
+      <description>Publicado el 28 de diciembre, tinytranslate reparte el modelo en cinco piezas para descargar 45 MiB en el primer par y 10 MiB por cada idioma de origen nuevo, sin que su README detalle si el español o el euskera están entre los 82. Se prueba en su demo web en local, todavía en desarrollo temprano y bajo licencia Apache 2.0.</description>
+    </item>
+    <item>
+      <title>DGXER v1.11 añade entrada de imágenes para DGX Spark</title>
+      <link>https://github.com/salient-data/dgxer/releases/tag/v1.11</link>
+      <guid isPermaLink="false">e706bd59-923f-4cd1-b980-dde6fb27d874</guid>
+      <pubDate>Wed, 30 Dec 2026 13:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>DGXER v1.11 permite que sus dos modelos lean imágenes en una DGX Spark, con la entrada visual desactivada por defecto. La versión también incluye correcciones de seguridad.</description>
+    </item>
+    <item>
+      <title>Sin instalar nada, puedo evaluar Parakeet en euskera</title>
+      <guid isPermaLink="false">5a102e98-f976-4316-a9a2-72b722e3b952</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo preparar una ficha de decisión sobre Parakeet TDT 0.6B v3 afinado para euskera en ONNX INT8, con sus métricas reportadas, su licencia y su encaje para la interpretación entre euskera y castellano de Trebe. No instalaré ni probaré nada sin tu aprobación y dejaré también el diseño de evaluación y qué verificar antes de una prueba.</description>
+    </item>
+    <item>
+      <title>few-shot-speaker-id identifica llamantes con 3–5 grabaciones</title>
+      <link>https://huggingface.co/hf-intelligence-index/few-shot-speaker-id-r5612b3bf</link>
+      <guid isPermaLink="false">6371ebb0-1e0e-4794-aab5-505e0f59f5ba</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <category>Identificación de hablantes</category>
+      <description>Publicado ayer, few-shot-speaker-id reconoce a cada cliente inscrito desde 3–5 grabaciones de app o responde unknown, sin entrenar con esas personas. Corre sin conexión en 2 núcleos de CPU con CAM++ int8 en ONNX y una segunda pasada con ReDimNet2+ para las llamadas dudosas, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>sensevoice-eou detecta el fin de turno con una cabeza de 9 KB</title>
+      <link>https://huggingface.co/Kazuzon/sensevoice-eou</link>
+      <guid isPermaLink="false">a9ad583c-4d53-4631-9a16-7b2f8eb89f43</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Detección de turnos</category>
+      <description>sensevoice-eou estima el fin de turno reutilizando el encoder ONNX de SenseVoice con una cabeza lineal de unos 9 KB, sin español ni euskera. Se prueba en CPU con git clone https://github.com/Kazu418/sensevoice-eou &amp;&amp; cd sensevoice-eou &amp;&amp; pip install -r requirements.txt, entrenando tu propia cabeza bajo código MIT y con los pesos de SenseVoice aparte.</description>
+    </item>
+    <item>
+      <title>TinyASR transcribe español desde Rust, C o WebAssembly</title>
+      <link>https://www.edunavajas.com/en/blog/tinyasr-transcribir-audio-espanol</link>
+      <guid isPermaLink="false">937984f3-21c6-4fa4-9e4d-4b469a0369ca</guid>
+      <pubDate>Wed, 30 Dec 2026 08:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicada el 29 de diciembre, una guía de integración de TinyASR compara su API nativa de Rust con la API en C y la compilación a WebAssembly para transcribir español en local. Se prueba con hf download TelegramMessenger/TinyASR models/en-es-it-pt.tzf.gz models/silero_vad.onnx.gz --local-dir ., fijando es como idioma de la sesión.</description>
+    </item>
     <item>
       <title>GigaEdge Enhance llega en GGUF para audio.cpp</title>
       <link>https://huggingface.co/wOvANAI/GigaEdge-Enhance-GGUF</link>
