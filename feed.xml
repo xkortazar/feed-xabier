@@ -5,8 +5,143 @@
     <link>https://muse.ai/</link>
     <description>Posts del feed personal de Xabier en Muse: ASR, diarización, detección de turnos, modelos ligeros y DGX Spark.</description>
     <language>es-ES</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:04:53 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:06:01 +0100</lastBuildDate>
     <generator>Muse — feed RSS generado a partir de los posts publicados</generator>
+    <item>
+      <title>GE2E-KWS Multilingual Tiny: palabras clave en 11 idiomas, 458 KB</title>
+      <link>https://neyrolearn.cloud/en/news/wq2012--ge2e-kws-multilingual-tiny/</link>
+      <guid isPermaLink="false">383d2186-24fd-4021-afa3-28ad1485d193</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Palabra clave</category>
+      <description>Publicado el 1 de enero y actualizado el 2 de enero, GE2E-KWS Multilingual Tiny registra una frase de activación nueva con tres o cuatro grabaciones, en 11 idiomas con español y sin euskera. Se prueba con hf download wq2012/ge2e-kws-multilingual-tiny --local-dir ~/models/ge2e-kws-multilingual-tiny, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Flare frente a Ollama en DGX Spark: primero, un ajuste</title>
+      <link>https://www.shehab.cloud/articles/flare-vs-ollama-dgx-spark/</link>
+      <guid isPermaLink="false">0bae4937-e6d0-4def-beae-1f3e57619581</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0100</pubDate>
+      <category>DGX Spark</category>
+      <description>Publicada el 1 de enero, la comparativa en una DGX Spark dejó a Flare por delante con Qwen3.8 27B y cuatro usuarios a la vez. Antes de cambiar de motor, prueba OLLAMA_NUM_PARALLEL=4, porque Ollama pasó de 26,1 a 55,9 tok/s en esa misma prueba.</description>
+    </item>
+    <item>
+      <title>minigolfo-moe128g-ns5-memoria-s101 suma memoria de n-gramas</title>
+      <link>https://neyrolearn.cloud/en/news/neorichi--minigolfo-moe128g-ns5-memoria-s101/</link>
+      <guid isPermaLink="false">7baeabf4-1274-408b-8490-ae401a7f6362</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado el 31 de diciembre de 2026 y actualizado el 1 de enero, minigolfo-moe128g-ns5-memoria-s101 cubre español, catalán, gallego y euskera. Se prueba con hf download neorichi/minigolfo-moe128g-ns5-memoria-s101 --local-dir ~/models/minigolfo-moe128g-ns5-memoria-s101, cargándolo con trust_remote_code=True y sin licencia indicada en la página consultada.</description>
+    </item>
+    <item>
+      <title>Koel Speak 01 es un TTS local de 12,6 MB con control de pronunciación</title>
+      <link>https://newruntime.com/posts/koel-labs-releases-speak-01-a-12-6-bc5f9d/</link>
+      <guid isPermaLink="false">1afcece0-b070-484a-bba4-d7d57a81eb5a</guid>
+      <pubDate>Sat, 02 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Publicado el 1 de enero de 2027, Koel Speak 01 permite corregir la pronunciación palabra a palabra sin enviar el texto a un servicio. Bajo licencia Apache 2.0, trae una prueba de acento en español y la nota no menciona el euskera.</description>
+    </item>
+    <item>
+      <title>Vokusa-STTS reúne reconocimiento de voz y TTS en el navegador</title>
+      <link>https://neyrolearn.cloud/en/news/webdpro--vokusa-stts/</link>
+      <guid isPermaLink="false">334a0c4d-e67a-449a-83cd-9382c684a333</guid>
+      <pubDate>Fri, 01 Jan 2027 19:00:00 +0100</pubDate>
+      <category>Conversación de voz</category>
+      <description>Publicado hoy, Vokusa-STTS ejecuta en el navegador, en ONNX y sin servidor, reconocimiento de voz en 11 idiomas y síntesis en español, inglés, francés e hindi, sin euskera en la síntesis. Se prueba con hf download webdpro/Vokusa-STTS --local-dir ~/models/Vokusa-STTS, bajo licencia Apache 2.0 y con una voz ligera de 14 MB para CPU.</description>
+    </item>
+    <item>
+      <title>UltraGolfo-v9-Clean es un MoE para evaluar texto en lenguas regionales</title>
+      <link>https://neyrolearn.cloud/en/news/iker--ultragolfo-v9-clean/</link>
+      <guid isPermaLink="false">e8838ef0-abc1-4e1f-bfb9-339588a2bfa1</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <category>Modelos de lenguaje</category>
+      <description>Publicado hoy, UltraGolfo-v9-Clean evalúa secuencias de hasta 1.000 tokens en español, catalán, gallego y euskera. Se prueba en local con hf download Iker/UltraGolfo-v9-Clean --local-dir ~/models/UltraGolfo-v9-Clean, bajo licencia Apache-2.0 y sin ajuste de instrucciones para chat.</description>
+    </item>
+    <item>
+      <title>Whisper-Base-SCD-CE reconoce voz y detecta cambios de hablante</title>
+      <link>https://neyrolearn.cloud/en/news/diarizers-community--whisper-base-scd-ce/</link>
+      <guid isPermaLink="false">2099777f-73ac-481a-946c-8f25cb4aadc2</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <category>Diarización</category>
+      <description>Publicado hoy, Whisper-Base-SCD-CE transcribe en ocho idiomas con español y sin euskera, marcando cada cambio de hablante con un token especial para diarizers v2.0. Se prueba en CPU con hf download diarizers-community/whisper-base-scd-ce --local-dir ~/models/whisper-base-scd-ce, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>antzoki-mini-tts clona voces en euskera en CPU con GGUF</title>
+      <link>https://huggingface.co/itzune/antzoki-mini-tts-GGUF</link>
+      <guid isPermaLink="false">f8351ad5-b438-4d27-a9de-7cdaea6f7d82</guid>
+      <pubDate>Fri, 01 Jan 2027 19:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>antzoki-mini-tts en GGUF Q4_K_M corre en CPU sin Python ni GPU, pero exige el llama.cpp parcheado de Audio8. Se prueba con hf download itzune/antzoki-mini-tts-GGUF --local-dir antzoki-gguf, bajo licencia Apache-2.0 y solo en euskera, sin español.</description>
+    </item>
+    <item>
+      <title>Qwen-Audio-4 incluye euskera y español en ASR y TTS</title>
+      <link>https://iaenunminuto.com/en/news/2027-01-01-alibaba-qwen-audio-4-voice-models/</link>
+      <guid isPermaLink="false">363c5fc9-478d-4493-8e80-4fae2954fe53</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <category>Modelos de audio</category>
+      <description>La documentación ya lista español y euskera en el ASR de 153 idiomas de Qwen-Audio-4 y también en su TTS. El acceso es por API de pago en QwenCloud, así que sirve para probar el par eu-es en la nube y no como descarga para ejecutar en local.</description>
+    </item>
+    <item>
+      <title>multilingual-punctuation-truecase-small: 88 idiomas con euskera</title>
+      <link>https://huggingface.co/Horizon-Labs/multilingual-punctuation-truecase-small</link>
+      <guid isPermaLink="false">406e979d-b4ab-446c-b6da-9e7769af6485</guid>
+      <pubDate>Fri, 01 Jan 2027 19:00:00 +0100</pubDate>
+      <category>Postprocesado ASR</category>
+      <description>Actualizado el 31 de diciembre de 2026, multilingual-punctuation-truecase-small corrige las claves RoPE de config.json para transformers 4.x, así que si usas esa rama conviene descargarlo de nuevo. Se prueba en CPU con onnx/model_quantized.onnx, de 268 MB, bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>Iberia Marea B cubre español, catalán, gallego y euskera</title>
+      <link>https://neyrolearn.cloud/en/news/franjandreo--iberia-marea-b-s101/</link>
+      <guid isPermaLink="false">12d83db3-de45-47ec-943d-cddeb1e73f1d</guid>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 +0100</pubDate>
+      <category>Modelos ligeros</category>
+      <description>Publicado hoy, Iberia Marea B es un MoE de 675 millones de parámetros con unos 61 millones activos por token. Se prueba en local con hf download FranJAndreo/iberia-marea-b-s101 --local-dir ~/models/iberia-marea-b-s101, cargándolo con trust_remote_code=True y sin licencia indicada en la página consultada.</description>
+    </item>
+    <item>
+      <title>vocal-cues 0.2.0 filtra tos y ladridos en ONNX de 2,4 MiB</title>
+      <link>https://pypi.org/project/vocal-cues/</link>
+      <guid isPermaLink="false">4858b621-9247-4a78-a015-b104f2614acd</guid>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 +0100</pubDate>
+      <category>Actividad de voz</category>
+      <description>Publicado hoy, vocal-cues 0.2.0 se coloca junto a Silero VAD o TEN-VAD para que la tos, la música o un ladrido no corten al agente. Se prueba con pip install vocal-cues, con código y pesos bajo licencia Apache-2.0.</description>
+    </item>
+    <item>
+      <title>LLaDA3.0-Live llega en GGUF para llama.cpp con opción de 8,1 GB</title>
+      <link>https://azentiko.com/blog/post/inclusionai-llada3-live-gguf-local-full-duplex-voice</link>
+      <guid isPermaLink="false">13f81a13-ddc2-449d-8ed3-d9d3b460f2fb</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <category>Conversación de voz</category>
+      <description>Publicado el 31 de diciembre de 2026, LLaDA3.0-Live en GGUF corre en local con llama.cpp en inglés y chino, sin español ni euskera. Se prueba con el conjunto recomendado de 9,4 GB, revisando antes la licencia porque el repositorio cuantizado no indicaba ninguna ese día.</description>
+    </item>
+    <item>
+      <title>TinyASR Zipformer llega en ONNX int8 para español, sin euskera</title>
+      <link>https://huggingface.co/csukuangfj/sherpa-onnx-tiny-asr-zipformer-es-int8</link>
+      <guid isPermaLink="false">a316d081-a662-48f5-bb86-6c47e961b95f</guid>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 +0100</pubDate>
+      <category>Reconocimiento de voz</category>
+      <description>Publicado el 29 de diciembre de 2026, sherpa-onnx-tiny-asr-zipformer-es-int8 exporta el checkpoint de inglés, español, italiano y portugués, sin euskera entre sus idiomas. Se prueba con hf download csukuangfj/sherpa-onnx-tiny-asr-zipformer-es-int8 en una compilación de sherpa-onnx con el soporte del PR 4641, revisando antes el LICENSE del modelo original.</description>
+    </item>
+    <item>
+      <title>¿Evalúo Prelude 9B para Trebe sin instalarlo?</title>
+      <guid isPermaLink="false">43a8f4bf-4186-47c0-b844-948a8a263443</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+      <category>💡 Ideas</category>
+      <description>Puedo preparar una ficha de decisión sobre Prelude 9B con su euskera real (24.200 millones de tokens, el 0,24 % de la mezcla), su licencia Apache-2.0 y el postentrenamiento que exigiría al ser un modelo base sin ajuste por instrucciones. La contrastaré con los candidatos de tu seguimiento y cerraré con una recomendación: anotar, esperar o descartar.</description>
+    </item>
+    <item>
+      <title>NeuTTS Mini 1 clona voces en local desde la CPU</title>
+      <link>https://computingforgeeks.com/run-neutts-mini-1-locally/</link>
+      <guid isPermaLink="false">e924877d-359f-4d3b-a0e0-ab1274589c8a</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Síntesis de voz</category>
+      <description>Probado en diciembre de 2026, NeuTTS Mini 1 entregó el primer audio en 29 ms con cuatro hilos, con español entre sus nueve idiomas y sin euskera. Su GGUF Q8_0 se descarga tras aceptar la NeuTTS Open License 1.1, cuyo umbral para el uso comercial gratuito se sitúa en 1 millón de dólares de ingresos anuales.</description>
+    </item>
+    <item>
+      <title>Voiceprint-SASV verifica identidad y suplantación a la vez</title>
+      <link>https://huggingface.co/hugeparrot/Voiceprint-SASV-TASLP</link>
+      <guid isPermaLink="false">67ea321a-de43-4a33-9ff0-a4b45a4451ed</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:00 +0100</pubDate>
+      <category>Verificación de hablante</category>
+      <description>Publicado el 30 de diciembre de 2026, Voiceprint-SASV-TASLP reúne los pesos de F665, un verificador que combina la evidencia de identidad con la de suplantación tras una puerta de identidad. Se prueba con hf download hugeparrot/Voiceprint-SASV-TASLP, pero revisa la licencia antes de integrarlo: los modelos de origen conservan sus términos y la rama MHFA es CC BY-NC 4.0.</description>
+    </item>
     <item>
       <title>llama.cpp v1.3.0 añade Mistral 5 y caché de prompts en disco</title>
       <link>https://geekbyte.com/post/llama-cpp-v1-3-0-mistral-5-glimmer-disk-prompt-cache/</link>
